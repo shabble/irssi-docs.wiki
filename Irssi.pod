@@ -31,11 +31,11 @@ B<TODO: fix this list with proper package names>
 
 =item [[Chatnet]]
 
-=item [[Irssi::Command|Command]]
+=item [[Command]]
 
-=item L<Irssi::Ignore|Ignore>
+=item [[Ignore]]
 
-=item L<Irssi::Irc::Ban|Ban>
+=item [[Ban]]
 
 =item L<Irssi::Irc::Client>
 
