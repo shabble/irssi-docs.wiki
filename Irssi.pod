@@ -207,7 +207,7 @@ it and optionally stop it from going any further by calling
 L<Irssi::signal_stop|Irssi/signal_stop>
 
 For example:
-
+```perl
     sub event_privmsg {
         # $data = "nick/#channel :text"
         my ($server, $data, $nick, $address) = @_;
@@ -217,6 +217,7 @@ For example:
     }
 
     Irssi::signal_add("event privmsg", "event_privmsg");
+```
 
 This will hide all public or private messages that match the regexp
 C<"free.*porn"> or the sender's nick contain the word "idiot". Yes, you
