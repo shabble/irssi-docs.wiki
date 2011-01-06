@@ -1,14 +1,8 @@
 __END__
 
-=head1 NAME
+=head1 Formats
 
-Formats
-
-=head1 DESCRIPTION
-
-I<Stuff>
-
-=head1 COLOURS
+=head2 COLOURS
 
 Irssi's colors that you can use in text formats, hilights, etc:
 
@@ -42,7 +36,7 @@ Irssi's colors that you can use in text formats, hilights, etc:
    %%                       A single %
 
 
-=head1 VARIABLE SYNTAX
+=head2 VARIABLE SYNTAX
 
 Irssi supports a number of reserved, dynamic variables, sometimes
 referred to as I<expandos>.  They are special in that the client is
@@ -76,7 +70,7 @@ numerous variable modifiers available.
 
 B<TODO: provide some examples of the various forms of truncation/padding, etc>
 
-=head1 ALIAS AND FORMAT TEMPLATE ARGUMENTS
+=head2 ALIAS AND FORMAT TEMPLATE ARGUMENTS
 
 Whenever an alias is called, these expandos are set to the arguments passed
 to it.  If none of these expandos are used in the alias, or the C<$()> form
@@ -92,7 +86,7 @@ command in the alias.
    $-m       expands to all arguments up to 'm' passed to an alias
    $~        expands to the last argument passed to an alias
 
-=head1 EXPANDOS (SPECIAL VARIABLES)
+=head2 EXPANDOS (SPECIAL VARIABLES)
 
 These variables are set and updated dynamically by the client.  The case of
 C<$A .. $Z> is important.
