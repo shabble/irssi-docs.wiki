@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Server
 
-=head1 FIELDS
+=head1 Irssi::Server
+
+
 
 Server->{}
 
@@ -33,7 +33,7 @@ Server->{}
   banned - Were we banned from this server? 1|0
   lag - Current lag to server in milliseconds
 
-=head1 METHODS
+
 
 =head2 C<channels>
 
@@ -118,7 +118,7 @@ List is in format:
   Channel, Nick, Channel, ...
 
 
-=head1 FULL LIST OF FUNCS
+
 
     Irssi::Server::channel_find
     Irssi::Server::channels

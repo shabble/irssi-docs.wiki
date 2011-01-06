@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Reconnect
 
-=head1 FIELDS
+=head1 Irssi::Reconnect
+
+
 
 Reconnect->{}
   type - "RECONNECT" text
@@ -16,5 +16,5 @@ Reconnect->{}
   next_connect - Unix time stamp when the next connection occurs
 
 
-=head1 METHODS
+
 

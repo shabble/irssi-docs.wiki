@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Irc::Dcc
 
-=head1 FIELDS
+=head1 Irssi::Irc::Dcc
+
+
 
 =head2 C<Dcc-E<gt>{}>
 
@@ -57,7 +57,7 @@ Irssi::Irc::Dcc
   waitforend - File is sent, just wait for the replies from the other side
   gotalldata - Got all acks from the other end
 
-=head1 METHODS
+
 
 =head2 C<destroy>
 

@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Chatnet
 
-=head1 FIELDS
+=head1 Irssi::Chatnet
+
+
 
 Chatnet->{}
 
@@ -21,6 +21,6 @@ Chatnet->{}
   autosendcmd - command to send after connecting to this network
 
 
-=head1 METHODS
+
 
 I<None found yet>

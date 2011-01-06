@@ -1,6 +1,6 @@
 __END__
 
-=head1 C<Irssi::Irc::Ban>
+
 
 =head2 FIELDS
 

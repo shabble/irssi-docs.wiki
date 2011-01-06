@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Windowitem
 
-=head1 DESCRIPTION
+=head1 Irssi::Windowitem
+
+
 
 
 The meaning of "window" should be pretty clear, but "window item" is something I
@@ -19,7 +19,7 @@ Stupid users won't probably have other window items, and smart users
 know where to run the script, or at least later figure out why it
 didn't work :)
 
-=head1 FIELDS
+
 
 Windowitem->{}
 
@@ -33,7 +33,7 @@ Windowitem->{}
   data_level - 0=no new data, 1=text, 2=msg, 3=highlighted text
   hilight_color - Color of the last highlighted text
 
-=head1 METHODS
+
 
 =head2 C<print $str, [$level]>
 
@@ -61,7 +61,7 @@ returns L<Irssi::Dcc> object.
 Windowitem::window_create(automatic)
   Create a new window.
 
-=head1 full func list
+
 
 
     Irssi::Windowitem::activity

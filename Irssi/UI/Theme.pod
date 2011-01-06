@@ -1,12 +1,12 @@
 __END__
 
-=head1 NAME
 
-Irssi::UI::Theme
 
-=head1 FIELDS
+=head1 Irssi::UI::Theme
 
-=head1 METHODS
+
+
+
 
 =head2 C<format_expand $theme, $format, $flags>
 
@@ -64,7 +64,7 @@ Example:
 
     my $pubmsg_format = Irssi::current_theme()->get_format('fe-common/core', 'pubmsg');
 
-=head1 THEME DETAILS
+
 
 =head2 Loading and Testing
 
@@ -159,7 +159,7 @@ the C<{foo}> template. If there wasn't the C<%g> at start, the normal behaviour
 of C<%n> would occur. If you I<really> want to use the terminal's default color,
 use C<%N>.
 
-=head1 AUTHOR
+
 
 Based on the original content found as comments in the F<default.theme> file.
 Copyright E<copy> 2000-2010 L<The Irssi project|http://irssi.org>.

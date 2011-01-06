@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Log
 
-=head1 FIELDS
+=head1 Irssi::Log
+
+
 
 C<Log-E<gt>{}>
 
@@ -19,7 +19,7 @@ C<Log-E<gt>{}>
   items - List of log items
 
 
-=head1 METHODS
+
 
 =head2 C<update>
 

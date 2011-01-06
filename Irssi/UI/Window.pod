@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::UI::Window
 
-=head1 FIELDS
+=head1 Irssi::UI::Window
+
+
 
 C<UI::Window-E<gt>{}>
 
@@ -45,7 +45,7 @@ C<UI::TextDest-E<gt>{}>
   hilight_color - Color for the hilighted text
 
 
-=head1 METHODS
+
 
 =head2 C<command $cmd>
 
@@ -62,7 +62,7 @@ Return a list of items in window.
 
 Destroy the window.
 
-Irssi::Window
+=head1 Irssi::Window
 Windowitem::window()
   Returns parent window for window item.
 
@@ -137,7 +137,7 @@ Return active item's name, or if none is active, window's name
 
 Find window item that matches best to given arguments.
 
-=head1 Full list of functions
+
 
     Irssi::UI::Window::activity
     Irssi::UI::Window::change_server

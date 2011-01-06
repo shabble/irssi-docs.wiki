@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
 
-Irssi::Irc::Client
 
-=head1 FIELDS
+=head1 Irssi::Irc::Client
+
+
 
 Client->{}
 
@@ -18,4 +18,4 @@ Client->{}
   want_ctcp - whether the client wants to receive CTCPs
   ircnet - network tag of the network we proxy
 
-=head1 METHODS
+
