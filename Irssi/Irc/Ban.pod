@@ -1,8 +1,6 @@
 __END__
 
-=head1 NAME
-
-Irssi::Irc::Ban
+=head1 Package: C<Irssi::Irc::Ban>
 
 =head1 FIELDS
 
