@@ -1,4 +1,8 @@
-Welcome to the irssi-docs wiki!
-[[Thing|/Irssi]]
+(Unofficial) Irssi Documentation Wiki
+=====================================
 
-**WIKI WIKI**
+Currently, there is documentation for the following items:
+
+ * [[Irssi]]
+ * [[Guide]]
+ * [[Signals]]
