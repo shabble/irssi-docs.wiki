@@ -1,26 +1,24 @@
 __END__
 
-
-
 =head1 Irssi::Chatnet
 
+=head2 ATTRIBUTES 
 
+C<Chatnet->{}>
 
-Chatnet->{}
+     type - "CHATNET" text
+     chat_type - String ID of chat protocol, for example "IRC"
 
-  type - "CHATNET" text
-  chat_type - String ID of chat protocol, for example "IRC"
+     name - name of chat network
 
-  name - name of chat network
+     nick - if not empty, nick preferred in this network
+     username - if not empty, username preferred in this network
+     realname - if not empty, realname preferred in this network
 
-  nick - if not empty, nick preferred in this network
-  username - if not empty, username preferred in this network
-  realname - if not empty, realname preferred in this network
+     own_host - address to use when connecting this network
+     autosendcmd - command to send after connecting to this network
 
-  own_host - address to use when connecting this network
-  autosendcmd - command to send after connecting to this network
-
-
+=head2 METHODS
 
 
 I<None found yet>
