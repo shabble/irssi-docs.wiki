@@ -1,12 +1,8 @@
 __END__
 
-
-
 =head1 Irssi::Irc::Server
 
-
-
-
+=head2 METHODS
 
     Irssi::Irc::Server::ctcp_send_reply
     Irssi::Irc::Server::get_channels
@@ -23,4 +19,3 @@ __END__
     Irssi::Irc::Server::send_raw_first
     Irssi::Irc::Server::send_raw_now
     Irssi::Irc::Server::send_raw_split
-
