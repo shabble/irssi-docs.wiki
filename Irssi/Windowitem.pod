@@ -1,11 +1,6 @@
 __END__
 
-
-
 =head1 Irssi::Windowitem
-
-
-
 
 The meaning of "window" should be pretty clear, but "window item" is something I
 couldn't really figure out a better name for :) They're simply something that's
