@@ -1,10 +1,8 @@
 __END__
 
-=head1 NAME
+=head1 C<Irssi::Irc::Ban>
 
-Irssi::Irc::Ban
-
-=head1 FIELDS
+=head2 FIELDS
 
 Ban->{}
 
@@ -12,4 +10,4 @@ Ban->{}
   setby - Nick of who set the ban
   time - Timestamp when ban was set
 
-=head1 METHODS
+=head2 METHODS
