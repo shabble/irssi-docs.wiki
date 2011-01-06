@@ -7,7 +7,7 @@ __END__
 [[Irssi|http://irssi.org]] is a console based fullscreen IRC client.  It is
 written in the C programming language, and can be modified through both
 I<Modules> -- dynamically loadable compiled libraries -- and I<Scripts>, written
-in L<Perl|http://perl.org>.
+in [[Perl|http://perl.org]]
 
 Modules are not covered in this documentation, other than to note that Perl
 scripting support itself may be compiled as a module rather than built directly
@@ -27,45 +27,19 @@ additional pages.
 
 B<TODO: fix this list with proper package names>
 
-=over 4
+=over
 
-=item [[Chatnet]]
+=item 
 
-=item [[Command]]
+[[Chatnet]]
+
+=item 
+
+[[Command]]
 
 =item [[Ignore]]
 
 =item [[Ban]]
-
-=item L<Irssi::Irc::Client>
-
-=item L<Irssi::Irc::Dcc>
-
-=item L<Irssi::Irc::Notifylist>
-
-=item L<Irssi::Log>
-
-=item L<Irssi::Logitem>
-
-=item L<Irssi::Nick>
-
-=item L<Irssi::Process>
-
-=item L<Irssi::Query>
-
-=item L<Irssi::Rawlog>
-
-=item L<Irssi::Reconnect>
-
-=item L<Irssi::Script>
-
-=item L<Irssi::Server>
-
-=item L<Irssi::Theme>
-
-=item L<Irssi::UI::Window>
-
-=item L<Irssi::Windowitem>
 
 =back
 
