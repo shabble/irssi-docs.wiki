@@ -1,10 +1,10 @@
 __END__
 
-=head1 NAME
-
-Irssi
+=head1 Package: C<Irssi>
 
 =head1 DESCRIPTION
+
+[[Test URI]]
 
 L<Irssi|http://irssi.org> is a console based fullscreen IRC client.  It is
 written in the C programming language, and can be modified through both
