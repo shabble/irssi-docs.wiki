@@ -231,10 +231,9 @@ Irssi's internal functions be run before yours.
 A list of signals that irssi sends can be found in the L<General::Signals>
 documentation.
 
-
-
-
 =head3 Handling Signals
+
+
 
 =head4 C<signal_add $sig_name, $func>
 
