@@ -1,8 +1,8 @@
 __END__
 
-=head1 Package: C<Irssi>
+=head1 Irssi
 
-=head1 DESCRIPTION
+=head2 DESCRIPTION
 
 [[Test URI]]
 
@@ -21,7 +21,7 @@ The C<Irssi> package is the basis of Perl scripting in Irssi. It does not export
 functions by default, and requires that all function-calls be fully qualified with the
 C<Irssi::I<cmd>> prefix. See L</EXPORTS> for alternatives.
 
-=head1 CLASSES
+=head2 CLASSES
 
 This documentation has been split into a number of pages, each documenting a
 particular class or pseudo-class.  The following list contains all of these
@@ -72,7 +72,7 @@ B<TODO: fix this list with proper package names>
 =back
 
 
-=head1 EXPORTS
+=head2 EXPORTS
 
 Nothing by default, but passing a list of function names when C<use>ing the module
 will import them into the current namespace.
@@ -81,23 +81,24 @@ For example:
 
     use Irssi qw/signal_emit signal_add .../;
 
-=head1 METHODS
+=head2 METHODS
 
-=head2 Accessors
+=head3 Accessors
 
-=head3 C<active_win>
+=over 4
+=item C<active_win>
 
 C<my $win = Irssi::active_win();>
 
 returns the currently active L<Irssi::UI::Window>
 
-=head3 C<active_server>
+=item C<active_server>
 
 C<my $server = Irssi::active_server();>
 
 returns the currently active L<Irssi::Server> in active window.
 
-=head3 C<windows>
+=item C<windows>
 
 C<my @windows = Irssi::windows();>
 returns a list of all L<windows|Irssi::UI::Window>.
@@ -105,17 +106,21 @@ returns a list of all L<windows|Irssi::UI::Window>.
 When called in scalar context C<my $win = Irssi::windows();>, only the first
 window is returned.
 
-=head3 C<servers>
+=item C<servers>
 
 returns a list of all L<servers|Irssi::Server>.
 
-=head3 C<reconnects>
+=item C<reconnects>
 
 returns a list of all L<server reconnections|Irssi::Reconnect>.
 
-=head3 C<channels>
+=item C<channels>
 
 returns a list of all L<channels|Irssi::Channel>.
+
+=back
+
+
 
 =head3 C<queries>
 
