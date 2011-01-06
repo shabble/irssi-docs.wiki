@@ -31,9 +31,9 @@ B<TODO: fix this list with proper package names>
 
 =over 4
 
-=item L<Irssi::Chatnet>
+=item [[Irssi::Chatnet|Chatnet]]
 
-=item L<Irssi::Command>
+=item [[Irssi::Command|Command]]
 
 =item L<Irssi::Ignore>
 
