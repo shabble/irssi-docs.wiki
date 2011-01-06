@@ -1,4 +1,4 @@
 Welcome to the irssi-docs wiki!
-[[Thing|Irssi]
+[[Thing|Irssi]]
 
 **WIKI WIKI**
