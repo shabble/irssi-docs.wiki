@@ -71,11 +71,11 @@ Remove nick from nicklist.
 
 =head2 C<nick_find $nick>
 
-Find nick from nicklist. Returns L<Irssi::Nick>.
+Find nick from nicklist. Returns [[Irssi::Nick]]
 
 =head2 C<nick_find_mask $mask>
 
-Find nick mask from nicklist, wildcards allowed. Returns L<Irssi::Nick>.
+Find nick mask from nicklist, wildcards allowed. Returns [[Irssi::Nick|nick]]
 
 =head2 C<nicks>
 
