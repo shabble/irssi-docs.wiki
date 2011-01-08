@@ -264,6 +264,7 @@ all other signal handlers).
 Unbind C<$sig_name> from function C<$func>.
 B<TODO: Can you unbind a signal from a C<sub { ...}> coderef? What happens?>
 
+=back
 
 =head3 Controlling Signal Propagation
 
@@ -777,7 +778,7 @@ See also L<Formats/Expandos|General::Formats/EXPANDOS (SPECIAL VARIABLES)> for
 a list of builtin expandos.
 
 Scripts can fetch the value of expandos using the L<parse_special|/parse_special
-$cmd, $data, $flags> function, and can also register and handle rendering of
+$str, $data, $flags> function, and can also register and handle rendering of
 additional ones.
 
 =head3 C<expando_create $name, $func, $update_flags>
@@ -875,7 +876,7 @@ For example:
 
     my $gui_input_contents = Irssi::parse_special '$L', undef, 0;
 
-See L<parse_special|/parse_special $cmd, $data, $flags> for more detail.
+See L<parse_special|/parse_special $str, $data, $flags> for more detail.
 
 =head3 C<gui_printtext $x, $y, $str>
 
