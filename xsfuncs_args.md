@@ -1,3 +1,4 @@
+```perl
     Irssi::Channel::destroy(Irssi::Channel $channel)
     Irssi::Channel::nick_find(Irssi::Channel $channel, string $nick)
     Irssi::Channel::nick_find_mask(Irssi::Channel $channel, string $mask)
@@ -318,4 +319,4 @@
     Irssi::window_refnum_prev(int $refnum, int $wrap)
     Irssi::windows()
     Irssi::windows_refnum_last()
-    
+```
