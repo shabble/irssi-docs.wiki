@@ -71,7 +71,7 @@ Remove nick from nicklist.
 
 =head2 C<nick_find $nick>
 
-Find nick from nicklist. Returns [[Irssi::Nick]]
+Find nick from nicklist. Returns [[Irssi::Nick|nick]]
 
 =head2 C<nick_find_mask $mask>
 
