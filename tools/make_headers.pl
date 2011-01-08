@@ -36,18 +36,21 @@ sub process_file {
 
     my $in_header_block = 0;
     my $done_header = 0;
-
-    my $header = build_header();
+    my $page_title;
 
 
     while (my $line = <$rfh>) {
+
+        if (not $page_title and $line =~ m/^=head1 (.*)$/) {
+            $page_title = $1;
+        }
 
         if ($line =~ m/X<begin header>/) {
             $in_header_block = 1;
         }
 
         if ($in_header_block and not $done_header) {
-
+            my $header = build_header($page_title);
             print $wfh $header;
             $done_header = 1;
 
@@ -72,6 +75,12 @@ sub process_file {
 }
 
 sub build_header {
+    my ($title) = @_;
+
+    $title //= 'UNKNOWN PAGE';
+
+    my @title_crumbs = split /::/, $title;
+
     my $template_file = File::Spec->catfile($dir, 'tools', '_header.tt');
     my $template = Text::Template->new(TYPE => 'FILE',
                                        SOURCE => $template_file);
