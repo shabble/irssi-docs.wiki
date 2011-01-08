@@ -1,22 +1,22 @@
 __END__
 
-=head1 Guide To Irssi Scripting.
+=head1 Guide To Irssi Scripting
 
-=head1 DESCRIPTION
+=head2 DESCRIPTION
 
 This page presents a bunch of additional information about scripting for Irssi
 that doesn't fit well anywhere else. It contains useful tips, common pitfalls,
 and a bunch of other handy things.  At least, I hope so.
 
-=head1 LOADING AND UNLOADING SCRIPTS
+=head2 LOADING AND UNLOADING SCRIPTS
 
-=head2 File Locations
+=head3 File Locations
 
 Packaged Irssi script files are usually placed in F</usr/share/irssi/scripts/>,
 but custom scripts or those required by a single user can be placed in
 F<~/.irssi/scripts/>.
 
-=head3 Autorunning Scripts
+=head4 Autorunning Scripts
 
 If you require a script be run when Irssi starts, you can place the file (or
 better, create a symlink to it) into F<~/.irssi/scripts/autorun/>.
@@ -32,11 +32,11 @@ into your F<~/.irssi/startup> file.
 
 I<This tip was provided by C<Rhonda> on Freenode/#irssi>.
 
-=head2 Testing
+=head3 Testing
 
 =for comment B<TODO: Forgotten what was going to go here>
 
-=head3 C</SCRIPT EXEC>
+=head4 C</SCRIPT EXEC>
 
 The C<SCRIPT EZEC> command allows you to test various simple ideas straight from
 the Irssi interface.  It can also be used to register signal handlers and
