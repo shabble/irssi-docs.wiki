@@ -1,16 +1,14 @@
 __END__
 
-
-
 =head1 Irssi::Logitem
 
 
 
 C<Logitem-E<gt>{}>
 
-  type - 0=target, 1=window refnum
-  name - Name
-  servertag - Server tag
+     type - 0=target, 1=window refnum
+     name - Name
+     servertag - Server tag
 
 
 
