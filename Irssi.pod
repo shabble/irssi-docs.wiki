@@ -2,6 +2,10 @@ __END__
 
 =head1 Irssi
 
+=begin indexblock
+Nothing to see here
+=end indexblock
+
 =head2 DESCRIPTION
 
 [[Irssi|http://irssi.org]] is a console based fullscreen IRC client.  It is
