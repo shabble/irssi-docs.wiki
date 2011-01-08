@@ -1,12 +1,10 @@
 __END__
 
-
-
 =head1 Irssi::UI::Process
 
+=head2 ATTRIBUTES
 
-
-Process->{}
+C<Process-E<gt>{}>
 
   id - ID for the process
   name - Name for the process (if given)
@@ -19,6 +17,8 @@ Process->{}
   shell - start the program via /bin/sh
   notice - send text with /notice, not /msg if target is set
   silent - don't print "process exited with level xx"
+
+=head2 METHODS
 
 
 
