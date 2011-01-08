@@ -24,3 +24,4 @@ For the impatient, there are full lists of:
 * [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
 * [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]]
 * [[Official Irssi Documentation|http://irssi.org/documentation]]
+* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]]
