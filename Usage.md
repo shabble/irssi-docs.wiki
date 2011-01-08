@@ -17,5 +17,6 @@ You can also try:
 * [[https://github.com/coekie/irssi-scripts/]]
 * [[https://github.com/shabble/irssi-scripts/]]
 * [[http://www.explodingferret.com/linux/irssi/]]
+* [[https://github.com/msparks/irssiscripts]]
 * [[http://wouter.coekaerts.be/site/irssi/irssi]]
 * [[http://mindboggle.us/irssi/scripts/perl/]]
