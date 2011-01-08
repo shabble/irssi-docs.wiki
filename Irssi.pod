@@ -35,11 +35,15 @@ B<TODO: fix this list with proper package names>
 
 =item 
 
-[[Command]]
+[Command]]
 
-=item [[Ignore]]
+=item
 
-=item [[Ban]]
+[[Ignore]]
+
+=item 
+
+[[Ban]]
 
 =back
 
@@ -58,11 +62,12 @@ For example:
 =head3 Accessors
 
 =over 4
+
 =item C<active_win>
 
 C<my $win = Irssi::active_win();>
 
-returns the currently active L<Irssi::UI::Window>
+returns the currently active L<Irssi::UI::Window|Window>
 
 =item C<active_server>
 
