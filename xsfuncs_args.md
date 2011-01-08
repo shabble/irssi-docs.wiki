@@ -1,3 +1,8 @@
+# Complete list of exposed Irssi functions
+
+These have been extracted automatically from the Irssi source via [a script](https://github.com/shabble/irssi-docs/blob/master/parse_xsfuncs.pl)
+and may not be 100% accurate or useful.  In most cases, useful ones have been documented elsewhere on this wiki, try starting [[here|Home]]
+
 ```perl
     Irssi::Channel::destroy(Irssi::Channel $channel)
     Irssi::Channel::nick_find(Irssi::Channel $channel, string $nick)
