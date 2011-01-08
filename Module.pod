@@ -7,9 +7,6 @@ X<begin header>
 =begin html
 
  <small>[[home]] | 0</small>
- <a href="$('#foo').hide">moo</a>
-<span id="foo">this is a test</span>
-
 
 =end html
 
