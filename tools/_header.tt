@@ -1,5 +1,5 @@
 X<begin header>
-<small>[[home]] | { if ($use_crumbs) {
+=for html <small>[[home]] | { if ($use_crumbs) {
                  my @tmp;
                  foreach my $crumb (@crumbs) {
                      push @tmp, "[[$crumb]]";
