@@ -1,38 +1,36 @@
 __END__
 
-
-
 =head1 Irssi::UI::Window
 
-
+=head2 ATTRIBUTES
 
 C<UI::Window-E<gt>{}>
 
-  refnum - Reference number
-  name - Name
+   refnum - Reference number
+   name - Name
 
-  width - Width
-  height - Height
+   width - Width
+   height - Height
 
-  history_name - Name of named historylist for this window
+   history_name - Name of named historylist for this window
 
-  active - Active window item
-  active_server - Active server
+   active - Active window item
+   active_server - Active server
 
-  servertag - active_server must be either undef or have this same tag
+   servertag - active_server must be either undef or have this same tag
               (unless there's items in this window). This is used by
 	      /WINDOW SERVER -sticky
-  level - Current window level
+   level - Current window level
 
-  sticky_refnum - 1 if reference number is sticky
+   sticky_refnum - 1 if reference number is sticky
 
-  data_level - Current data level
-  hilight_color - Current activity hilight color
+   data_level - Current data level
+   hilight_color - Current activity hilight color
 
-  last_timestamp - Last time timestamp was written in window
-  last_line - Last time text was written in window
+   last_timestamp - Last time timestamp was written in window
+   last_line - Last time text was written in window
 
-  theme_name - Active theme in window, undef = default
+   theme_name - Active theme in window, undef = default
 
 C<UI::TextDest-E<gt>{}>
 
@@ -45,24 +43,25 @@ C<UI::TextDest-E<gt>{}>
   hilight_color - Color for the hilighted text
 
 
+=head2 METHODS
 
+=head3 C<command $cmd>
 
-=head2 C<command $cmd>
+=head3 C<print $str, [$level]>
 
-=head2 C<print $str, [$level]>
-
-=head2 C<items>
+=head3 C<items>
 
 Return a list of items in window.
 
 
-=head2 C<window_create $automatic>
+=head3 C<window_create $automatic>
 
-=head2 C<destroy>
+=head3 C<destroy>
 
 Destroy the window.
 
-=head1 Irssi::Window
+=head2 Irssi::Window
+
 Windowitem::window()
   Returns parent window for window item.
 
