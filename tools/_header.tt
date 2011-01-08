@@ -1,4 +1,3 @@
-X<begin index>
+X<begin header>
 [[home]] | This is a B<header> thing. Time is {$time}
-X<end index>
-
+X<end header>

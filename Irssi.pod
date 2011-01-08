@@ -2,9 +2,9 @@ __END__
 
 =head1 Irssi
 
-X<begin index>
-This is a B<header> thing. Time is 1294523279
-X<end index>
+X<begin header>
+[[home]] | This is a B<header> thing. Time is 1294524086
+X<end header>
 
 
 =head2 DESCRIPTION

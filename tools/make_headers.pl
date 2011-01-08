@@ -53,7 +53,7 @@ sub process_file {
             my $header = build_header($page_title);
             print $wfh $header;
             $done_header = 1;
-
+            print STDERR "Added header successfully\n";
         } elsif ($in_header_block) {
 
             if ($line =~ m/X<end header>/) {
@@ -82,9 +82,14 @@ sub build_header {
     my @title_crumbs = split /::/, $title;
 
     my $template_file = File::Spec->catfile($dir, 'tools', '_header.tt');
-    my $template = Text::Template->new(TYPE => 'FILE',
-                                       SOURCE => $template_file);
-    my %vars = (time => time());
+
+    my $template = Text::Template->new(type   => 'FILE',
+                                       source => $template_file);
+
+    my %vars = 
+      (
+       time => time(),
+      );
     my $header = $template->fill_in(HASH => \%vars);
     if (not defined $header) {
         my $header = join ("\n",
