@@ -15,7 +15,7 @@ X<end header>
 
 =head2 ATTRIBUTES 
 
-C<Chatnet->{}>
+C<Chatnet-E<gt>{}>
 
      type - "CHATNET" text
      chat_type - String ID of chat protocol, for example "IRC"
@@ -31,5 +31,4 @@ C<Chatnet->{}>
 
 =head2 METHODS
 
-
-I<None found yet>
+I<Undocumented>
