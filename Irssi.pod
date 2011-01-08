@@ -2,9 +2,8 @@ __END__
 
 =head1 Irssi
 
-=begin indexblock
-Nothing to see here
-=end indexblock
+X<begin index>
+X<end index>
 
 =head2 DESCRIPTION
 
