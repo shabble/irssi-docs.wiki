@@ -1,48 +1,45 @@
 __END__
 
-
-
 =head1 Irssi::Rawlog
 
-
-
+=head2 ATTRIBUTES
 
 C<Rawlog-E<gt>{}>
 
-  logging - The rawlog is being written to file currently
-  nlines - Number of lines in rawlog
+    logging - The rawlog is being written to file currently
+    nlines - Number of lines in rawlog
 
+=head2 METHODS
 
-
-=head2 C<destroy>
+=head3 C<destroy>
 
 Destroy the rawlog.
 
-=head2 C<get_lines>
+=head3 C<get_lines>
 
 Returns all lines in rawlog.
 
-=head2 C<open $filename>
+=head3 C<open $filename>
 
 Start logging new messages in rawlog to specified file.
 
-=head2 C<close>
+=head3 C<close>
 
 Stop logging to file.
 
-=head2 C<save $filename>
+=head3 C<save $filename>
 
 Save the current rawlog history to specified file.
 
-=head2 C<input $str>
+=head3 C<input $str>
 
 Send `str' to raw log as input text.
 
-=head2 C<output $str>
+=head3 C<output $str>
 
 Send `str' to raw log as output text.
 
-=head2 C<redirect $str>
+=head3 C<redirect $str>
 
 Send `str' to raw log as redirection text.
 
