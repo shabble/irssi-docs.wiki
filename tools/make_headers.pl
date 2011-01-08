@@ -7,7 +7,6 @@ use Text::Template;
 
 use File::Find;
 use File::Spec;
-use File::Temp qw/tempfile/;
 use File::Copy;
 
 my $dir = $ARGV[0] // File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
@@ -28,11 +27,10 @@ sub process_file {
     # only operate on pod files
     return unless $file =~ m/\.pod$/;
 
-    return unless $file =~ m/Ban\.pod/;
+#    return unless $file =~ m/Ban\.pod/;
 
     print "Going to process: $file\n";
     open my $rfh, '<', $fullname or die "Couldn't open $fullname: $!";
-#    my ($outfh, $outfile) = tempfile();
     my $outname = $fullname . '.idx';
     open my $wfh, '>', $outname or die "Couldn't open $outname: $!";
 
@@ -76,7 +74,7 @@ sub process_file {
         print STDERR "Failed to add header.\n";
     }
 
-    exit 1;
+#    exit 1;
 }
 
 sub build_header {

@@ -3,6 +3,14 @@ __END__
 =head1 Irssi::UI::Server
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]] | [[UI]]</small>
+
+=end html
+
+
 X<end header>
 
     Irssi::UI::Server::gui_printtext_after

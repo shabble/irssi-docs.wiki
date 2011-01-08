@@ -3,6 +3,14 @@ __END__
 =head1 Irssi::Windowitem
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]]</small>
+
+=end html
+
+
 X<end header>
 
 The meaning of "window" should be pretty clear, but "window item" is something I
