@@ -1,0 +1,1 @@
+All text copyright foo blah whatever.
