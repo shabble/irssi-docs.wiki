@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::Channel
 
+X<begin header>
+X<end header>
+
 C<Channel-E<gt>{}>
 
   type - "CHANNEL" text

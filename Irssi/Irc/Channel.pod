@@ -1,12 +1,14 @@
 __END__
 
-
-
 =head1 Irssi::Irc::Channel
 
+X<begin header>
+X<end header>
 
 
+=head2 ATTRIBUTES
 
+=head2 METHODS
 
   Irssi::Irc::Channel::ban_get_mask
   Irssi::Irc::Channel::banlist_add

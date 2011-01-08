@@ -2,6 +2,8 @@ __END__
 
 =head1 Random Notes on Irssi Internals.
 
+X<begin header>
+X<end header>
 
 =head2 Display Output
 

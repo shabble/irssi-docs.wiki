@@ -1,10 +1,9 @@
 __END__
 
-
-
 =head1 Irssi::Log
 
-
+X<begin header>
+X<end header>
 
 C<Log-E<gt>{}>
 

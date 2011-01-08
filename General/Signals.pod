@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi Signal Documentation
 
+X<begin header>
+X<end header>
+
 =head2 DESCRIPTION
 
 Perl POD documentation based on the doc/signals.txt documentation supplied with

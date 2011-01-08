@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::Irc::Server
 
+X<begin header>
+X<end header>
+
 =head2 METHODS
 
     Irssi::Irc::Server::ctcp_send_reply

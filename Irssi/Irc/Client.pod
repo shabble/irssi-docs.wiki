@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::Irc::Client
 
+X<begin header>
+X<end header>
+
 =head2 ATTRIBUTES
 
     Client->{}

@@ -1,6 +1,9 @@
 __END__
 
-=head1 Guide To Irssi Scripting
+=head1 Guide To Irssi Scripting.
+
+X<begin header>
+X<end header>
 
 =head2 DESCRIPTION
 
@@ -54,7 +57,7 @@ B<TODO: Also for very short scripts (with -permanent?)>
 
 B<TODO: Quoting rules for vars and things?>
 
-=head2 Loading
+=head3 Loading
 
 Scripts are loaded via C</SCRIPT LOAD I<filename>>.  A default Irssi
 configuration also provides the C</RUN> alias as an alternative to C</SCRIPT
@@ -64,7 +67,7 @@ Loaded scripts will exist in the Irssi namespace as:
 C<Irssi::Script::I<E<lt>nameE<gt>>>, where I<name> is the filename stripped of its
 F<.pl> extension.
 
-=head2 Unloading
+=head3 Unloading
 
 A script can be unloaded via the C</SCRIPT UNLOAD I<name>> command.  The name is
 typically the script filename without the F<.pl> extension, so F<nickcolor.pl>
@@ -80,7 +83,7 @@ function, it will be run just before the script is unloaded and all variables
 destroyed. This can be used to clean up any temporary files, shut down any
 network connections or processes, and restore any Irssi modifications made.
 
-=head1 ANATOMY OF A SCRIPT
+=head2 ANATOMY OF A SCRIPT
 
 In this section, we develop a very simplistic script and look at the
 necessary code.
@@ -91,10 +94,11 @@ wish to read.
 
 B<TODO: Figure out a basic script to use as an example>
 
-=head2 Preamble
+=head3 Preamble
 
 All scripts should contain a header as follows:
 
+```perl
     use strict;
     use warnings;
 
@@ -109,7 +113,7 @@ All scripts should contain a header as follows:
         description => 'Longer script description ',
         license     => 'Public Domain',
     );
-
+```
 The first two lines are optional, but strongly advised. They provide far greater
 error checking and diagnostics should you make a mistake in your code.
 
@@ -121,24 +125,24 @@ Additional parameters passed here with C<qw/.../> can be used to import function
 the current script namespace.
 
 
-=head1 COMMONLY SCRIPTED TASKS
+=head2 COMMONLY SCRIPTED TASKS
 
-=head2 Modifying an input line before sending
+=head3 Modifying an input line before sending
 
 B<TODO: catch "send text", modify it if necessary, signal_emit it>
 
-=head2 Responding to a public message
+=head3 Responding to a public message
 
 B<TODO: catch "messsage public", check params, generate response>
 
-=head2 Responding to a private message
+=head3 Responding to a private message
 
 B<TODO: catch "messsage private", check params, generate response>
 
-=head1 USEFUL THINGS
+=head2 USEFUL THINGS
 
 
-=head2 Dealing with Blocking IO
+=head3 Dealing with Blocking IO
 
 B<TODO: see F<hddtemp.pl> on SIO> - fork and use pipes to communicate. Also
 remember to pidwait the child>

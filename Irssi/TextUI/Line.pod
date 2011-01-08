@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::TextUI::Line
 
+X<begin header>
+X<end header>
+
 =head2 ATTRIBUTES
 
 =head2 METHODS

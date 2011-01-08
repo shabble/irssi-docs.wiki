@@ -2,6 +2,9 @@ __END__
 
 =head1 Formats
 
+X<begin header>
+X<end header>
+
 =head2 COLOURS
 
 Irssi's colors that you can use in text formats, hilights, etc:

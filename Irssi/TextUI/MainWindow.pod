@@ -2,5 +2,8 @@ __END__
 
 =head1 Irssi::TextUI::MainWindow
 
+X<begin header>
+X<end header>
+
 I<Undocumented>
 
