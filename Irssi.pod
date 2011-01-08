@@ -211,11 +211,10 @@ This will hide all public or private messages that match the regexp
 C<"free.*porn"> or the sender's nick contain the word "idiot". Yes, you
 could use /IGNORE instead for both of these C<:)>
 
-You can also use L<Irssi::signal_add_last|/signal_add_last> if you wish to let the
+You can also use L<Irssi::signal_add_last|/signal_add_last> if you wish to let
 Irssi's internal functions be run before yours.
 
-A list of signals that irssi sends can be found in the L<General::Signals>
-documentation.
+A list of signals that irssi sends can be found in the [[Signals]] documentation.
 
 
 =head4 Handling Signals
@@ -233,8 +232,9 @@ For example:
 
     Irssi::signal_add("default command", "my_function");
 
-    Irssi::signal_add("default command", \&my_function);
+    Irssi::signal_add("default command", \\&my_function);
 ```
+
 In all cases, the specified function will be passed arguments in C<@_> as specified
 in [[Signals]].
 
