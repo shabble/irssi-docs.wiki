@@ -8,7 +8,7 @@ X<begin header>
                      push @tmp, "[[$crumb]]";
                  }
                  join " | ", @tmp;
-              }
+              } else { ($SILENTLY) }
 }</small>
 
 =end html
