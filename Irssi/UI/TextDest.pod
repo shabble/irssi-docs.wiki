@@ -1,11 +1,10 @@
 __END__
 
-
-
 =head1 Irssi::UI::TextDest
 
 
+=head2 ATTRIBUTES
 
-
+=head2 METHODS
 
     Irssi::UI::TextDest::print
