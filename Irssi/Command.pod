@@ -1,10 +1,12 @@
 __END__
 
+=head1 Irssi::Command
 
 
+=head2 ATTRIBUTES
 
+C<Command-E<gt>{}>
 
-  Command->{}
      cmd - Command name
      category - Category
 
