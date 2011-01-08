@@ -1,11 +1,15 @@
-# (Unofficial) Irssi Documentation Wiki
+# (Unofficial) Irssi Scripting Documentation Wiki
 
-Currently, there is documentation for the following items:
+This wiki aims to provide a more comprehensive listing and description of the scripting capabilities of the [Irssi](http://irssi.org) IRC Client than is currently
+available elsewhere.  In theory, it should be editable by anyone with a github account, and I encourage users to add further details where possible.
 
- * [[Irssi]]
- * [[Guide]]
- * [[Signals]]
+Currently, the best place to get started is by reading the [[Guide]] page, or beginning with the [[Irssi]] article which contains much of the scripting
+functionality and links to other items.
 
+For those who are looking for documentation on [[Signals]], an annotated list is available, or the full [[automatically extracted list|all_signals]] if you're feeling brave.
+
+Anyone interested in hacking on the Irssi internals themselves, or looking to write a loadable [[Module]] rather than just a script, should have a look at the
+[[Internals]] page.
 
 For the impatient, there are full lists of:
 
