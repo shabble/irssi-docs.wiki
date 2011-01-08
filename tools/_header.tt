@@ -1,5 +1,8 @@
 X<begin header>
-=for html <small>[[home]] | { if ($use_crumbs) {
+
+=begin html
+
+ <small>[[home]] | { if ($use_crumbs) {
                  my @tmp;
                  foreach my $crumb (@crumbs) {
                      push @tmp, "[[$crumb]]";
@@ -7,4 +10,8 @@ X<begin header>
                  join " | ", @tmp;
               }
 }</small>
+
+=end html
+
+
 X<end header>
