@@ -15,3 +15,10 @@ For the impatient, there are full lists of:
 
 * [[Functions|xsfuncs_args]]
 * [[Signals|all_signals]]
+
+## Other Useful Resources
+
+* [[http://scripts.irssi.org/]] - A huge collection of pre-written scripts that may already do what you need.
+* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
+* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]]
+* [[Official Irssi Documentation|http://irssi.org/documentation]]
