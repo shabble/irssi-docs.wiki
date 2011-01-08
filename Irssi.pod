@@ -105,75 +105,69 @@ returns a list of all [[server reconnections|Reconnect]].
 
 returns a list of all [[channels|Channel]].
 
-=back
-
-
-
-=head3 C<queries>
+=item C<queries>
 
 returns a list of all [[queries|Query]].
 
-=head3 C<commands>
+=item C<commands>
 
 returns a list of all [[commands|Command]].
 
-=head3 C<logs>
+=item C<logs>
 
 returns a list of all [[log files|Log]].
 
-=head3 C<ignores>
+=item C<ignores>
 
 returns a list of all [[ignores|Ignore]].
 
-
-=head2 File Accessors
-
-=head3 C<get_gui>
+=item C<get_gui>
 
 Indicates if Irssi has been started with a GUI frontend.
 
 Return values are:
 
-=over
-
-=item C<IRSSI_GUI_NONE> - C<0>
-
-=item C<IRSSI_GUI_TEXT> - C<1>
-
-=item C<IRSSI_GUI_GTK> - C<2>
-
-=item C<IRSSI_GUI_GNOME> - C<3>
-
-=item C<IRSSI_GUI_QT> - C<4>
-
-=item C<IRSSI_GUI_KDE> - C<5>
-
-=back
+    IRSSI_GUI_NONE  0
+    IRSSI_GUI_TEXT  1
+    IRSSI_GUI_GTK   2
+    IRSSI_GUI_GNOME 3
+    IRSSI_GUI_QT    4
+    IRSSI_GUI_KDE   5
 
 The symbolic constants listed above can be accessed from scripts as follows:
 
-    my $is_text = Irssi::get_gui == Irssi::IRSSI_GUI_TEXT;
+```perl
+ my $is_text = Irssi::get_gui == Irssi::IRSSI_GUI_TEXT;
+```
 
-=head3 C<get_irssi_binary>
+=back
+
+=head3 File Accessors
+
+=over 4
+
+=item C<get_irssi_binary>
 
 Returns a string containing the absolute location of the binary that this
 instance of Irssi was invoked from.
 
-=head3 C<get_irssi_config>
+=item C<get_irssi_config>
 
 Returns a string containing the absolute location of the config file that was
 specified or defaulted to when Irssi started up.  Can be modified at startup
 using the C<--config=> commandline option, or defaults to F<~/.irssi/config>.
 
-=head3 C<get_irssi_dir>
+=item C<get_irssi_dir>
 
 Returns a string containing the absolute location of the base directory that was
 specified or defaulted to when Irssi started up.  Can be modified at startup
 using the C<--home=> commandline option, or defaults to F<~/.irssi/>.
 
-=head2 Signals
+=back
 
-See also L<General::Signals>
+=head3 Signals
+
+See also [[Signals|signals]].
 
 Irssi is pretty much based on sending and handling different signals.
 Like when you receive a message from server, say:
@@ -223,37 +217,38 @@ Irssi's internal functions be run before yours.
 A list of signals that irssi sends can be found in the L<General::Signals>
 documentation.
 
-=head3 Handling Signals
 
+=head4 Handling Signals
 
+=over 4
 
-=head4 C<signal_add $sig_name, $func>
+=item C<signal_add $sig_name, $func>
 
 Bind C<$sig_name> to function C<$func>. The C<$func> argument may be either
 a string containing the name of a function to call, or a coderef.
 
 For example:
-
+```perl
     Irssi::signal_add("default command", sub { ... });
 
     Irssi::signal_add("default command", "my_function");
 
     Irssi::signal_add("default command", \&my_function);
-
+```
 In all cases, the specified function will be passed arguments in C<@_> as specified
-in L<General::Signals>.
+in [[Signals]].
 
-=head4 C<signal_add_first $sig_name, $func>
+=item C<signal_add_first $sig_name, $func>
 
 Bind C<$sig_name> to function C<$func>. Call C<$func> as soon as possible when
 the signal is raised.
 
-=head4 C<signal_add_last $sig_name, $func>
+=item C<signal_add_last $sig_name, $func>
 
 Bind C<$sig_name> to function C<$func>. Call C<$func> as late as possible (after
 all other signal handlers).
 
-=head4 C<signal_remove $sig_name, $func>
+=item C<signal_remove $sig_name, $func>
 
 Unbind C<$sig_name> from function C<$func>.
 B<TODO: Can you unbind a signal from a C<sub { ...}> coderef? What happens?>
