@@ -1,6 +1,8 @@
 # (Unofficial) Irssi Scripting Documentation Wiki
 
-This wiki aims to provide a more comprehensive listing and description of the scripting capabilities of the [Irssi](http://irssi.org) IRC Client than is currently
+This wiki is primarily aimed at **scripting** information. If you are looking to learn how to use Irssi, try [[the Usage page|usage]].
+
+It is intended to provide a more comprehensive listing and description of the scripting capabilities of the [Irssi](http://irssi.org) IRC Client than is currently
 available elsewhere.  In theory, it should be editable by anyone with a github account, and I encourage users to add further details where possible.
 
 Currently, the best place to get started is by reading the [[Guide]] page, or beginning with the [[Irssi]] article which contains much of the scripting
