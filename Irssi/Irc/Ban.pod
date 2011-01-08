@@ -2,6 +2,10 @@ __END__
 
 =head1 Irssi::Irc::Ban
 
+X<begin header>
+<small>[[home]] | [[Irssi]] | [[Irc]]</small>
+X<end header>
+
 =head2 ATTRIBUTES
 
 C<Ban-E<gt>{}>

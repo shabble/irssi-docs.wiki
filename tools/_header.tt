@@ -1,3 +1,10 @@
 X<begin header>
-[[home]] | This is a B<header> thing. Time is {$time}
+<small>[[home]] | { if ($use_crumbs) {
+                 my @tmp;
+                 foreach my $crumb (@crumbs) {
+                     push @tmp, "[[$crumb]]";
+                 }
+                 join " | ", @tmp;
+              }
+}</small>
 X<end header>

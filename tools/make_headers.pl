@@ -28,6 +28,8 @@ sub process_file {
     # only operate on pod files
     return unless $file =~ m/\.pod$/;
 
+    return unless $file =~ m/Ban\.pod/;
+
     print "Going to process: $file\n";
     open my $rfh, '<', $fullname or die "Couldn't open $fullname: $!";
 #    my ($outfh, $outfile) = tempfile();
@@ -68,8 +70,11 @@ sub process_file {
     }
     close $rfh;
     close $wfh;
-
-    move($outname, $fullname);
+    if ($done_header) {
+        move($outname, $fullname);
+    } else {
+        print STDERR "Failed to add header.\n";
+    }
 
     exit 1;
 }
@@ -77,20 +82,32 @@ sub process_file {
 sub build_header {
     my ($title) = @_;
 
+    my $template_vars = { use_crumbs => 0 };
+
     $title //= 'UNKNOWN PAGE';
 
+    print STDERR "title is $title\n";
+
     my @title_crumbs = split /::/, $title;
+
+    # the first crumb should be Irssi, or we don't use them.
+    if ($title_crumbs[0] eq 'Irssi') {
+        pop @title_crumbs; # we don't want ourselves listed
+
+        print STDERR "Going to use breadcrumbs: " . join(", ", @title_crumbs) . "\n";
+
+        $template_vars->{use_crumbs} = 1;
+        $template_vars->{crumbs} = \@title_crumbs;
+    }
+
 
     my $template_file = File::Spec->catfile($dir, 'tools', '_header.tt');
 
     my $template = Text::Template->new(type   => 'FILE',
                                        source => $template_file);
+    $template_vars->{time} = time();
 
-    my %vars = 
-      (
-       time => time(),
-      );
-    my $header = $template->fill_in(HASH => \%vars);
+    my $header = $template->fill_in(HASH => $template_vars);
     if (not defined $header) {
         my $header = join ("\n",
                            ("X<begin header>",
