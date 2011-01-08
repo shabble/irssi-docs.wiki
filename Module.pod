@@ -1,0 +1,22 @@
+__END__
+
+=head1 Modules
+
+Irssi loadable modules are quite different from [[scripts|Script]], in that they require compilation and are much less likely to be available "as-is" for your particular setup.  They are typically supplied as source code, which must be compiled before loading.
+
+They are also more powerful than scripts, since they can access any of Irssi's internal functions and datastructures, rather than be limited to the exposed scripting API.
+
+They are generally used to provide scripting support in other languages, such as: 
+
+=over 4
+
+=item 
+
+[[irssi-lua|https://github.com/ahf/irssi-lua]]
+
+=item
+
+[[irssi-python|http://svn.irssi.org/repos/irssi-python/]]
+
+=back
+
