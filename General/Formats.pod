@@ -6,7 +6,7 @@ X<begin header>
 
 =begin html
 
- <small>[[home]] | 0</small>
+ <small>[[home]] | </small>
 
 =end html
 
