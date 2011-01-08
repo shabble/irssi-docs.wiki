@@ -29,11 +29,11 @@ B<TODO: fix this list with proper package names>
 
 =over
 
-=item 
+=item
 
 [[Chatnet]]
 
-=item 
+=item
 
 [[Command]]
 
@@ -41,7 +41,7 @@ B<TODO: fix this list with proper package names>
 
 [[Ignore]]
 
-=item 
+=item
 
 [[Ban]]
 
@@ -85,23 +85,25 @@ returns the currently active [[Irssi::Server|Server]] in active window.
 my @windows = Irssi::windows();
 ```
 
-returns a list of all [[windows|window]
+returns a list of all [[windows|window]]
 
-When called in scalar context ```perl
+When called in scalar context
+```perl
 my $win = Irssi::windows();
-```, only the first window is returned.
+```
+ only the first window is returned.
 
 =item C<servers>
 
-returns a list of all L<servers|Irssi::Server>.
+returns a list of all [[servers|Server]].
 
 =item C<reconnects>
 
-returns a list of all L<server reconnections|Irssi::Reconnect>.
+returns a list of all [[server reconnections|Reconnect]].
 
 =item C<channels>
 
-returns a list of all L<channels|Irssi::Channel>.
+returns a list of all [[channels|Channel]].
 
 =back
 
@@ -109,19 +111,19 @@ returns a list of all L<channels|Irssi::Channel>.
 
 =head3 C<queries>
 
-returns a list of all L<queries|Irssi::Query>.
+returns a list of all [[queries|Query]].
 
 =head3 C<commands>
 
-returns a list of all L<commands|Irssi::Command>.
+returns a list of all [[commands|Command]].
 
 =head3 C<logs>
 
-returns a list of all L<log files|Irssi::Log>.
+returns a list of all [[log files|Log]].
 
 =head3 C<ignores>
 
-returns a list of all L<ignores|Irssi::Ignore>.
+returns a list of all [[ignores|Ignore]].
 
 
 =head2 File Accessors
