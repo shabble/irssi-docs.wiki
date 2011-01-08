@@ -1,12 +1,9 @@
 __END__
 
-
-
 =head1 Irssi::TextUI
 
-
-
-
+X<begin header>
+X<end header>
 
     Irssi::TextUI::deinit
     Irssi::TextUI::init

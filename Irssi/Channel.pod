@@ -5,6 +5,8 @@ __END__
 X<begin header>
 X<end header>
 
+=head2 ATTRIBUTES
+
 C<Channel-E<gt>{}>
 
   type - "CHANNEL" text
@@ -32,7 +34,7 @@ C<Channel-E<gt>{}>
            "channel destroyed" event)
 
 
-
+=head2 METHODS
 
 
 =head2 C<channels_join(channels, automatic)>

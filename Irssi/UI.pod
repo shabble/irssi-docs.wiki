@@ -1,12 +1,13 @@
 __END__
 
-
-
 =head1 Irssi::UI
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
-
+=head2 METHODS
 
     Irssi::UI::deinit
     Irssi::UI::init

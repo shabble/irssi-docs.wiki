@@ -5,6 +5,8 @@ __END__
 X<begin header>
 X<end header>
 
+=head2 ATTRIBUTES
+
 C<Notifylist-E<gt>{}>
 
     mask - Notify nick mask
@@ -14,7 +16,7 @@ C<Notifylist-E<gt>{}>
     ircnets - List of ircnets (strings) the notify is checked
 
 
-
+=head2 METHODS
 
 =head2 C<ircnets_match $ircnet>
 

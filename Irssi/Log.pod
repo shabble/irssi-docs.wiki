@@ -5,6 +5,8 @@ __END__
 X<begin header>
 X<end header>
 
+=head2 ATTRIBUTES
+
 C<Log-E<gt>{}>
 
   fname - Log file name
@@ -17,8 +19,7 @@ C<Log-E<gt>{}>
   temp - Log isn't saved to config file
   items - List of log items
 
-
-
+=head2 METHODS
 
 =head2 C<update>
 

@@ -1,10 +1,11 @@
 __END__
 
-
-
 =head1 Irssi::Ignore
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
 C<Ignore-E<gt>{}>
 
@@ -19,7 +20,7 @@ C<Ignore-E<gt>{}>
   regexp - Regexp pattern matching
   fullword - Pattern matches only full words
 
-
+=head2 METHODS
 
 =head2 C<add_rec>
 

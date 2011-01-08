@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::Windowitem
 
+X<begin header>
+X<end header>
+
 The meaning of "window" should be pretty clear, but "window item" is something I
 couldn't really figure out a better name for :) They're simply something that's
 inside a window, a channel or a query usually.  Windows can have multiple items

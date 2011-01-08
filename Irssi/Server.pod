@@ -1,39 +1,40 @@
 __END__
 
-
-
 =head1 Irssi::Server
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
-Server->{}
+C<Server-E<gt>{}>
 
-  type - "SERVER" text
-  chat_type - String ID of chat protocol, for example "IRC"
+    type - "SERVER" text
+    chat_type - String ID of chat protocol, for example "IRC"
 
-  (..contains all the same data as Connect above..)
+    (..contains all the same data as Connect above..)
 
-  connect_time - Time when connect() to server finished
-  real_connect_time - Time when server sent "connected" message
+    connect_time - Time when connect() to server finished
+    real_connect_time - Time when server sent "connected" message
 
-  tag - Unique server tag
-  nick - Current nick
+    tag - Unique server tag
+    nick - Current nick
 
-  connected - Is connection finished? 1|0
-  connection_lost - Did we lose the connection (1) or was
-                    the connection just /DISCONNECTed (0)
+    connected - Is connection finished? 1|0
+    connection_lost - Did we lose the connection (1) or was
+                      the connection just /DISCONNECTed (0)
 
-  rawlog - Rawlog object for the server
+    rawlog - Rawlog object for the server
 
-  version - Server version
-  last_invite - Last channel we were invited to
-  server_operator - Are we server operator (IRC op) 1|0
-  usermode_away - Are we marked as away? 1|0
-  away_reason - Away reason message
-  banned - Were we banned from this server? 1|0
-  lag - Current lag to server in milliseconds
+    version - Server version
+    last_invite - Last channel we were invited to
+    server_operator - Are we server operator (IRC op) 1|0
+    usermode_away - Are we marked as away? 1|0
+    away_reason - Away reason message
+    banned - Were we banned from this server? 1|0
+    lag - Current lag to server in milliseconds
 
-
+=head2 METHODS
 
 =head2 C<channels>
 

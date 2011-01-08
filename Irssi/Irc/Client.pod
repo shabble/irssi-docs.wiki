@@ -7,7 +7,7 @@ X<end header>
 
 =head2 ATTRIBUTES
 
-    Client->{}
+C<Client-E<gt>{}>
 
       nick - nick of the client
       host - host of the client

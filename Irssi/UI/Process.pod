@@ -2,6 +2,9 @@ __END__
 
 =head1 Irssi::UI::Process
 
+X<begin header>
+X<end header>
+
 =head2 ATTRIBUTES
 
 C<Process-E<gt>{}>

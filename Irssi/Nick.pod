@@ -1,10 +1,11 @@
 __END__
 
-
-
 =head1 Irssi::Nick
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
 C<Nick-E<gt>{}>
 
@@ -22,4 +23,4 @@ C<Nick-E<gt>{}>
   last_check - timestamp when last checked gone/ircop status.
   send_massjoin - Waiting to be sent in a "massjoin" signal, 1 or 0
 
-
+=head2 METHODS

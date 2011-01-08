@@ -5,6 +5,8 @@ __END__
 X<begin header>
 X<end header>
 
+=head2 ATTRIBUTES
+
 =head2 METHODS
 
     Irssi::Irc::Server::ctcp_send_reply

@@ -5,6 +5,7 @@ __END__
 X<begin header>
 X<end header>
 
+=head2 ATTRIBUTES
 
 =head2 C<Dcc-E<gt>{}>
 
@@ -57,7 +58,7 @@ X<end header>
   waitforend - File is sent, just wait for the replies from the other side
   gotalldata - Got all acks from the other end
 
-
+=head2 METHODS
 
 =head2 C<destroy>
 

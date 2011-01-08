@@ -2,7 +2,10 @@ __END__
 
 =head1 Irssi::Logitem
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
 C<Logitem-E<gt>{}>
 
@@ -10,5 +13,5 @@ C<Logitem-E<gt>{}>
      name - Name
      servertag - Server tag
 
-
+=head2 METHODS
 

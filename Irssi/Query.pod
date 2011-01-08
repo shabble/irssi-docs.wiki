@@ -1,30 +1,35 @@
 __END__
 
-
-
 =head1 Irssi::Query
 
+X<begin header>
+X<end header>
+
+=head2 ATTRIBUTES
+
+C<Query-E<gt>{}>
+
+    type - "QUERY" text
+    chat_type - String ID of chat protocol, for example "IRC"
+   
+    (..contains all the same data as Windowitem above..)
+   
+    address - Host address of the queries nick
+    server_tag - Server tag used for this nick (doesn't get erased if
+                 server gets disconnected)
+    unwanted - 1 if the other side closed or some error occured (DCC chats)
 
 
-Query->{}
-  type - "QUERY" text
-  chat_type - String ID of chat protocol, for example "IRC"
+=head2 METHODS
 
-  (..contains all the same data as Windowitem above..)
+=over 4
 
-  address - Host address of the queries nick
-  server_tag - Server tag used for this nick (doesn't get erased if
-               server gets disconnected)
-  unwanted - 1 if the other side closed or some error occured (DCC chats)
-
-
-
-
-=head2 C<destroy>
+=item C<destroy>
 
 Destroy the query.
 
-=head2 C<query_change_server $server>
+=itemC<query_change_server $server>
 
 Change the active server of the query.
 
+=back

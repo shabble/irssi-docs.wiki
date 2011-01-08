@@ -1,9 +1,11 @@
 __END__
 
-
-
 =head1 Irssi::Script
 
+X<begin header>
+X<end header>
+
+I<Undocumented>
 
 
 

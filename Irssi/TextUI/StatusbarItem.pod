@@ -1,16 +1,17 @@
 __END__
 
-
-
 =head1 Irssi::TextUI::StatusbarItem
 
+X<begin header>
+X<end header>
 
+=head2 ATTRIBUTES
 
+=head2 METHODS
 
+=over 4
 
-
-
-=head2 C<default_handler>
+=item C<default_handler>
 
 =over
 
@@ -26,4 +27,4 @@ __END__
 
 =back
 
-
+=back

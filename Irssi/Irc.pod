@@ -1,16 +1,9 @@
 __END__
 
-
-
 =head1 Irssi::Irc
 
-
-
-
-
-
-
-
+X<begin header>
+X<end header>
 
 =head2 TODO
 
@@ -35,17 +28,10 @@ __END__
     Irssi::Irc::notifylist_ison
     Irssi::Irc::notifylist_remove
 
+=head2 METHODS
+
 =head2 Accessors
 
 =head3 C<dccs>
 
 returns a list of all L<DCC connections|Irssi::Irc::Dcc>
-
-
-
-All the content of this site is copyright E<copy> 2000-2010 L<The Irssi
-project|http://irssi.org>.
-
-Formatting to POD and linking by Tom Feist
- L<shabble+irssi@metavore.org|mailto:shabble+irssi@metavore.org>
-
