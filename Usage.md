@@ -7,7 +7,7 @@ Try checking through the following list:
 * [[Official Newbie Startup Guide|http://irssi.org/documentation/faq]]
 * [[Using Irssi Efficiently with GNU Screen|http://quadpoint.org/articles/irssi]]
 * [[Understanding Split Windows in Irssi|http://quadpoint.org/articles/irssisplit]]
-
+* [[Irssi Settings and their Meaning|http://irssi.org/documentation/settings]]
 ## Finding Scripts
 
 The most obvious location is [[http://scripts.irssi.org]], but there are some useful scripts that are not currently in the repository.
