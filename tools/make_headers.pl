@@ -7,6 +7,8 @@ use Text::Template;
 
 use File::Find;
 use File::Spec;
+use File::Temp qw/tempfile/;
+use File::Copy;
 
 my $dir = $ARGV[0] // File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
 
@@ -20,6 +22,68 @@ sub process_file {
     # ignore ourselves
     return if $dir =~ m/tools$/;
 
-    print "Going to process: $file\n";
+    # only files
+    return unless -f $fullname;
 
+    # only operate on pod files
+    return unless $file =~ m/\.pod$/;
+
+    print "Going to process: $file\n";
+    open my $rfh, '<', $fullname or die "Couldn't open $fullname: $!";
+#    my ($outfh, $outfile) = tempfile();
+    my $outname = $fullname . '.idx';
+    open my $wfh, '>', $outname or die "Couldn't open $outname: $!";
+
+    my $in_header_block = 0;
+    my $done_header = 0;
+
+    my $header = build_header();
+
+
+    while (my $line = <$rfh>) {
+
+        if ($line =~ m/X<begin header>/) {
+            $in_header_block = 1;
+        }
+
+        if ($in_header_block and not $done_header) {
+
+            print $wfh $header;
+            $done_header = 1;
+
+        } elsif ($in_header_block) {
+
+            if ($line =~ m/X<end header>/) {
+                $in_header_block = 0;
+            }
+            next;
+        } else {
+            print $wfh $line;
+        }
+
+
+    }
+    close $rfh;
+    close $wfh;
+
+    move($outname, $fullname);
+
+    exit 1;
+}
+
+sub build_header {
+    my $template_file = File::Spec->catfile($dir, 'tools', '_header.tt');
+    my $template = Text::Template->new(TYPE => 'FILE',
+                                       SOURCE => $template_file);
+    my %vars = (time => time());
+    my $header = $template->fill_in(HASH => \%vars);
+    if (not defined $header) {
+        my $header = join ("\n",
+                           ("X<begin header>",
+                            "Header Failed: $Text::Template::ERROR",
+                            "X<end header>",
+                            "",
+                           ));
+    }
+    return $header;
 }
