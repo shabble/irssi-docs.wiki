@@ -35,7 +35,7 @@ B<TODO: fix this list with proper package names>
 
 =item 
 
-[Command]]
+[[Command]]
 
 =item
 
@@ -61,26 +61,33 @@ For example:
 
 =head3 Accessors
 
+Global accessors for properties of the Irssi instance as a whole.
+
 =over 4
 
 =item C<active_win>
 
-C<my $win = Irssi::active_win();>
-
-returns the currently active L<Irssi::UI::Window|Window>
+```perl
+my $win = Irssi::active_win();
+```
+returns the currently active [[Irssi::UI::Window|Window]]
 
 =item C<active_server>
 
-C<my $server = Irssi::active_server();>
-
-returns the currently active L<Irssi::Server> in active window.
+```perl
+my $server = Irssi::active_server();
+```
+returns the currently active [[Irssi::Server|Server]] in active window.
 
 =item C<windows>
 
-C<my @windows = Irssi::windows();>
-returns a list of all L<windows|Irssi::UI::Window>.
+```perl
+my @windows = Irssi::windows();
+```
 
-When called in scalar context C<my $win = Irssi::windows();>, only the first
+returns a list of all [[windows|window]
+
+When called in scalar context ```perl my $win = Irssi::windows();```, only the first
 window is returned.
 
 =item C<servers>
