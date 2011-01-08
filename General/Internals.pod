@@ -22,7 +22,7 @@ Some of these things are:
 
 =back
 
-==head3 Message Levels
+=head3 Message Levels
 
 Message levels are defined in F<src/core/levels.h> and some
 support functions in F<src/core/levels.c>
