@@ -187,13 +187,15 @@ Irssi::signal_add('my signal',
                   sub { my $arg = shift; print "I got my signal with $arg" });
 ...
 ```
-F<script_b.pl> B<NB: must be loaded after F<script_a>, so the signal is registered>
+F<script_b.pl> 
 
 ```perl
 ...
 Irssi::signal_emit('my signal', 'hello from script B!');
 ...
 ```
+
+B<NB: must be loaded after F<script_a>, so the signal is registered>
 
 =head3 Using Functions
 
