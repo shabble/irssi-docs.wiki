@@ -30,11 +30,11 @@ They are generally used to provide scripting support in other languages, such as
 
 =item
 
-[[irssi-lua|https://github.com/ahf/irssi-lua]][[external_link.png]]
+[[irssi-lua|https://github.com/ahf/irssi-lua]][[img/external_link.png]]
 
 =item
 
-[[irssi-python|http://svn.irssi.org/repos/irssi-python/]][[external_link.png]]
+[[irssi-python|http://svn.irssi.org/repos/irssi-python/]][[img/external_link.png]]
 
 =back
 
