@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Reconnect|#Irssi::Reconnect]]
-      * [[ATTRIBUTES|#ATTRIBUTES]]
+   * [[Irssi::Reconnect|Reconnect#Irssi::Reconnect]]
+      * [[ATTRIBUTES|Reconnect#ATTRIBUTES]]
 
 
 X<end header>

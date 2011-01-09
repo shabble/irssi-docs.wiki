@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Logitem|#Irssi::Logitem]]
-      * [[ATTRIBUTES|#ATTRIBUTES]]
-      * [[METHODS|#METHODS]]
+   * [[Irssi::Logitem|Logitem#Irssi::Logitem]]
+      * [[ATTRIBUTES|Logitem#ATTRIBUTES]]
+      * [[METHODS|Logitem#METHODS]]
 
 
 X<end header>

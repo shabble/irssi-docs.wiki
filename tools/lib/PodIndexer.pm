@@ -45,12 +45,15 @@ sub _toc {
 }
 
 sub index_as_html {
-    my ($self) = @_;
+    my ($self, $filepath) = @_;
     $self->_generate_index;
     my $index = $self->_toc;
     my $output = '';
     my $depth = 1;
     my $prev_depth = 1;
+
+    $filepath =~ s|.*?/([^/]+)\.pod$|$1|;
+
 
     #print "<ul>\n";
 
@@ -61,7 +64,7 @@ sub index_as_html {
 
         my $indent = " " x ($depth * 3);
         $output .= $indent;
-        $output .= "* [[$name|$anchor]]\n";
+        $output .= "* [[$name|$filepath#$anchor]]\n";
 
 
 
@@ -99,7 +102,6 @@ sub _process_node {
 
                 my $child_link = $child;
                 $child_link =~ tr/ /_/;
-                $child_link = "#$child_link";
                 push @{$toc}, [ $child, $child_link, $level ];
                 $self->_pending(0);
 

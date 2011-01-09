@@ -11,11 +11,11 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc|#Irssi::Irc]]
-      * [[TODO|#TODO]]
-      * [[METHODS|#METHODS]]
-      * [[Accessors|#Accessors]]
-         * [[dccs|#dccs]]
+   * [[Irssi::Irc|Irc#Irssi::Irc]]
+      * [[TODO|Irc#TODO]]
+      * [[METHODS|Irc#METHODS]]
+      * [[Accessors|Irc#Accessors]]
+         * [[dccs|Irc#dccs]]
 
 
 X<end header>

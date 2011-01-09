@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Server|#Irssi::Irc::Server]]
-      * [[ATTRIBUTES|#ATTRIBUTES]]
-      * [[METHODS|#METHODS]]
+   * [[Irssi::Irc::Server|Server#Irssi::Irc::Server]]
+      * [[ATTRIBUTES|Server#ATTRIBUTES]]
+      * [[METHODS|Server#METHODS]]
 
 
 X<end header>

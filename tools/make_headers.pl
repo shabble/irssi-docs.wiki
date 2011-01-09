@@ -126,6 +126,6 @@ sub build_index {
     my ($file) = @_;
     my $indexer = PodIndexer->new;
     $indexer->parse_from_file($file);
-    return $indexer->index_as_html();
+    return $indexer->index_as_html($file);
 
 }

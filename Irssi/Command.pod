@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Command|#Irssi::Command]]
-      * [[ATTRIBUTES|#ATTRIBUTES]]
+   * [[Irssi::Command|Command#Irssi::Command]]
+      * [[ATTRIBUTES|Command#ATTRIBUTES]]
 
 
 X<end header>
