@@ -11,13 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Windowitem|Windowitem#Irssi::Windowitem]]
-      * [[print $str, [$level]|Windowitem#print_$str,_[$level]]]
-      * [[command $cmd|Windowitem#command_$cmd]]
-      * [[set_active|Windowitem#set_active]]
-      * [[change_server $server|Windowitem#change_server_$server]]
-      * [[is_active|Windowitem#is_active]]
-      * [[get_dcc $item|Windowitem#get_dcc_$item]]
 
 
 X<end header>

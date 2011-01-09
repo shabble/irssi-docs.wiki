@@ -11,9 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::TextUI::StatusbarItem|StatusbarItem#Irssi::TextUI::StatusbarItem]]
-      * [[ATTRIBUTES|StatusbarItem#ATTRIBUTES]]
-      * [[METHODS|StatusbarItem#METHODS]]
 
 
 X<end header>

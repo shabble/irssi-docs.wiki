@@ -11,20 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Channel|Channel#Irssi::Channel]]
-      * [[ATTRIBUTES|Channel#ATTRIBUTES]]
-      * [[METHODS|Channel#METHODS]]
-      * [[channels_join(channels, automatic)|Channel#channels_join(channels,_automatic)]]
-      * [[destroy|Channel#destroy]]
-      * [[bans|Channel#bans]]
-      * [[ban_get_mask $nick|Channel#ban_get_mask_$nick]]
-      * [[banlist_add $ban, $nick, $time|Channel#banlist_add_$ban,_$nick,_$time]]
-      * [[banlist_remove $ban|Channel#banlist_remove_$ban]]
-      * [[nick_insert $nick, $op, $voice, $send_massjoin|Channel#nick_insert_$nick,_$op,_$voice,_$send_massjoin]]
-      * [[nick_remove $nick|Channel#nick_remove_$nick]]
-      * [[nick_find $nick|Channel#nick_find_$nick]]
-      * [[nick_find_mask $mask|Channel#nick_find_mask_$mask]]
-      * [[nicks|Channel#nicks]]
 
 
 X<end header>

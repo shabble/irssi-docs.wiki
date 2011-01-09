@@ -11,36 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Guide To Irssi Scripting.|Guide#Guide_To_Irssi_Scripting.]]
-      * [[DESCRIPTION|Guide#DESCRIPTION]]
-      * [[LOADING AND UNLOADING SCRIPTS|Guide#LOADING_AND_UNLOADING_SCRIPTS]]
-         * [[File Locations|Guide#File_Locations]]
-            * [[Autorunning Scripts|Guide#Autorunning_Scripts]]
-         * [[Testing|Guide#Testing]]
-            * [[/SCRIPT EXEC|Guide#/SCRIPT_EXEC]]
-         * [[Loading|Guide#Loading]]
-         * [[Unloading|Guide#Unloading]]
-      * [[ANATOMY OF A SCRIPT|Guide#ANATOMY_OF_A_SCRIPT]]
-         * [[Preamble|Guide#Preamble]]
-      * [[COMMONLY SCRIPTED TASKS|Guide#COMMONLY_SCRIPTED_TASKS]]
-         * [[Modifying an input line before sending|Guide#Modifying_an_input_line_before_sending]]
-         * [[Responding to a public message|Guide#Responding_to_a_public_message]]
-         * [[Responding to a private message|Guide#Responding_to_a_private_message]]
-      * [[USEFUL THINGS|Guide#USEFUL_THINGS]]
-         * [[Dealing with Blocking IO|Guide#Dealing_with_Blocking_IO]]
-      * [[Getting the Response Value of a Remote Command|Guide#Getting_the_Response_Value_of_a_Remote_Command]]
-      * [[Getting the Response Value of a Local Command|Guide#Getting_the_Response_Value_of_a_Local_Command]]
-      * [[Sharing Code Between Scripts|Guide#Sharing_Code_Between_Scripts]]
-         * [[Using Signals|Guide#Using_Signals]]
-         * [[Using Functions|Guide#Using_Functions]]
-      * [[If In Doubt, Dump!|Guide#If_In_Doubt,_Dump!]]
-      * [[Making Scripts Act Native|Guide#Making_Scripts_Act_Native]]
-         * [[Provide Help|Guide#Provide_Help]]
-         * [[Use Tab Completion|Guide#Use_Tab_Completion]]
-         * [[Use Settings for Customisation|Guide#Use_Settings_for_Customisation]]
-         * [[Use Subcommands to Group Script Functionality|Guide#Use_Subcommands_to_Group_Script_Functionality]]
-      * [[THANKS|Guide#THANKS]]
-      * [[OTHER RESOURCES|Guide#OTHER_RESOURCES]]
 
 
 X<end header>

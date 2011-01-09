@@ -12,9 +12,18 @@ use File::Copy;
 use lib qw(tools/lib lib);
 use PodIndexer;
 
-my $dir = $ARGV[0] // File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
+use Getopt::Long;
 
-File::Find::find(\&process_file, ($dir));
+# getopt variables
+my ($o_dir, $o_crumbs, $o_index) = (undef, 1, 0);
+
+GetOptions("dir=s" => \$o_dir,
+           "bread-crumbs" => \$o_crumbs,
+           'index' => \$o_index);
+
+$o_dir //= File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
+
+File::Find::find(\&process_file, ($o_dir));
 
 sub process_file {
     my $file     = $_;
@@ -53,8 +62,10 @@ sub process_file {
         }
 
         if ($in_header_block and not $done_header) {
-            my $header = build_header($fullname, $page_title);
-            print $wfh $header;
+            if ($o_crumbs) {
+                my $header = build_header($fullname, $page_title);
+                print $wfh $header;
+            }
             $done_header = 1;
             print STDERR "Added header successfully\n";
         } elsif ($in_header_block) {
@@ -102,13 +113,16 @@ sub build_header {
     }
 
 
-    my $template_file = File::Spec->catfile($dir, 'tools', '_header.tt');
+    my $template_file = File::Spec->catfile($o_dir, 'tools', '_header.tt');
 
     my $template = Text::Template->new(type   => 'FILE',
                                        source => $template_file);
     $template_vars->{time} = time();
-    $template_vars->{index} = build_index($fullname);
-
+    my $index = '';
+    if ($o_index) {
+        $index = build_index($fullname);
+    }
+    $template_vars->{index} = $index;
 
     my $header = $template->fill_in(HASH => $template_vars);
     if (not defined $header) {

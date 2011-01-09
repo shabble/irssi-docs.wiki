@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::TextUI::LineCache|LineCache#Irssi::TextUI::LineCache]]
 
 
 X<end header>

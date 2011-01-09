@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::UI::Server|Server#Irssi::UI::Server]]
 
 
 X<end header>

@@ -11,10 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Random Notes on Irssi Internals.|Internals#Random_Notes_on_Irssi_Internals.]]
-      * [[Code Organisation|Internals#Code_Organisation]]
-      * [[Display Output|Internals#Display_Output]]
-         * [[Message Levels|Internals#Message_Levels]]
 
 
 X<end header>
