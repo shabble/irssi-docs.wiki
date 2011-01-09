@@ -290,7 +290,7 @@ word"> signal and return a list of completion candidates.
         Irssi::signal_stop;
     }
 
-    Irssi::signal_add_first('complete word',  \&do_complete);
+    Irssi::signal_add_first('complete word',  \\&do_complete);
 ```
 I<This snippet taken from
 L<F<complete_lastspoke.pl>|http://scripts.irssi.org/scripts/complete_lastspoke.pl>
@@ -327,8 +327,8 @@ subcommands contained within it.
 
 The following example demonstrates how to use subcommands from within a script:
 ```perl
-    Irssi::command_bind("foo bar", \&subcmd_bar);
-    Irssi::command_bind("foo", \&subcmd_handler);
+    Irssi::command_bind("foo bar", \\&subcmd_bar);
+    Irssi::command_bind("foo", \\&subcmd_handler);
 
     sub subcmd_handler {
         my ($data, $server, $item) = @_;
