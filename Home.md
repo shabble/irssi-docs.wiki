@@ -32,8 +32,15 @@ For the impatient, there are full lists of:
 
 ## Other Useful Resources
 
-* [[http://scripts.irssi.org/]][[external_link.png]] - A huge collection of pre-written scripts that may already do what you need.
-* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]][[external_link.png]]
-* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]][[external_link.png]]
-* [[Official Irssi Documentation|http://irssi.org/documentation]][[external_link.png]]
-* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[external_link.png]]
+* [[http://scripts.irssi.org/]][[img/external_link.png]] - A huge collection of
+pre-written scripts that may already do what you need.
+  
+* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
+[[img/external_link.png]]
+  
+* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]]
+[[img/external_link.png]]
+* [[Official Irssi Documentation|http://irssi.org/documentation]]
+[[img/external_link.png]]
+* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]]
+[[img/external_link.png]]
