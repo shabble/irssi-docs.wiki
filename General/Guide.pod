@@ -247,7 +247,7 @@ A slight variation on the theme, is:
 This allows you to refer to functions in the Irssi namespace without having to
 prepend C<Irssi::> each time.
 
-=head2 Making Scripts Act Native
+=head2 Making Scripts Look Native
 
 An important part of creating a good script is to make it behave as though it
 were a part of Irssi. Adhering to some of the standard conventions can make this
@@ -320,6 +320,42 @@ Secondly, it has no effect until the script is reloaded, leading to confusion.
 A much better alternative is to use Irssi's inbuilt settings mechanism to allow
 users to set these parameters from within Irssi, as well as to C</SAVE> their
 settings for subsequent invocations.
+
+See [[Irssi#Settings]] for the full details of what setting data-types are
+available.
+
+```perl
+  my $str_cache;
+  Irssi::settings_add_str("myscript", "my_str_var", "some default");
+
+  Irssi::signal_add('setup changed', \\&reload_settings);
+  sub reload_settings {
+      $str_cache = Irssi::settings_get_str('my_str_var');
+  }
+
+  ...
+
+  sub do_something {
+      # if we change the value, other things may need to
+      # know
+      Irssi::settings_set_str('my_str_var', $something);
+      Irssi::signal_emit('setup changed');
+  }
+```
+
+In the example above, a string setting is first registered, and given a
+category and default value.  The default value is only applied when
+the setting is first added, or via C</SET -default $var>.
+
+A signal handler is then registered to listen for config changes, and to
+re-read the cached value of our variable when signalled.
+
+The C<setup changed> signal does not provide any indication of I<what> changed,
+so all settings must be checked when the signal arrives.
+
+The last section of the example, the C<do_something()> function, changes
+the value of our setting, and then triggers the signal to ensure all other
+code is aware of the change.
 
 B<TODO: different types of settings>
 
