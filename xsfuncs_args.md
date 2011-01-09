@@ -1,7 +1,11 @@
 # Complete list of exposed Irssi functions
 
 These have been extracted automatically from the Irssi source via [a script](https://github.com/shabble/irssi-docs/blob/master/parse_xsfuncs.pl)
-and may not be 100% accurate or useful.  In most cases, useful ones have been documented elsewhere on this wiki, try starting [[here|Home]]
+and may not be 100% accurate or useful.  In most cases, useful ones have been
+documented elsewhere on this wiki, try starting at [[here|Irssi]].
+
+Functions marked with a C<*> prefix are unlikely to be of any use in normal
+scripting, and will probably remain undocumented.
 
 ```perl
     Irssi::Channel::destroy(Irssi::Channel $channel)
@@ -10,17 +14,21 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::Channel::nick_insert(Irssi::Channel $channel, Irssi::Nick $nick)
     Irssi::Channel::nick_remove(Irssi::Channel $channel, Irssi::Nick $nick)
     Irssi::Channel::nicks(Irssi::Channel $channel)
+
     Irssi::EXPAND_FLAG_IGNORE_EMPTY()
     Irssi::EXPAND_FLAG_IGNORE_REPLACES()
     Irssi::EXPAND_FLAG_RECURSIVE_MASK()
+
     Irssi::INPUT_READ()
     Irssi::INPUT_WRITE()
+
     Irssi::IRSSI_GUI_GNOME()
     Irssi::IRSSI_GUI_GTK()
     Irssi::IRSSI_GUI_KDE()
     Irssi::IRSSI_GUI_NONE()
     Irssi::IRSSI_GUI_QT()
     Irssi::IRSSI_GUI_TEXT()
+
     Irssi::Ignore::add_rec(Irssi::Ignore $rec)
     Irssi::Ignore::update_rec(Irssi::Ignore $rec)
     Irssi::Irc::Channel::ban_get_mask(Irssi::Irc::Channel $channel, string $nick, int $ban_type)
@@ -28,15 +36,19 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::Irc::Channel::banlist_remove(Irssi::Irc::Channel $channel, string $ban, string $nick)
     Irssi::Irc::Channel::bans(Irssi::Irc::Channel $channel)
     Irssi::Irc::Channel::nick_insert(Irssi::Irc::Channel $channel, string $nick, int $op, int $halfop, int $voice, int $send_massjoin)
+
     Irssi::Irc::Dcc::close(Irssi::Irc::Dcc $dcc)
     Irssi::Irc::Dcc::destroy(Irssi::Irc::Dcc $dcc)
     Irssi::Irc::Dcc::init_rec(Irssi::Irc::Dcc $dcc, Irssi::Irc::Server $server, Irssi::Irc::Dcc::Chat $chat, string $nick, string $arg)
     Irssi::Irc::Dcc::reject(Irssi::Irc::Dcc $dcc, Irssi::Irc::Server $server)
+
     Irssi::Irc::MASK_DOMAIN()
     Irssi::Irc::MASK_HOST()
     Irssi::Irc::MASK_NICK()
     Irssi::Irc::MASK_USER()
+
     Irssi::Irc::Notifylist::ircnets_match(Irssi::Irc::Notifylist $rec, string $ircnet)
+
     Irssi::Irc::Server::ctcp_send_reply(Irssi::Irc::Server $server, string $data)
     Irssi::Irc::Server::get_channels(Irssi::Irc::Server $server)
     Irssi::Irc::Server::isupport(Irssi::Irc::Server $server, string $name)
@@ -63,9 +75,9 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::Irc::dcc_type2str(int $type)
     Irssi::Irc::dcc_unregister_type(string $type)
     Irssi::Irc::dccs()
-    Irssi::Irc::deinit()
+*    Irssi::Irc::deinit()
     Irssi::Irc::get_mask(string $nick, string $address, int $flags)
-    Irssi::Irc::init()
+*    Irssi::Irc::init()
     Irssi::Irc::modes_join(Irssi::Irc::Server $server, string $old, string $mode, int $channel)
     Irssi::Irc::notifies()
     Irssi::Irc::notifylist_add(string $mask, string $ircnets, int $away_check, int $idle_check_time)
@@ -163,8 +175,8 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::TextUI::TextBufferView::set_bookmark_bottom(Irssi::TextUI::TextBufferView $view, string $name)
     Irssi::TextUI::TextBufferView::set_default_indent(Irssi::TextUI::TextBufferView $view, int $default_indent, int $longword_noindent)
     Irssi::TextUI::TextBufferView::set_scroll(Irssi::TextUI::TextBufferView $view, int $scroll)
-    Irssi::TextUI::deinit()
-    Irssi::TextUI::init()
+*    Irssi::TextUI::deinit()
+*    Irssi::TextUI::init()
     Irssi::UI::Server::gui_printtext_after(Irssi::Server $server, string $target, Irssi::TextUI::Line $prev, int $level, string $str)
     Irssi::UI::Server::term_refresh_freeze()
     Irssi::UI::Server::term_refresh_thaw()
@@ -196,8 +208,8 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::UI::Window::set_name(Irssi::UI::Window $window, string $name)
     Irssi::UI::Window::set_refnum(Irssi::UI::Window $window, int $refnum)
     Irssi::UI::Window::view(Irssi::UI::Window $window)
-    Irssi::UI::deinit()
-    Irssi::UI::init()
+*    Irssi::UI::deinit()
+*    Irssi::UI::init()
     Irssi::UI::processes()
     Irssi::Window::format_create_dest(Irssi::UI::Window $window, int $level)
     Irssi::Windowitem::activity(Irssi::Windowitem $item, int $data_level, string $hilight_color)
@@ -232,7 +244,7 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::ctcp_register(string $name)
     Irssi::ctcp_unregister(string $name)
     Irssi::current_theme()
-    Irssi::deinit()
+*    Irssi::deinit()
     Irssi::expando_create(string $key, SVptr $func, SVptr $signals)
     Irssi::expando_destroy(string $name)
     Irssi::format_create_dest(string $target, int $level, Irssi::UI::Window $window)
@@ -248,11 +260,11 @@ and may not be 100% accurate or useful.  In most cases, useful ones have been do
     Irssi::gui_printtext(int $xpos, int $ypos, string $str)
     Irssi::ignore_check(string $nick, string $host, string $channel, string $text, int $level)
     Irssi::ignores()
-    Irssi::init()
+*    Irssi::init()
     Irssi::input_add(int $source, int $condition, SVptr $func, SVptr $data)
     Irssi::input_remove(int $tag)
     Irssi::level2bits(string $str)
-    Irssi::log_create_rec(string $fname, int $level)
+*    Irssi::log_create_rec(string $fname, int $level)
     Irssi::log_find(string $fname)
     Irssi::logs()
     Irssi::mask_match(string $mask, string $nick, string $user, string $host)
