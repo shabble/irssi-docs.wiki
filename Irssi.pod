@@ -517,20 +517,20 @@ L</Message Levels> for a list of the Perl equivalents.
 =item C<size>
 
 A size type, used for specifying buffer and file sizes in bytes, or octets.
-It must be a non-negative integer, optionally followed without whiespace by a
-unit specifier of the following:
+It must be a non-negative integer, and must followed without whiespace by a
+unit specifier that matches one of the following:
 
-    g[bytes]
-    m[bytes]
-    k[bytes]
-    b[ytes]
+    g[bytes] - 2**30
+    m[bytes] - 2**20
+    k[bytes] - 2**10
+    b[ytes]  - 2**8
 
-If a unit specifier is not provided, I<kbytes> are assumed.
+Values without unit specifiers will appear to be set, but will return C<0> to
+the accessor functions.
 
-Note that unlike 
-An optional suffix of C<bytes>, C<kbytes>, C<mbytes>, or C<gbytes> can be used
-to set the size accordingly. Note that sizes are given using the exponent of 2
-scheme, rather than the decimal C<$x * 1000> system.
+Also note that unlike the time data-type, multiple values such as C<1Mb500kb>
+B<cannot> be strung together. Nor can fractional units be used.  If in doubt,
+pick a smaller specifier, and use more of it.
 
 =back
 
