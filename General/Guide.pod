@@ -41,7 +41,7 @@ I<This tip was provided by C<Rhonda> on Freenode/#irssi>.
 
 =head4 C</SCRIPT EXEC>
 
-The C<SCRIPT EZEC> command allows you to test various simple ideas straight from
+The C<SCRIPT EXEC> command allows you to test various simple ideas straight from
 the Irssi interface.  It can also be used to register signal handlers and
 commands if run with the C<-permanent> option.
 
