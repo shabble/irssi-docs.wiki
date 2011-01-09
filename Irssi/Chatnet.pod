@@ -3,18 +3,6 @@ __END__
 =head1 Irssi::Chatnet
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Chatnet#ATTRIBUTES]]
-      [[METHODS|Chatnet#METHODS]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES 

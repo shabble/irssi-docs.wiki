@@ -3,19 +3,6 @@ __END__
 =head1 Irssi::Irc::Notifylist
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Notifylist#ATTRIBUTES]]
-      [[METHODS|Notifylist#METHODS]]
-      [[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

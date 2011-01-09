@@ -3,18 +3,6 @@ __END__
 =head1 Irssi::Query
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Query#ATTRIBUTES]]
-      [[METHODS|Query#METHODS]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

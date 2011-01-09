@@ -3,28 +3,6 @@ __END__
 =head1 Irssi::Irc::Dcc
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Dcc#ATTRIBUTES]]
-      [[Dcc-|Dcc#Dcc-]]
-      [[Dcc::Chat-|Dcc#Dcc::Chat-]]
-      [[Dcc::Get-|Dcc#Dcc::Get-]]
-      [[Dcc::Send-|Dcc#Dcc::Send-]]
-      [[METHODS|Dcc#METHODS]]
-      [[destroy|Dcc#destroy]]
-      [[chat_send $data|Dcc#chat_send_$data]]
-      [[ctcp_message $target, $notice, $msg|Dcc#ctcp_message_$target,_$notice,_$msg]]
-      [[close|Dcc#close]]
-      [[init_rec|Dcc#init_rec]]
-      [[reject|Dcc#reject]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

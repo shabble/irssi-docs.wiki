@@ -3,18 +3,6 @@ __END__
 =head1 Irssi::TextUI::StatusbarItem
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|StatusbarItem#ATTRIBUTES]]
-      [[METHODS|StatusbarItem#METHODS]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

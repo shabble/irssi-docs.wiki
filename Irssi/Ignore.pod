@@ -3,20 +3,6 @@ __END__
 =head1 Irssi::Ignore
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Ignore#ATTRIBUTES]]
-      [[METHODS|Ignore#METHODS]]
-      [[add_rec|Ignore#add_rec]]
-      [[update_rec|Ignore#update_rec]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

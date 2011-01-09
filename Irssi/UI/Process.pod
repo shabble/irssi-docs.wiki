@@ -3,18 +3,6 @@ __END__
 =head1 Irssi::UI::Process
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]] | [[UI]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Process#ATTRIBUTES]]
-      [[METHODS|Process#METHODS]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

@@ -3,22 +3,6 @@ __END__
 =head1 Irssi::Windowitem
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]]</small>
-
-
-=end html
-
-      [[print $str, [$level]|Windowitem#print_$str,_[$level]]]
-      [[command $cmd|Windowitem#command_$cmd]]
-      [[set_active|Windowitem#set_active]]
-      [[change_server $server|Windowitem#change_server_$server]]
-      [[is_active|Windowitem#is_active]]
-      [[get_dcc $item|Windowitem#get_dcc_$item]]
-
-
 X<end header>
 
 The meaning of "window" should be pretty clear, but "window item" is something I

@@ -3,19 +3,6 @@ __END__
 =head1 Random Notes on Irssi Internals.
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | </small>
-
-
-=end html
-
-      [[Code Organisation|Internals#Code_Organisation]]
-      [[Display Output|Internals#Display_Output]]
-         [[Message Levels|Internals#Message_Levels]]
-
-
 X<end header>
 
 =head2 Code Organisation

@@ -3,18 +3,6 @@ __END__
 =head1 Irssi::Nick
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Nick#ATTRIBUTES]]
-      [[METHODS|Nick#METHODS]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES

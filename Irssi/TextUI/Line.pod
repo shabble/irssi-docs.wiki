@@ -3,21 +3,6 @@ __END__
 =head1 Irssi::TextUI::Line
 
 X<begin header>
-
-=begin html
-
- <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
-
-
-=end html
-
-      [[ATTRIBUTES|Line#ATTRIBUTES]]
-      [[METHODS|Line#METHODS]]
-      [[get_text|Line#get_text]]
-      [[next|Line#next]]
-      [[prev|Line#prev]]
-
-
 X<end header>
 
 =head2 ATTRIBUTES
