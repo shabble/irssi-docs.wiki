@@ -180,16 +180,14 @@ B<TODO: catch "messsage private", check params, generate response>
 
 =head2 USEFUL THINGS
 
-
 =head3 Dealing with Blocking IO
 
 B<TODO: see F<hddtemp.pl> on SIO> - fork and use pipes to communicate. Also
 remember to pidwait the child>
 
-
 =head2 Getting the Response Value of a Remote Command
 
-B<TODO: Add bazerka's snippet here>
+B<TODO: Add bazerka's F<cmpusers.pl> snippet here>
 
 =head2 Getting the Response Value of a Local Command
 
@@ -215,8 +213,8 @@ During registration, a list of the parameters must also be specified.  Once spec
 it cannot be changed without restarting Irssi, so be warned.
 
 After registration, your script can simply listen for signals with
-L<Irssi::signal_add|Irssi/signal_add $sig_name, $func>, or generate them for
-others to handle with L<Irssi::signal_emit|Irssi/signal_emit $sig_name, @params>
+[[Irssi::signal_add|Irssi#signal_add_$sig_name,_$func]], or generate them for
+others to handle with [[Irssi::signal_emit|Irssi#signal_emit_$sig_name,_@params]]
 
 For example:
 
@@ -380,31 +378,3 @@ where possible for their contributions, as well as the #irssi hive-mind C<:)>
 
 The denizens of Freenode/#irssi have been particularly helpful, especially
 C<Bazerka> and C<culb>.
-
-=head2 OTHER RESOURCES
-
-The documentation assembled here and elsewhere on this site has been drawn from
-many different places, and a lot of valuable information is available from the
-following sites.
-
-B<TODO: This is mostly a duplication of what's on the [[Usage]] page>
-
-=over
-
-=item L<http://irssi.org/documentation/perl> [[img/external_link.png]]
-
-=item L<http://irssi.org/documentation/signals> [[img/external_link.png]]
-
-=item L<http://irssi.org/documentation/special_vars> [[img/external_link.png]]
-
-=item L<http://irssi.org/documentation/formats>[[img/external_link.png]]
-
-=item L<http://irssi.org/documentation/settings>[[img/external_link.png]]
-
-=item L<http://juerd.nl/site.plp/irssiscripttut>[[img/external_link.png]]
-
-=item L<http://irchelp.org/irchelp/rfc/rfc.html>[[img/external_link.png]]
-
-=item L<http://wouter.coekaerts.be/site/irssi/irssi>[[img/external_link.png]]
-
-=back
