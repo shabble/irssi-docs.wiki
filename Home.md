@@ -3,7 +3,7 @@
 This wiki is primarily aimed at **scripting** information. If you are looking to learn how to use Irssi, try the [[Usage|usage]] page.
 
 It is intended to provide a more comprehensive listing and description of the scripting capabilities of the [Irssi](http://irssi.org) IRC Client than is currently
-available elsewhere.  In theory, it should be editable by anyone with a github account, and I encourage users to add further details where possible.
+available elsewhere.  In theory, it should be editable by anyone with a github account, and I encourage users to add further details where possible.  Please read the [[Contributions]] page for details on how to add additional info.
 
 Currently, the best place to get started is by reading the [[Guide]] page, or beginning with the [[Irssi]] article which contains much of the scripting
 functionality and links to other items.
