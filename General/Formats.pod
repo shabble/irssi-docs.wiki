@@ -8,6 +8,13 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+   * [[Formats|Formats]]
+      * [[COLOURS|COLOURS]]
+      * [[VARIABLE SYNTAX|VARIABLE_SYNTAX]]
+      * [[ALIAS AND FORMAT TEMPLATE ARGUMENTS|ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]
+      * [[EXPANDOS (SPECIAL VARIABLES)|EXPANDOS_(SPECIAL_VARIABLES)]]
+
+
 =end html
 
 

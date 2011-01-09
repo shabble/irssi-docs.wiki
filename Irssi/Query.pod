@@ -8,6 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+   * [[Irssi::Query|Irssi::Query]]
+      * [[ATTRIBUTES|ATTRIBUTES]]
+      * [[METHODS|METHODS]]
+
+
 =end html
 
 

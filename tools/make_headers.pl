@@ -9,6 +9,9 @@ use File::Find;
 use File::Spec;
 use File::Copy;
 
+use lib qw(tools/lib lib);
+use PodIndexer;
+
 my $dir = $ARGV[0] // File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
 
 File::Find::find(\&process_file, ($dir));
@@ -50,7 +53,7 @@ sub process_file {
         }
 
         if ($in_header_block and not $done_header) {
-            my $header = build_header($page_title);
+            my $header = build_header($fullname, $page_title);
             print $wfh $header;
             $done_header = 1;
             print STDERR "Added header successfully\n";
@@ -78,7 +81,7 @@ sub process_file {
 }
 
 sub build_header {
-    my ($title) = @_;
+    my ($fullname, $title) = @_;
 
     my $template_vars = { use_crumbs => 0 };
 
@@ -104,6 +107,8 @@ sub build_header {
     my $template = Text::Template->new(type   => 'FILE',
                                        source => $template_file);
     $template_vars->{time} = time();
+    $template_vars->{index} = build_index($fullname);
+
 
     my $header = $template->fill_in(HASH => $template_vars);
     if (not defined $header) {
@@ -119,6 +124,8 @@ sub build_header {
 
 sub build_index {
     my ($file) = @_;
-    
+    my $indexer = PodIndexer->new;
+    $indexer->parse_from_file($file);
+    return $indexer->index_as_html();
 
 }

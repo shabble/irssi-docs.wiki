@@ -8,6 +8,19 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+   * [[Irssi::Rawlog|Irssi::Rawlog]]
+      * [[ATTRIBUTES|ATTRIBUTES]]
+      * [[METHODS|METHODS]]
+         * [[destroy|destroy]]
+         * [[get_lines|get_lines]]
+         * [[open $filename|open_$filename]]
+         * [[close|close]]
+         * [[save $filename|save_$filename]]
+         * [[input $str|input_$str]]
+         * [[output $str|output_$str]]
+         * [[redirect $str|redirect_$str]]
+
+
 =end html
 
 

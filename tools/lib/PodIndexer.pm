@@ -49,23 +49,27 @@ sub index_as_html {
     $self->_generate_index;
     my $index = $self->_toc;
     my $output = '';
-    my $depth = 0;
-    my $prev_depth = 0;
+    my $depth = 1;
+    my $prev_depth = 1;
+
+    #print "<ul>\n";
+
+    my $done_li = 0;
+
     foreach my $entry (@$index) {
         my ($name, $anchor, $depth) = @$entry;
-        my $indent = "\t" x $depth;
-        print $indent;
 
-        if ($depth > $prev_depth) {
-            print "<ul>\n";
-        }
+        my $indent = " " x ($depth * 3);
+        $output .= $indent;
+        $output .= "* [[$name|$anchor]]\n";
 
-        print "$indent<li>[[$name|$anchor]]</li>\n";
-        if ($depth < $prev_depth) {
-            print "$indent<\ul>\n";
-        }
+
+
         $prev_depth = $depth;
     }
+    return $output;
+#    print "</ul>\n";
+
 }
 
 sub _process_node {
@@ -74,7 +78,7 @@ sub _process_node {
     #print "Name: $name\n";
 
     if ($name =~ m/head(\d)/) {
-        print "=head$1 Index entry upcoming:\n\t";
+        #print "=head$1 Index entry upcoming:\n\t";
         $self->_pending($1);
     }
 
@@ -91,7 +95,7 @@ sub _process_node {
             if ($level) {
                 my $toc = $self->_toc;
 
-                print "Adding $child to $level\n";
+                #print "Adding $child to $level\n";
 
                 my $child_link = $child;
                 $child_link =~ tr/ /_/;

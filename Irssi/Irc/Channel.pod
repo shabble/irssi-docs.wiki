@@ -8,6 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+   * [[Irssi::Irc::Channel|Irssi::Irc::Channel]]
+      * [[ATTRIBUTES|ATTRIBUTES]]
+      * [[METHODS|METHODS]]
+
+
 =end html
 
 

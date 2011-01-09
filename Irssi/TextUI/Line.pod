@@ -8,6 +8,14 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
+   * [[Irssi::TextUI::Line|Irssi::TextUI::Line]]
+      * [[ATTRIBUTES|ATTRIBUTES]]
+      * [[METHODS|METHODS]]
+      * [[get_text|get_text]]
+      * [[next|next]]
+      * [[prev|prev]]
+
+
 =end html
 
 

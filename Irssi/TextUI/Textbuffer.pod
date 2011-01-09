@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
+   * [[Irssi::TextUI::TextBuffer|Irssi::TextUI::TextBuffer]]
+
+
 =end html
 
 
