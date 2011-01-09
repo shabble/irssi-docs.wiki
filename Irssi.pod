@@ -411,8 +411,12 @@ Unbind command C<$cmd> from function C<$func>.
 Run the command specified in C<$string> in the currently active context.
 Context refers to the currently active window and server.
 
-See also C<[[$server->command $string>|server#command_$string]]> or
-C<[[$window->command $string|window#command_$string]]>
+See also:
+
+C<[[$server->command $string|server#command_$string]]>,
+C<[[$window->command $string|window#command_$string]]>, or
+C<[[$win_item->command $string|windowitem#command_$string]]>
+for alternative contexts.
 
 =head3 Parsing Command Arguments
 
@@ -585,8 +589,9 @@ be a single string, and typically multiple words are separated by underscores.
 The final parameter, C<$def>, is the default value of this setting.  It should
 correspond to the type of the setting being created.
 
-B<TODO: move this list to another section?>
-
+In theory, a setting only needs to be added once and C</save>d to the config
+file.  In practice, calling C<settings_add_*> multiple times will not override
+the config or in-memory value if the setting has already been registered.
 
 =head3 Retrieving Settings
 
@@ -601,6 +606,8 @@ B<TODO: move this list to another section?>
 =head4 C<settings_get_level $key>
 
 =head4 C<settings_get_size $key>
+
+These functions all return their value corresponding to C<$key>.
 
 =head3 Modifying Settings
 

@@ -140,10 +140,12 @@ Find window item that matches best to given arguments.
 
 =head2 C<command $string>
 
+=head2 C<activity $data_level, $hilight_color>
+
 
 =head1 B<TODO:>
 
-    Irssi::UI::Window::activity
+
     Irssi::UI::Window::change_server
     Irssi::UI::Window::destroy
     Irssi::UI::Window::format_get_text

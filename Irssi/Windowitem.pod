@@ -17,60 +17,65 @@ Stupid users won't probably have other window items, and smart users
 know where to run the script, or at least later figure out why it
 didn't work :)
 
+=head2 ATTRIBUTES
 
+C<Windowitem-E<gt>{}>
 
-Windowitem->{}
+    type - Type of the window item, for example "CHANNEL" or "QUERY"
+    chat_type - String ID of chat protocol, for example "IRC"
 
-  type - Type of the window item, for example "CHANNEL" or "QUERY"
-  chat_type - String ID of chat protocol, for example "IRC"
+    server - Active server for item
+    name - Name of the item
 
-  server - Active server for item
-  name - Name of the item
+    createtime - Time the window item was created
+    data_level - 0=no new data, 1=text, 2=msg, 3=highlighted text
+    hilight_color - Color of the last highlighted text
 
-  createtime - Time the window item was created
-  data_level - 0=no new data, 1=text, 2=msg, 3=highlighted text
-  hilight_color - Color of the last highlighted text
+=head2 METHODS
 
+=head3 C<print $str, $level>
 
+Output a line onto the end of this Windowitem. C<$level> is optional and
+defaults to C<CLIENTNOTICE> if not specified.  An implicit newline is added
+to the end of C<$str>.
 
-=head2 C<print $str, [$level]>
+=head3 C<printformat $level, $str, @args>
 
-=head2 C<command $cmd>
+=head3 C<command $string>
 
-=head2 C<set_active>
+Execute the command in C<$string> in the context of this Windowitem.
 
-Change window item active in parent window.
+=head3 C<set_active>
 
+Set this Windowitem to be the active item in its parent
+[[Irssi::UI::Window|window]].
 
-=head2 C<change_server $server>
+=head3 C<change_server $server>
 
 Change server in window item.
 
-=head2 C<is_active>
+=head3 C<is_active>
 
-Returns 1 if window item is the active item in parent window.
+Returns true if this window item is the active item in parent window.
 
+=head3 C<get_dcc $item>
 
-=head2 C<get_dcc $item>
+If C<$item> is a query of a =nick, return the DCC chat record of nick.
+returns [[Irssi::Dcc|dcc]] object.
 
-If `item' is a query of a =nick, return DCC chat record of nick.
-returns L<Irssi::Dcc> object.
+=head3 C<window>
 
-Windowitem::window_create(automatic)
-  Create a new window.
+Returns the [[Irssi::UI::Window|window]] that holds this item.
 
+=head3 C<window_create $automatic>
 
+Create a new window.
 
+=head3 C<activity $data_level $hilight_colour>
 
-    Irssi::Windowitem::activity
-    Irssi::Windowitem::change_server
-    Irssi::Windowitem::command
-    Irssi::Windowitem::get_dcc
-    Irssi::Windowitem::is_active
-    Irssi::Windowitem::parse_special
-    Irssi::Windowitem::print
-    Irssi::Windowitem::printformat
-    Irssi::Windowitem::set_active
-    Irssi::Windowitem::window
-    Irssi::Windowitem::window_create
+B<TODO: what does this do?>
+
+=head3 C<parse_special $str, $data, $flags>
+
+B<TODO: how is this different from Irssi:: one?>
 

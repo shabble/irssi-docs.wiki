@@ -162,7 +162,11 @@ signal emission, allowing for some grouped garbage collection.
 =head3 Adding Signals
 
 
+=head3 notes
 
+Signals can be nested - that's why we need C<stop_by_name()>
+
+Any way to figure out what other signals are around?
 
 
 
@@ -182,11 +186,6 @@ signal emission, allowing for some grouped garbage collection.
 
 
 
-
-=head2 Display Output
-
-Irssi has to deal with a whole bunch of things between a script print() and actually
-putting it on the screen.
 
 Some of these things are:
 
