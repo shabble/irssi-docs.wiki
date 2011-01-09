@@ -179,7 +179,21 @@ others to handle with [[Irssi::signal_emit|Irssi#signal_emit_$sig_name,_@params]
 
 For example:
 
-B<TODO: Example here>
+F<script_a.pl>
+```perl
+...
+Irssi::signal_register({'my signal' => [string]});
+Irssi::signal_add('my signal', 
+                  sub { my $arg = shift; print "I got my signal with $arg" });
+...
+```
+F<script_b.pl> B<NB: must be loaded after F<script_a>, so the signal is registered>
+
+```perl
+...
+Irssi::signal_emit('my signal', 'hello from script B!');
+...
+```
 
 =head3 Using Functions
 
@@ -223,6 +237,12 @@ check object fields.
 Dump perl object (e.g. C</dump Irssi::active_win>):
 
     /alias DUMP script exec use Data::Dumper\; print Data::Dumper->new([\\$0-])->Dump
+
+A slight variation on the theme, is:
+    /alias DUMP script exec use Data::Dumper\; use Irssi (@Irssi::EXPORT_OK)\; print Data::Dumper->new([\\$0-])->Dump
+
+This allows you to refer to functions in the Irssi namespace without having to
+prepend C<Irssi::> each time.
 
 =head2 Making Scripts Act Native
 
