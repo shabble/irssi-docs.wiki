@@ -15,15 +15,19 @@ use PodIndexer;
 use Getopt::Long;
 
 # getopt variables
-my ($o_dir, $o_crumbs, $o_index) = (undef, 1, 0);
+my ($o_dir, $o_clear, $o_crumbs, $o_index) = (undef, 0, 1, 0);
 
 GetOptions("dir=s" => \$o_dir,
            "bread-crumbs" => \$o_crumbs,
            'index' => \$o_index,
+           'clear' => \$o_clear,
            'help' => \&show_help
           );
 
 $o_dir //= File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
+
+die "Cannot use --clear and --bread-crumbs or --index together" \
+  if $o_clear and ($o_crumbs or $o_index);
 
 File::Find::find(\&process_file, ($o_dir));
 
@@ -33,6 +37,8 @@ sub show_help {
        " --dir=SOME_DIR -- location to start searching for .pod files from.",
        " --bread-crumbs -- enable generation of ''breadcrumb'' navigation links",
        " --index        -- generate indexes for =head<N> items.",
+       " --clear        -- remove all content from the header markers.",
+
       );
     print STDERR join ("\n", @lines);
     exit 0;
@@ -74,7 +80,7 @@ sub process_file {
         }
 
         if ($in_header_block and not $done_header) {
-            if ($o_crumbs) {
+            if ($o_crumbs and not $o_clear) {
                 my $header = build_header($fullname, $page_title);
                 print $wfh $header;
             }
