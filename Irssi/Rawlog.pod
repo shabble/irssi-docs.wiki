@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Rawlog|Rawlog#Irssi::Rawlog]]
       * [[ATTRIBUTES|Rawlog#ATTRIBUTES]]
       * [[METHODS|Rawlog#METHODS]]
          * [[destroy|Rawlog#destroy]]

@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Ban|Ban#Irssi::Irc::Ban]]
       * [[ATTRIBUTES|Ban#ATTRIBUTES]]
       * [[METHODS|Ban#METHODS]]
 

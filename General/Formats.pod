@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Formats|Formats#Formats]]
       * [[COLOURS|Formats#COLOURS]]
       * [[VARIABLE SYNTAX|Formats#VARIABLE_SYNTAX]]
       * [[ALIAS AND FORMAT TEMPLATE ARGUMENTS|Formats#ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]

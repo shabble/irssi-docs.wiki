@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Guide To Irssi Scripting.|Guide#Guide_To_Irssi_Scripting.]]
       * [[DESCRIPTION|Guide#DESCRIPTION]]
       * [[LOADING AND UNLOADING SCRIPTS|Guide#LOADING_AND_UNLOADING_SCRIPTS]]
          * [[File Locations|Guide#File_Locations]]

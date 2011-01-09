@@ -23,9 +23,15 @@ sub _debug {
     return $self->{__private_}->{debug}
 }
 
-sub _generate_index {
-    my ($self, %args) = @_;
+sub _should_index {
+    my ($self, $item_name) = @_;
+    my @items = @{ $self->{__private_}->{index_items} };
+    return scalar grep { $item_name eq $_ } @items;
+}
 
+sub _generate_index {
+    my ($self, $index_items) = @_;
+    $self->{__private_}->{index_items} = $index_items;
     return $self->_process_node($self->root);
     #print Dumper($self->_toc);
 }
@@ -45,8 +51,8 @@ sub _toc {
 }
 
 sub index_as_html {
-    my ($self, $filepath) = @_;
-    $self->_generate_index;
+    my ($self, $filepath, $index_items) = @_;
+    $self->_generate_index($index_items);
     my $index = $self->_toc;
     my $output = '';
     my $depth = 1;
@@ -80,7 +86,7 @@ sub _process_node {
     my ($name, $attrs, @children) = @$node;
     #print "Name: $name\n";
 
-    if ($name =~ m/head(\d)/) {
+    if ($name =~ m/head(\d)/ and $self->_should_index($name)) {
         #print "=head$1 Index entry upcoming:\n\t";
         $self->_pending($1);
     }

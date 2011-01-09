@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Client|Client#Irssi::Irc::Client]]
       * [[ATTRIBUTES|Client#ATTRIBUTES]]
 
 

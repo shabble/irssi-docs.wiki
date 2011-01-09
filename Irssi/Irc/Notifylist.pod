@@ -11,7 +11,6 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Notifylist|Notifylist#Irssi::Irc::Notifylist]]
       * [[ATTRIBUTES|Notifylist#ATTRIBUTES]]
       * [[METHODS|Notifylist#METHODS]]
       * [[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]

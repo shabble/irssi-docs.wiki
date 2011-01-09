@@ -19,12 +19,24 @@ my ($o_dir, $o_crumbs, $o_index) = (undef, 1, 0);
 
 GetOptions("dir=s" => \$o_dir,
            "bread-crumbs" => \$o_crumbs,
-           'index' => \$o_index);
+           'index' => \$o_index,
+           'help' => \&show_help
+          );
 
 $o_dir //= File::Spec->catfile($ENV{HOME}, qw/projects irssi-docs.wiki/);
 
 File::Find::find(\&process_file, ($o_dir));
 
+sub show_help {
+    my @lines =
+      (
+       " --dir=SOME_DIR -- location to start searching for .pod files from.",
+       " --bread-crumbs -- enable generation of ''breadcrumb'' navigation links",
+       " --index        -- generate indexes for =head<N> items.",
+      );
+    print STDERR join ("\n", @lines);
+    exit 0;
+}
 sub process_file {
     my $file     = $_;
     my $dir      = $File::Find::dir;
@@ -140,6 +152,6 @@ sub build_index {
     my ($file) = @_;
     my $indexer = PodIndexer->new;
     $indexer->parse_from_file($file);
-    return $indexer->index_as_html($file);
+    return $indexer->index_as_html($file, [qw/head2 head3 head4/]);
 
 }
