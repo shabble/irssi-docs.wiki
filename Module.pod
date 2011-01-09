@@ -24,17 +24,17 @@ They are also more powerful than scripts, since they can access any of Irssi's
 internal functions and datastructures, rather than be limited to the exposed
 scripting API.
 
-They are generally used to provide scripting support in other languages, such as: 
+They are generally used to provide scripting support in other languages, such as:
 
 =over 4
 
-=item 
+=item
 
-[[irssi-lua|https://github.com/ahf/irssi-lua]]
+[[irssi-lua|https://github.com/ahf/irssi-lua]][[external_link.png]]
 
 =item
 
-[[irssi-python|http://svn.irssi.org/repos/irssi-python/]]
+[[irssi-python|http://svn.irssi.org/repos/irssi-python/]][[external_link.png]]
 
 =back
 
