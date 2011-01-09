@@ -182,7 +182,7 @@ For example:
 F<script_a.pl>
 ```perl
 ...
-Irssi::signal_register({'my signal' => [string]});
+Irssi::signal_register({'my signal' => [qw/string/]});
 Irssi::signal_add('my signal', 
                   sub { my $arg = shift; print "I got my signal with $arg" });
 ...
