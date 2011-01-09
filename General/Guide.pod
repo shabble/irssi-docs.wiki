@@ -82,11 +82,11 @@ typically the script filename without the F<.pl> extension, so F<nickcolor.pl>
 becomes C</SCRIPT UNLOAD nickcolor>.
 
 As part of the unloading process, if the script contains a
-
+```perl
     sub UNLOAD {
         ...
     }
-
+```
 function, it will be run just before the script is unloaded and all variables
 destroyed. This can be used to clean up any temporary files, shut down any
 network connections or processes, and restore any Irssi modifications made.
@@ -201,7 +201,7 @@ Because the following code depends on I<symbolic references>, it is necessary to
 tell Perl to allow them, despite normally being prohibited by C<use strict>.
 The C<no strict 'refs';> line takes care of this, and reenables them at the end
 of the snippet.
-
+```perl
     no strict 'refs';
     if (defined %{ 'Irssi::Script::SOMEPACKAGE::' }) {
         if (defined &{'Irssi::Script::SOMEPACKAGE::SOME_FUNC'} ) {
@@ -211,7 +211,7 @@ of the snippet.
         }
       }
     use strict 'refs';
-
+```
 Here, C<SOMEPACKAGE> is the name of the script package which contains the
 function you want to call, and C<SOME_FUNC> is the name of the function within
 it you wish to call.  The first 2 C<defined(..)> lines take care of ensuring
@@ -246,7 +246,7 @@ Scripts commonly store information about how to use them in comments at the top
 of their file.  Whilst better than no documentation at all, a preferable approach
 is to allow that help to be accessed from within Irssi itself, using the C</HELP>
 command.
-
+```perl
     my $help = "this is help for b";
 
     Irssi::command_bind('help', sub {
@@ -256,7 +256,7 @@ command.
             }
       }
     );
-
+```
 This example demonstrates overriding the C</HELP> command, and if the argument
 matches our command, print some custom help and prevent the internal Irssi help
 function from being called.  Otherwise, it falls back to the default help.
@@ -273,7 +273,7 @@ for more complex tasks, you can hook into the autocompletion system itself.
 
 In order to create your own completions, you must intercept the C<"complete
 word"> signal and return a list of completion candidates.
-
+```perl
     sub do_complete {
         my ($strings, $window, $word, $linestart, $want_space) = @_;
 
@@ -291,7 +291,7 @@ word"> signal and return a list of completion candidates.
     }
 
     Irssi::signal_add_first('complete word',  \&do_complete);
-
+```
 I<This snippet taken from
 L<F<complete_lastspoke.pl>|http://scripts.irssi.org/scripts/complete_lastspoke.pl>
 by Daenyth>
@@ -326,7 +326,7 @@ Completions are automatically handled for both the primary command, and any
 subcommands contained within it.
 
 The following example demonstrates how to use subcommands from within a script:
-
+```perl
     Irssi::command_bind("foo bar", \&subcmd_bar);
     Irssi::command_bind("foo", \&subcmd_handler);
 
@@ -340,19 +340,15 @@ The following example demonstrates how to use subcommands from within a script:
         my ($args) = @_;
         print "subcommand called with: $args";
     }
+```
+=head2 THANKS
 
-=head1 AUTHOR & THANKS
-
-This page was written by Tom Feist C<shabble+irssi@metavore.org>, but draws
-on the help of many many people.
+This page  draws on the help of many many people.
 
 The denizens of Freenode/#irssi have been particularly helpful, especially
 C<Bazerka> and C<culb>.
 
-To report bugs or suggestions, email me at the address before, or come talk to
-me in C<#irssi> on C<irc.freenode.net>.
-
-=head1 OTHER RESOURCES
+=head2 OTHER RESOURCES
 
 The documentation assembled here and elsewhere on this site has been drawn from
 many different places, and a lot of valuable information is available from the
