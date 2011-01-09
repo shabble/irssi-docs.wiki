@@ -201,7 +201,7 @@ C<"event privmsg", Irssi::Server, "you :blahblah", "nick", "user@there.org">
 
 You can at any point grab the signal, do whatever you want to do with
 it and optionally stop it from going any further by calling
-L<Irssi::signal_stop|Irssi/signal_stop>
+L<Irssi::signal_stop|/signal_stop>
 
 For example:
 ```perl
@@ -222,8 +222,8 @@ This will hide all public or private messages that match the regexp
 C<"free.*porn"> or the sender's nick contain the word "idiot". Yes, you
 could use /IGNORE instead for both of these C<:)>
 
-You can also use L<Irssi::signal_add_last|/signal_add_last> if you wish to let
-Irssi's internal functions be run before yours.
+You can also use L<Irssi::signal_add_last|/signal_add_last $sig_name, $func> if
+you wish to let Irssi's internal functions be run before yours.
 
 A list of signals that irssi sends can be found in the [[Signals]] documentation.
 
