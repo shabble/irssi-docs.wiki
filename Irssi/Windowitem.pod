@@ -11,6 +11,19 @@ X<begin header>
 
 =end html
 
+      [[ATTRIBUTES|Windowitem#ATTRIBUTES]]
+      [[METHODS|Windowitem#METHODS]]
+         [[print $str, $level|Windowitem#print_$str,_$level]]
+         [[printformat $level, $str, @args|Windowitem#printformat_$level,_$str,_@args]]
+         [[command $string|Windowitem#command_$string]]
+         [[set_active|Windowitem#set_active]]
+         [[change_server $server|Windowitem#change_server_$server]]
+         [[is_active|Windowitem#is_active]]
+         [[get_dcc $item|Windowitem#get_dcc_$item]]
+         [[window|Windowitem#window]]
+         [[window_create $automatic|Windowitem#window_create_$automatic]]
+         [[activity $data_level $hilight_colour|Windowitem#activity_$data_level_$hilight_colour]]
+         [[parse_special $str, $data, $flags|Windowitem#parse_special_$str,_$data,_$flags]]
 
 
 X<end header>
