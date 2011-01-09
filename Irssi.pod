@@ -411,8 +411,8 @@ Unbind command C<$cmd> from function C<$func>.
 Run the command specified in C<$string> in the currently active context.
 Context refers to the currently active window and server.
 
-See also [[C<$server->command $string>|server#command_$string]] or
-[[C<$window->command $string>|window#command_$string]]
+See also C<[[$server->command $string>|server#command_$string]]> or
+C<[[$window->command $string|window#command_$string]]>
 
 =head3 Parsing Command Arguments
 
