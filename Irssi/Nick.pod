@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Nick|Irssi::Nick]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[METHODS|METHODS]]
+   * [[Irssi::Nick|#Irssi::Nick]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[METHODS|#METHODS]]
 
 
 X<end header>

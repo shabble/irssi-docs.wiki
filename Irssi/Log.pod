@@ -11,17 +11,17 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Log|Irssi::Log]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[METHODS|METHODS]]
-      * [[update|update]]
-      * [[close|close]]
-      * [[start_logging|start_logging]]
-      * [[stop_logging|stop_logging]]
-      * [[item_add $type, $name, $server|item_add_$type,_$name,_$server]]
-      * [[item_destroy $item|item_destroy_$item]]
-      * [[item_find $type, $item, $server|item_find_$type,_$item,_$server]]
-      * [[write_rec|write_rec]]
+   * [[Irssi::Log|#Irssi::Log]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[METHODS|#METHODS]]
+      * [[update|#update]]
+      * [[close|#close]]
+      * [[start_logging|#start_logging]]
+      * [[stop_logging|#stop_logging]]
+      * [[item_add $type, $name, $server|#item_add_$type,_$name,_$server]]
+      * [[item_destroy $item|#item_destroy_$item]]
+      * [[item_find $type, $item, $server|#item_find_$type,_$item,_$server]]
+      * [[write_rec|#write_rec]]
 
 
 X<end header>

@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Channel|Irssi::Irc::Channel]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[METHODS|METHODS]]
+   * [[Irssi::Irc::Channel|#Irssi::Irc::Channel]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[METHODS|#METHODS]]
 
 
 X<end header>

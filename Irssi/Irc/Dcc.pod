@@ -11,19 +11,19 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Irc::Dcc|Irssi::Irc::Dcc]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[Dcc-|Dcc-]]
-      * [[Dcc::Chat-|Dcc::Chat-]]
-      * [[Dcc::Get-|Dcc::Get-]]
-      * [[Dcc::Send-|Dcc::Send-]]
-      * [[METHODS|METHODS]]
-      * [[destroy|destroy]]
-      * [[chat_send $data|chat_send_$data]]
-      * [[ctcp_message $target, $notice, $msg|ctcp_message_$target,_$notice,_$msg]]
-      * [[close|close]]
-      * [[init_rec|init_rec]]
-      * [[reject|reject]]
+   * [[Irssi::Irc::Dcc|#Irssi::Irc::Dcc]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[Dcc-|#Dcc-]]
+      * [[Dcc::Chat-|#Dcc::Chat-]]
+      * [[Dcc::Get-|#Dcc::Get-]]
+      * [[Dcc::Send-|#Dcc::Send-]]
+      * [[METHODS|#METHODS]]
+      * [[destroy|#destroy]]
+      * [[chat_send $data|#chat_send_$data]]
+      * [[ctcp_message $target, $notice, $msg|#ctcp_message_$target,_$notice,_$msg]]
+      * [[close|#close]]
+      * [[init_rec|#init_rec]]
+      * [[reject|#reject]]
 
 
 X<end header>

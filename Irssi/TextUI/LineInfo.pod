@@ -11,7 +11,7 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::TextUI::LineInfo|Irssi::TextUI::LineInfo]]
+   * [[Irssi::TextUI::LineInfo|#Irssi::TextUI::LineInfo]]
 
 
 X<end header>

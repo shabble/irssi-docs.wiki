@@ -11,20 +11,20 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::Channel|Irssi::Channel]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[METHODS|METHODS]]
-      * [[channels_join(channels, automatic)|channels_join(channels,_automatic)]]
-      * [[destroy|destroy]]
-      * [[bans|bans]]
-      * [[ban_get_mask $nick|ban_get_mask_$nick]]
-      * [[banlist_add $ban, $nick, $time|banlist_add_$ban,_$nick,_$time]]
-      * [[banlist_remove $ban|banlist_remove_$ban]]
-      * [[nick_insert $nick, $op, $voice, $send_massjoin|nick_insert_$nick,_$op,_$voice,_$send_massjoin]]
-      * [[nick_remove $nick|nick_remove_$nick]]
-      * [[nick_find $nick|nick_find_$nick]]
-      * [[nick_find_mask $mask|nick_find_mask_$mask]]
-      * [[nicks|nicks]]
+   * [[Irssi::Channel|#Irssi::Channel]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[METHODS|#METHODS]]
+      * [[channels_join(channels, automatic)|#channels_join(channels,_automatic)]]
+      * [[destroy|#destroy]]
+      * [[bans|#bans]]
+      * [[ban_get_mask $nick|#ban_get_mask_$nick]]
+      * [[banlist_add $ban, $nick, $time|#banlist_add_$ban,_$nick,_$time]]
+      * [[banlist_remove $ban|#banlist_remove_$ban]]
+      * [[nick_insert $nick, $op, $voice, $send_massjoin|#nick_insert_$nick,_$op,_$voice,_$send_massjoin]]
+      * [[nick_remove $nick|#nick_remove_$nick]]
+      * [[nick_find $nick|#nick_find_$nick]]
+      * [[nick_find_mask $mask|#nick_find_mask_$mask]]
+      * [[nicks|#nicks]]
 
 
 X<end header>

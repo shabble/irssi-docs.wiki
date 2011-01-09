@@ -11,12 +11,12 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::UI::Theme|Irssi::UI::Theme]]
-      * [[format_expand $theme, $format, $flags|format_expand_$theme,_$format,_$flags]]
-      * [[get_format $theme, $module, $tag|get_format_$theme,_$module,_$tag]]
-      * [[Loading and Testing|Loading_and_Testing]]
-      * [[TEMPLATES|TEMPLATES]]
-      * [[COLOURS|COLOURS]]
+   * [[Irssi::UI::Theme|#Irssi::UI::Theme]]
+      * [[format_expand $theme, $format, $flags|#format_expand_$theme,_$format,_$flags]]
+      * [[get_format $theme, $module, $tag|#get_format_$theme,_$module,_$tag]]
+      * [[Loading and Testing|#Loading_and_Testing]]
+      * [[TEMPLATES|#TEMPLATES]]
+      * [[COLOURS|#COLOURS]]
 
 
 X<end header>

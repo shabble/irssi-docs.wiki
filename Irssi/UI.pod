@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-   * [[Irssi::UI|Irssi::UI]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-      * [[METHODS|METHODS]]
+   * [[Irssi::UI|#Irssi::UI]]
+      * [[ATTRIBUTES|#ATTRIBUTES]]
+      * [[METHODS|#METHODS]]
 
 
 X<end header>

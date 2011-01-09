@@ -99,7 +99,7 @@ sub _process_node {
 
                 my $child_link = $child;
                 $child_link =~ tr/ /_/;
-
+                $child_link = "#$child_link";
                 push @{$toc}, [ $child, $child_link, $level ];
                 $self->_pending(0);
 
