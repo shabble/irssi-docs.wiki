@@ -43,6 +43,35 @@ various frontends, with C<fe-common> looking after the shared code.
 The rest of this document will probably only consider the C<fe-text> frontend,
 because it's the most useful, and most widely used.
 
+
+             Design Hierarchy
+
+         sub1 sub2
+            \ /
+       xxx  IRC       COMMON ICQ  yyy
+        |____|___________|____|____|
+                   |
+                  GUI (gtk/gnome, qt/kde, text, none)
+                   |
+         sub1 sub2 |
+            \ /    |
+       xxx  IRC    |  COMMON ICQ  yyy
+        |____|_____|_____|____|____|
+                   |
+               COMMON UI
+                   |
+         sub1 sub2 |
+            \ /    |
+       xxx  IRC    |    ICQ  yyy
+        |____|_____|_____|____|
+                   |
+                 CORE
+                 /
+        lib-config
+
+    (IRC, ICQ, xxx and yyy are chat protocols ..)
+    (sub1 and sub2 are submodules of IRC module, like DCC and flood protect)
+
 =head2 Mainloop
 
 The F<fe-text/irssi.c> contains the program entry-point, which consists of
@@ -55,7 +84,8 @@ runs in an event-driven sort of way, using the GLib loop to handle IO Polling an
 timers.
 
 [[MainLoop
-Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]][[img/external_link.png]]
+Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]
+[img/external_link.png]]
 
 The main-loop locks the terminal with a simple semaphore-like construct,
 executes one iteration of the GLib event loop, and then unlocks the terminal.
@@ -68,8 +98,86 @@ full screen update is needed.
 =head2 Signals, And Their Handling
 
 Signals are used to implement a
-[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]][[img/external_link.png]]
-pattern.
+[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]]
+[[img/external_link.png]] pattern.
+
+F<core/signals.c> handles the bulk of the signal implementation.  Adapters are
+implemented in F<perl/perl-signals.c> to allow scripts to produce and consume
+signals.
+
+At their heart, signals are just a bundle of up to 6 parameters wrapped around a
+unique signal ID (mapped via a hash table in the C<signals.h:signal_get_uniq_id()>
+macro which in turn calls C<modules.c:module_get_uniq_id_str()>).
+
+```c
+typedef struct _SignalHook {
+	struct _SignalHook *next;
+    int priority;
+	const char *module;
+	SIGNAL_FUNC func;
+	void *user_data;
+} SignalHook;
+```
+
+```c
+typedef struct {
+	int id; /* signal id */
+    int refcount;
+
+	int emitting;      /* signal is being emitted */
+	int stop_emit;     /* this signal was stopped */
+	int continue_emit; /* this signal emit was continued elsewhere */
+    int remove_count;  /* number of invalid hooks in signal */
+
+    SignalHook *hooks; /* head of linked-list, see above */
+} Signal;
+```
+
+The C<signals.c:signals> hashtable stores C<Signal> structures which implement
+a reference-counting system, flags to indicate continue or stop, and
+C<SignalHook *hooks>, a singly-linked list of callback functions.
+
+C<signals.c:signal_emit_real()> is where most of the work happens.  It marshalls
+the varargs, and then travels over the list of callback hooks.  It stops when
+it hits the end of the list, or when the signal record's C<continue_emit> differs
+from the 
+
+stop_emit_count comes from the signal record (from the ID hash), as does
+continue_count.
+
+B<TODO: FIgure out the termination - emit_counts>
+
+C<signal_stop()> works by making the signal record->stop_emit count greater than the number
+it's already done, (rec->emitting)
+
+<signal_continue()> works by stopping the current signal, and re-emitting it
+with new arguments, but only to the later items in the hooks list.
+
+Any stale callbacks are removed via C<signal_hooks_clean()> at the end of a
+signal emission, allowing for some grouped garbage collection.
+
+=head3 Adding Signals
+
+
+
+
+
+
+=head2 Curses and Terminals
+
+=head2 Formats, Abstracts, and Themes
+
+=head2 Perl Scripting Support
+
+
+
+
+
+
+
+
+
+
 
 
 =head2 Display Output
