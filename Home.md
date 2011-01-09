@@ -5,7 +5,7 @@ This wiki is primarily aimed at **scripting** information. If you are looking to
 ## Overview
 
 It is intended to provide a more comprehensive listing and description of the
-scripting capabilities of the [Irssi](http://irssi.org)[[external_link.png]] IRC
+scripting capabilities of the [Irssi](http://irssi.org)[[img/external_link.png]] IRC
 Client than is currently available elsewhere.  In theory, it should be editable
 by anyone with a github account, and I encourage users to add further details
 where possible.  Please read the [[Contributions]] page for details on how to
