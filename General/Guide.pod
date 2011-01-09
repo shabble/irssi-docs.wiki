@@ -391,11 +391,11 @@ B<TODO: This is mostly a duplication of what's on the [[Usage]] page>
 
 =over
 
-=item L<http://irssi.org/documentation/perl>[[img/external_link.png]]
+=item L<http://irssi.org/documentation/perl> [[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/signals>[[img/external_link.png]]
+=item L<http://irssi.org/documentation/signals> [[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/special_vars>[[img/external_link.png]]
+=item L<http://irssi.org/documentation/special_vars> [[img/external_link.png]]
 
 =item L<http://irssi.org/documentation/formats>[[img/external_link.png]]
 
