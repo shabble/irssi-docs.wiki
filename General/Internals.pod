@@ -1,9 +1,10 @@
 __END__
 
-=head1 Random Notes on Irssi Internals.
+=head1 Some Notes on Irssi Internals.
 
 X<begin header>
 X<end header>
+
 
 =head2 Code Organisation
 
@@ -28,6 +29,47 @@ X<end header>
         |-- irc
         |-- textui
         `-- ui
+
+Irssi is designed to be somewhat modular, so that different frontends can be
+attached to the IRC client bits for people who like shiney windows, and suchlike.
+
+The code is organised into C<core>, the really really essential bits, C<irc> --
+the bit that deals with talking to IRC servers, C<lib-config> which handles the
+config file format, and C<perl>, which implements the scripting functionality.
+
+The other modules (cunningly prefixed with C<fe-*>) contain code specific to
+various frontends, with C<fe-common> looking after the shared code.
+
+The rest of this document will probably only consider the C<fe-text> frontend,
+because it's the most useful, and most widely used.
+
+=head2 Mainloop
+
+The F<fe-text/irssi.c> contains the program entry-point, which consists of
+calling C<*_init()> on just about every other module, parsing some commandline
+options, and then starting up the mainloop.
+
+Irssi is built on
+[[GLib|http://library.gnome.org/devel/glib/stable/]][[img/external_link.png]], and
+runs in an event-driven sort of way, using the GLib loop to handle IO Polling and
+timers.
+
+[[MainLoop
+Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]][[img/external_link.png]]
+
+The main-loop locks the terminal with a simple semaphore-like construct,
+executes one iteration of the GLib event loop, and then unlocks the terminal.
+
+A C<SIGHUP> handler is installed to re-read the config file, which is checked next.
+
+Finally, C<dirty_check()> determines if the terminal has been resized, or if a
+full screen update is needed.
+
+=head2 Signals, And Their Handling
+
+Signals are used to implement a
+[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]][[img/external_link.png]]
+pattern.
 
 
 =head2 Display Output
