@@ -13,6 +13,31 @@ X<begin header>
 
 X<end header>
 
+=head2 Code Organisation
+
+    .
+    |-- core
+    |-- fe-common
+    |   |-- core
+    |   `-- irc
+    |       |-- dcc
+    |       `-- notifylist
+    |-- fe-none
+    |-- fe-text
+    |-- irc
+    |   |-- core
+    |   |-- dcc
+    |   |-- flood
+    |   |-- notifylist
+    |   `-- proxy
+    |-- lib-config
+    `-- perl
+        |-- common
+        |-- irc
+        |-- textui
+        `-- ui
+
+
 =head2 Display Output
 
 Irssi has to deal with a whole bunch of things between a script print() and actually
