@@ -247,7 +247,7 @@ For example:
 ```
 
 In all cases, the specified function will be passed arguments in C<@_> as
-specified in L<Signals|./Signals>.
+specified in L<Signals|"../Signals">.
 
 =item C<signal_add_first $sig_name, $func>
 
@@ -264,7 +264,7 @@ all other signal handlers).
 Unbind C<$sig_name> from function C<$func>.  Note that it is not possible to
 unbind a signal handler which was created using a coderef.  If you intend to
 remove your signals, use the string form of L<signal_add|/signal_add $sig_name,
-$func>>.
+$func>.
 
 =back
 
