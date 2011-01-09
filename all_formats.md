@@ -346,7 +346,10 @@ formats = {
     joinerror_bad_mask = "Cannot join to channel {channel $0} (Bad channel mask)";
     joinerror_unavail = "Cannot join to channel {channel $0} (Channel is temporarily unavailable)";
     joinerror_duplicate = "Channel {channel $0} already exists - cannot create it";
-    channel_rejoin = "Channel {channel $0} is temporarily unavailable, this is normally because of netsplits. Irssi will now automatically try to rejoin back to this channel until the join is successful. Use /RMREJOINS command if you wish to abort this.";
+    channel_rejoin = "Channel {channel $0} is temporarily unavailable, this is
+    normally because of netsplits. Irssi will now automatically try to rejoin
+    back to this channel until the join is successful. Use /RMREJOINS command if
+    you wish to abort this.";
     inviting = "Inviting {nick $0} to {channel $1}";
     channel_created = "Channel {channelhilight $0} created $1";
     url = "Home page for {channelhilight $0}: $1";
