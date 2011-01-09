@@ -11,6 +11,9 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::Chatnet|Chatnet#Irssi::Chatnet]]
+      * [[ATTRIBUTES|Chatnet#ATTRIBUTES]]
+      * [[METHODS|Chatnet#METHODS]]
 
 
 X<end header>

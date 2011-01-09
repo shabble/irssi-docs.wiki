@@ -11,6 +11,9 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::Query|Query#Irssi::Query]]
+      * [[ATTRIBUTES|Query#ATTRIBUTES]]
+      * [[METHODS|Query#METHODS]]
 
 
 X<end header>

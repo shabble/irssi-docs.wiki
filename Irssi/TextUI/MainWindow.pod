@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::TextUI::MainWindow|MainWindow#Irssi::TextUI::MainWindow]]
 
 
 X<end header>

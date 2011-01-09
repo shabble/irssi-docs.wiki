@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+   * [[Modules|Module#Modules]]
 
 
 X<end header>

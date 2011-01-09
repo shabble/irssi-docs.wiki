@@ -11,6 +11,27 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::Server|Server#Irssi::Server]]
+      * [[ATTRIBUTES|Server#ATTRIBUTES]]
+      * [[METHODS|Server#METHODS]]
+      * [[channels|Server#channels]]
+      * [[queries|Server#queries]]
+      * [[print $channel, $str, [$level]|Server#print_$channel,_$str,_[$level]]]
+      * [[command $string|Server#command_$string]]
+      * [[Connect::connect|Server#Connect::connect]]
+      * [[disconnect|Server#disconnect]]
+      * [[server_find_tag $tag|Server#server_find_tag_$tag]]
+      * [[server_find_chatnet $chatnet|Server#server_find_chatnet_$chatnet]]
+      * [[isnickflag $flag|Server#isnickflag_$flag]]
+      * [[ischannel $data|Server#ischannel_$data]]
+      * [[get_nick_flags|Server#get_nick_flags]]
+      * [[send_message $target, $msg, $target_type|Server#send_message_$target,_$msg,_$target_type]]
+      * [[netsplit_find $nick, $address|Server#netsplit_find_$nick,_$address]]
+      * [[netsplit_find_channel $nick, $address, $channel|Server#netsplit_find_channel_$nick,_$address,_$channel]]
+      * [[dcc_ctcp_message $target, $notice, $msg|Server#dcc_ctcp_message_$target,_$notice,_$msg]]
+      * [[channel_find $channel|Server#channel_find_$channel]]
+      * [[ignore_check $nick, $host, $channel, $text, $level|Server#ignore_check_$nick,_$host,_$channel,_$text,_$level]]
+      * [[nicks_get_same $nick|Server#nicks_get_same_$nick]]
 
 
 X<end header>

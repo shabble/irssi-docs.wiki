@@ -11,6 +11,11 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::Ignore|Ignore#Irssi::Ignore]]
+      * [[ATTRIBUTES|Ignore#ATTRIBUTES]]
+      * [[METHODS|Ignore#METHODS]]
+      * [[add_rec|Ignore#add_rec]]
+      * [[update_rec|Ignore#update_rec]]
 
 
 X<end header>

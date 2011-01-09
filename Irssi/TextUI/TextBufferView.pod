@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::TextUI::TextBufferView|TextBufferView#Irssi::TextUI::TextBufferView]]
 
 
 X<end header>

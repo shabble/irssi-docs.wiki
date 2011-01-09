@@ -11,6 +11,9 @@ X<begin header>
 
 =end html
 
+   * [[Irssi::UI::Process|Process#Irssi::UI::Process]]
+      * [[ATTRIBUTES|Process#ATTRIBUTES]]
+      * [[METHODS|Process#METHODS]]
 
 
 X<end header>
