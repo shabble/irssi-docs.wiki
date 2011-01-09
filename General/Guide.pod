@@ -271,8 +271,8 @@ subcommands and even certain arguments.  Using the subcommands processing featur
 described below automatically allows those subcommands to be tab-completed, but
 for more complex tasks, you can hook into the autocompletion system itself.
 
-In order to create your own completions, you must intercept the C<"complete
-word"> signal and return a list of completion candidates.
+In order to create your own completions, you must intercept the C<complete
+word> signal and return a list of completion candidates.
 ```perl
     sub do_complete {
         my ($strings, $window, $word, $linestart, $want_space) = @_;
@@ -341,9 +341,11 @@ The following example demonstrates how to use subcommands from within a script:
         print "subcommand called with: $args";
     }
 ```
+
 =head2 THANKS
 
-This page  draws on the help of many many people.
+This page draws on the help of many many people. Individuals have been named
+where possible for their contributions, as well as the #irssi hive-mind C<:)>
 
 The denizens of Freenode/#irssi have been particularly helpful, especially
 C<Bazerka> and C<culb>.
@@ -354,6 +356,7 @@ The documentation assembled here and elsewhere on this site has been drawn from
 many different places, and a lot of valuable information is available from the
 following sites.
 
+B<TODO: This is mostly a duplication of what's on the [[Usage]] page>
 
 =over
 
