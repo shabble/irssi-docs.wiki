@@ -247,7 +247,7 @@ For example:
 ```
 
 In all cases, the specified function will be passed arguments in C<@_> as
-specified in L<Signals|"../Signals">.
+specified in [[Signals|Signals#SIGNAL DEFINITIONS]].
 
 =item C<signal_add_first $sig_name, $func>
 
@@ -875,9 +875,9 @@ are for the others above, but it can be determined using the C<$L> expando
 documented in L<General::Formats>.
 
 For example:
-
+```perl
     my $gui_input_contents = Irssi::parse_special '$L', undef, 0;
-
+```
 See L<parse_special|/parse_special $str, $data, $flags> for more detail.
 
 =head3 C<gui_printtext $x, $y, $str>
@@ -952,14 +952,6 @@ See also L<Irssi::TextUI::Statusbaritem>
 =head3 C<statusbar_items_redraw $name>
 
 =head3 C<statusbars_recreate_items>
-
-=head1 COPYRIGHT
-
-All the content of this site is copyright E<copy> 2000-2010 L<The Irssi
-project|http://irssi.org>.
-
-Formatting to POD, and some additional comments by Tom Feist
- L<shabble+irssi@metavore.org|mailto:shabble+irssi@metavore.org>
 
 =head1 Complete List of Functions
 
