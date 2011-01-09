@@ -8,12 +8,12 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+
+=end html
+
    * [[Irssi::Irc::Server|Irssi::Irc::Server]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
-
-
-=end html
 
 
 X<end header>

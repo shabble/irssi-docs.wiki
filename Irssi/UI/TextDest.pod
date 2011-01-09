@@ -8,12 +8,12 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
+
+=end html
+
    * [[Irssi::UI::TextDest|Irssi::UI::TextDest]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
-
-
-=end html
 
 
 X<end header>

@@ -8,13 +8,13 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+
+=end html
+
    * [[Random Notes on Irssi Internals.|Random_Notes_on_Irssi_Internals.]]
       * [[Code Organisation|Code_Organisation]]
       * [[Display Output|Display_Output]]
          * [[Message Levels|Message_Levels]]
-
-
-=end html
 
 
 X<end header>

@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+
+=end html
+
    * [[Irssi::Rawlog|Irssi::Rawlog]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
@@ -19,9 +22,6 @@ X<begin header>
          * [[input $str|input_$str]]
          * [[output $str|output_$str]]
          * [[redirect $str|redirect_$str]]
-
-
-=end html
 
 
 X<end header>

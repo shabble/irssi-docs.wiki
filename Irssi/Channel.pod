@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+
+=end html
+
    * [[Irssi::Channel|Irssi::Channel]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
@@ -22,9 +25,6 @@ X<begin header>
       * [[nick_find $nick|nick_find_$nick]]
       * [[nick_find_mask $mask|nick_find_mask_$mask]]
       * [[nicks|nicks]]
-
-
-=end html
 
 
 X<end header>

@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+
+=end html
+
    * [[Irssi|Irssi]]
       * [[DESCRIPTION|DESCRIPTION]]
       * [[CLASSES|CLASSES]]
@@ -104,9 +107,6 @@ X<begin header>
          * [[statusbar_items_redraw $name|statusbar_items_redraw_$name]]
          * [[statusbars_recreate_items|statusbars_recreate_items]]
    * [[Complete List of Functions|Complete_List_of_Functions]]
-
-
-=end html
 
 
 X<end header>

@@ -8,10 +8,10 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-   * [[Irssi::TextUI|Irssi::TextUI]]
-
 
 =end html
+
+   * [[Irssi::TextUI|Irssi::TextUI]]
 
 
 X<end header>

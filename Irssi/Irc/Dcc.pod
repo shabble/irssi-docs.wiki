@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+
+=end html
+
    * [[Irssi::Irc::Dcc|Irssi::Irc::Dcc]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[Dcc-|Dcc-]]
@@ -21,9 +24,6 @@ X<begin header>
       * [[close|close]]
       * [[init_rec|init_rec]]
       * [[reject|reject]]
-
-
-=end html
 
 
 X<end header>

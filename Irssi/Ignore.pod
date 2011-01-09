@@ -8,14 +8,14 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+
+=end html
+
    * [[Irssi::Ignore|Irssi::Ignore]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
       * [[add_rec|add_rec]]
       * [[update_rec|update_rec]]
-
-
-=end html
 
 
 X<end header>

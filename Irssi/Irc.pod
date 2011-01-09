@@ -8,14 +8,14 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+
+=end html
+
    * [[Irssi::Irc|Irssi::Irc]]
       * [[TODO|TODO]]
       * [[METHODS|METHODS]]
       * [[Accessors|Accessors]]
          * [[dccs|dccs]]
-
-
-=end html
 
 
 X<end header>

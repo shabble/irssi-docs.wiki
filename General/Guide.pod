@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+
+=end html
+
    * [[Guide To Irssi Scripting.|Guide_To_Irssi_Scripting.]]
       * [[DESCRIPTION|DESCRIPTION]]
       * [[LOADING AND UNLOADING SCRIPTS|LOADING_AND_UNLOADING_SCRIPTS]]
@@ -38,9 +41,6 @@ X<begin header>
          * [[Use Subcommands to Group Script Functionality|Use_Subcommands_to_Group_Script_Functionality]]
       * [[THANKS|THANKS]]
       * [[OTHER RESOURCES|OTHER_RESOURCES]]
-
-
-=end html
 
 
 X<end header>

@@ -8,11 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
-   * [[Irssi::Irc::Client|Irssi::Irc::Client]]
-      * [[ATTRIBUTES|ATTRIBUTES]]
-
 
 =end html
+
+   * [[Irssi::Irc::Client|Irssi::Irc::Client]]
+      * [[ATTRIBUTES|ATTRIBUTES]]
 
 
 X<end header>

@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+
+=end html
+
    * [[Irssi::Server|Irssi::Server]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
@@ -29,9 +32,6 @@ X<begin header>
       * [[channel_find $channel|channel_find_$channel]]
       * [[ignore_check $nick, $host, $channel, $text, $level|ignore_check_$nick,_$host,_$channel,_$text,_$level]]
       * [[nicks_get_same $nick|nicks_get_same_$nick]]
-
-
-=end html
 
 
 X<end header>

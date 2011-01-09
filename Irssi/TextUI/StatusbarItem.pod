@@ -8,12 +8,12 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
+
+=end html
+
    * [[Irssi::TextUI::StatusbarItem|Irssi::TextUI::StatusbarItem]]
       * [[ATTRIBUTES|ATTRIBUTES]]
       * [[METHODS|METHODS]]
-
-
-=end html
 
 
 X<end header>

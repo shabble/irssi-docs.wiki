@@ -8,6 +8,9 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+
+=end html
+
    * [[Irssi Signal Documentation|Irssi_Signal_Documentation]]
       * [[DESCRIPTION|DESCRIPTION]]
       * [[USING SIGNALS|USING_SIGNALS]]
@@ -67,9 +70,6 @@ X<begin header>
       * [[Perl Scripting|Perl_Scripting]]
    * [[SIGNAL AUTO-GENERATION|SIGNAL_AUTO-GENERATION]]
       * [[Format|Format]]
-
-
-=end html
 
 
 X<end header>

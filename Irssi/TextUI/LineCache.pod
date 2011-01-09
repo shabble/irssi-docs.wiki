@@ -8,10 +8,10 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
-   * [[Irssi::TextUI::LineCache|Irssi::TextUI::LineCache]]
-
 
 =end html
+
+   * [[Irssi::TextUI::LineCache|Irssi::TextUI::LineCache]]
 
 
 X<end header>
