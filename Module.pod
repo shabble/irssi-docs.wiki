@@ -28,3 +28,13 @@ They are generally used to provide scripting support in other languages, such as
 
 =back
 
+=head2 Writing your own Module
+
+First, make sure that whatever you're doing can't be done with a script.
+Scripts are far more portable, easier to write, debug, and distribute.
+
+A basic skeleton of an Irssi module can be found at
+[[https://github.com/shabble/irssi-scripts/tree/master/modules/test]]
+[[img/external_link.png]].
+
+Modifying it to do your evil bidding is now up to you.
