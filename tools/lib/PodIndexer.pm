@@ -1,0 +1,109 @@
+package PodIndexer;
+
+use strict;
+use warnings;
+
+use Data::Dumper;
+
+use parent ('Pod::Simple::SimpleTree');
+
+sub new {
+    my $thing = shift;
+    my $self = $thing->SUPER::new(@_);
+    $self->{__private_} = {toc => [], pending => 0, debug => 0};
+    return $self;
+}
+
+sub _debug {
+    my $self = shift;
+
+    if (@_) {
+        $self->{__private_}->{debug} = shift;
+    }
+    return $self->{__private_}->{debug}
+}
+
+sub _generate_index {
+    my ($self, %args) = @_;
+
+    return $self->_process_node($self->root);
+    #print Dumper($self->_toc);
+}
+
+sub _pending {
+    my $self = shift;
+
+    if (@_) {
+        $self->{__private_}->{pending} = shift;
+    }
+    return $self->{__private_}->{pending};
+}
+
+sub _toc {
+    my ($self) = @_;
+    return $self->{__private_}->{toc};
+}
+
+sub index_as_html {
+    my ($self) = @_;
+    $self->_generate_index;
+    my $index = $self->_toc;
+    my $output = '';
+    my $depth = 0;
+    my $prev_depth = 0;
+    foreach my $entry (@$index) {
+        my ($name, $anchor, $depth) = @$entry;
+        my $indent = "\t" x $depth;
+        print $indent;
+
+        if ($depth > $prev_depth) {
+            print "<ul>\n";
+        }
+
+        print "$indent<li>[[$name|$anchor]]</li>\n";
+        if ($depth < $prev_depth) {
+            print "$indent<\ul>\n";
+        }
+        $prev_depth = $depth;
+    }
+}
+
+sub _process_node {
+    my ($self, $node) = @_;
+    my ($name, $attrs, @children) = @$node;
+    #print "Name: $name\n";
+
+    if ($name =~ m/head(\d)/) {
+        print "=head$1 Index entry upcoming:\n\t";
+        $self->_pending($1);
+    }
+
+    foreach my $child (@children) {
+
+        if (ref $child) {
+
+            $self->_process_node($child);
+
+        } else {
+
+            my $level = $self->_pending;
+
+            if ($level) {
+                my $toc = $self->_toc;
+
+                print "Adding $child to $level\n";
+
+                my $child_link = $child;
+                $child_link =~ tr/ /_/;
+
+                push @{$toc}, [ $child, $child_link, $level ];
+                $self->_pending(0);
+
+            } else {
+             #   print "Text: $child\n";
+            }
+        }
+    }
+}
+
+1;

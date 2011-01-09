@@ -27,7 +27,7 @@ sub process_file {
     # only operate on pod files
     return unless $file =~ m/\.pod$/;
 
-#    return unless $file =~ m/Ban\.pod/;
+    #    return unless $file =~ m/Ban\.pod/;
 
     print "Going to process: $file\n";
     open my $rfh, '<', $fullname or die "Couldn't open $fullname: $!";
@@ -74,7 +74,7 @@ sub process_file {
         print STDERR "Failed to add header.\n";
     }
 
-#    exit 1;
+    #    exit 1;
 }
 
 sub build_header {
@@ -90,7 +90,7 @@ sub build_header {
 
     # the first crumb should be Irssi, or we don't use them.
     if ($title_crumbs[0] eq 'Irssi') {
-        pop @title_crumbs; # we don't want ourselves listed
+        pop @title_crumbs;      # we don't want ourselves listed
 
         print STDERR "Going to use breadcrumbs: " . join(", ", @title_crumbs) . "\n";
 
@@ -115,4 +115,10 @@ sub build_header {
                            ));
     }
     return $header;
+}
+
+sub build_index {
+    my ($file) = @_;
+    
+
 }
