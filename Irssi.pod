@@ -523,7 +523,7 @@ unit specifier that matches one of the following:
     g[bytes] - 2**30
     m[bytes] - 2**20
     k[bytes] - 2**10
-    b[ytes]  - 2**8
+    b[ytes]  - 2**7
 
 Values without unit specifiers will appear to be set, but will return C<0> to
 the accessor functions.
@@ -537,7 +537,7 @@ pick a smaller specifier, and use more of it.
 =head3 Creating New Settings
 
 If a setting does not currently exist, it must first be registered with Irssi
-using one of the C<settings_add> functions.
+using one of the C<settings_add_*> functions.
 
 =head4 C<settings_add_str $section, $key, $def>
 
@@ -596,59 +596,60 @@ B<If you change the settings of another module/script with one of these, you
 must emit a C<"setup changed"> signal afterwards.>
 
 This can be done with:
-
+```perl
    Irssi::signal_emit("setup changed");
+```
 
 =head4 C<settings_remove $key>
 
 Remove a setting specified with C<$key>.
 
-=head2 IO and Process Management
+=head3 IO and Process Management
 
-=head3 C<timeout_add $msecs, $func, $data>
+=head4 C<timeout_add $msecs, $func, $data>
 
 Call C<$func> every C<$msecs> milliseconds (1/1000th of a second) with parameter
 C<$data>. C<$msecs> must be at least 10 or an error is signaled via C<croak>.
 
 Returns a tag which can be used to stop the timeout via L</timeout_remove $tag>.
 
-=head3 C<timeout_add_once $msecs, $func, $data>
+=head4 C<timeout_add_once $msecs, $func, $data>
 
 Call C<$func> once after C<$msecs> milliseconds (1000 = 1 second) with parameter
 C<$data>. C<$msecs> must be at least 10 or an error is signaled via C<croak>.
 
 Returns tag which can be used to stop the timeout via L</timeout_remove $tag>.
 
-=head3 C<timeout_remove $tag>
+=head4 C<timeout_remove $tag>
 
 Remove timeout specified with tag C<$tag>.
 
-=head3 C<input_add $source, $condition, $func, $data>
+=head4 C<input_add $source, $condition, $func, $data>
 
 Call C<$func> with parameter C<$data> when specified IO happens.  C<$source> is
 the file handle that is being listened. C<$condition> can be
 C<Irssi::INPUT_READ>, C<Irssi::INPUT_WRITE> or both.  Returns tag which can be
 used to remove the listener with L</input_remove $tag>.
 
-=head3 C<input_remove $tag>
+=head4 C<input_remove $tag>
 
 Remove listener with C<$tag>.
 
-=head3 C<pidwait_add $pid>
+=head4 C<pidwait_add $pid>
 
 Adds C<$pid> to the list of processes to wait for. The pid must identify
 a child process of the irssi process. When the process terminates, a
 "pidwait" signal will be sent with the pid and the status from
 waitpid(). This is useful to avoid zombies if your script forks.
 
-=head3 C<pidwait_remove $pid>
+=head4 C<pidwait_remove $pid>
 
 Removes C<$pid> from the list of processes to wait for. Terminated
 processes are removed automatically, so it is usually not necessary
 to call this function.
 
 
-=head2 Message Levels
+=head3 Message Levels
 
 The standard Irssi levels (as specified in C</HELP LEVELS>) are accessible from
 within scripts with the following zero-arguments functions:
@@ -711,35 +712,35 @@ within scripts with the following zero-arguments functions:
 
 =back
 
-=head3 C<level2bits $level>
+=head4 C<level2bits $level>
 
 Level string -> number
 
-=head3 C<bits2level $bits>
+=head4 C<bits2level $bits>
 
 Level number -> string
 
-=head3 C<combine_level $level, $str>
+=head4 C<combine_level $level, $str>
 
 Combine level number to level string (C<"+level -level">).
 Return new level number.
 
 
-=head2 Themes
+=head3 Themes
 
 See also L<Irssi::UI::Theme>
 
-=head3 C<themes_reload>
+=head4 C<themes_reload>
 
 Reloads the current theme (set with C</SET THEME>) from file.
 
-See also L<Irssi::UI::Theme/Loading and Testing>.
+See also [[Irssi::UI::Theme|Theme#Loading_and_Testing]]
 
-=head3 C<current_theme>
+=head4 C<current_theme>
 
 Returns the current L<theme|Irssi::UI::Theme> object.
 
-=head3 C<theme_register $format_list_ref>
+=head4 C<theme_register $format_list_ref>
 
 You can have user configurable texts in scripts that work just like
 irssi's internal texts that can be changed in themes.
@@ -756,7 +757,7 @@ details on the structure of these templates.
 B<NB: Format variable placeholders should be single-quoted or escaped to prevent
 Perl from trying to expand the C<$> variables prematurely.>
 
-=head3 Printing
+=head4 Printing
 
 Printing happens with one of the following functions:
 
@@ -764,33 +765,30 @@ Printing happens with one of the following functions:
 
 =item C<printformat $level, $format, ...>
 
-=item C<Irssi::UI::Window::printformat $window, $level, $format, ...>
+=item C<$window->printformat $level, $format, ...>
 
-=item C<Irssi::Server::printformat $server, $target, $level, $format, ...>
+=item C<$server->printformat $target, $level, $format, ...>
 
-=item C<Irssi::Windowitem::printformat $win_item, $level, $format, ...>
+=item C<$window_item->printformat $level, $format, ...>
 
 =back
 
 The remaining args passed after C<$format> are passed to the format template as
 arguments, starting at C<$0>.
 
-Note that the latter 3 functions are intended to be called as methods on a
-Window, Server, or Windowitem object, and will print to their respective
-destinations.
-
 B<TODO: What does plain old printformat use as a destination?>
 
 For example:
-
+```perl
     $channel->printformat(MSGLEVEL_CRAP, 'format2',
                           'nick', $channel->{name});
-
+```
 or
-
+```perl
     $window->printformat(MSGLEVEL_CRAP, 'format_blah', @format_data);
+```
 
-=head3 C<parse_special $str, $data, $flags>
+=head4 C<parse_special $str, $data, $flags>
 
 This function takes a string in C<$str> containing L<colour
 codes|General::Formats/COLOURS> and L<expandos|General::Formats/EXPANDOS
@@ -802,7 +800,7 @@ B<TODO: What is data?>
 B<TODO: What are flags?>
 
 
-=head2 Expandos
+=head3 Expandos
 
 Expandos are special variables which can be used in format and abstract
 L<templates|Irssi::UI::Theme/TEMPLATES>.
@@ -817,7 +815,7 @@ Scripts can fetch the value of expandos using the L<parse_special|/parse_special
 $str, $data, $flags> function, and can also register and handle rendering of
 additional ones.
 
-=head3 C<expando_create $name, $func, $update_flags>
+=head4 C<expando_create $name, $func, $update_flags>
 
 This function creates a new expando with name C<$name>.  The expando is
 accessible from templates via C<I<$expando_name>>.
@@ -826,20 +824,20 @@ C<$func> is a CODEREF which is called by Irssi internally when the expando
 should be updated.
 
 A simple handler function would look something like:
-
+```perl
     sub handle_my_expando {
         my ($server, $win_item, $arg) = @_;
         return "some string";
     }
-
+```
 B<TODO: What is passed in $arg?>
 
 C<$update_flags> is a hashref containing one or more C<SIGNAL =E<gt> BEHAVIOUR> pairs.
 
-The signals are strings containing ordinary Irssi L<signals|General::Signals>.
+The signals are strings containing ordinary Irssi [[signals]].
 The behaviour flag can take one of the following (string) values:
 
-=over
+=over 4
 
 =item C<"none">
 
@@ -847,18 +845,21 @@ Unconditionally update the expando when this signal is received.
 
 =item C<"server">
 
-Only update this expando if the signal received passes an L<Irssi::Server>
-argument that matches the Server in which the expando is used in.
+Only update this expando if the signal received passes an
+[[Irssi::Server|server]] argument that matches the Server in which the expando
+is used in.
 
 =item C<"window">
 
-Only update this expando if the signal received passes an L<Irssi::UI::Window>
-argument that matches the Window in which the expando is used in.
+Only update this expando if the signal received passes an
+[[Irssi::UI::Window|window]] argument that matches the Window in which the
+expando is used in.
 
 =item C<"windowitem">
 
-Only update this expando if the signal received passes an L<Irssi::Windowitem>
-argument that matches the Windowitem in which the expando is used in.
+Only update this expando if the signal received passes an
+[[Irssi::Windowitem|windowitem]] argument that matches the Windowitem in which
+the expando is used in.
 
 =item C<"never">
 
@@ -867,8 +868,9 @@ Never update the value of this expando. It is calculated once and never altered.
 =back
 
 For example:
-
+```perl
     Irssi::expando_create 'my_expando', \&handle_my_expando, { 'message part' => 'none' };
+```
 
 This expando will be refreshed (via a call to C<handle_my_expando()>) every time
 a C<message part> signal is emitted.
@@ -881,28 +883,28 @@ Expandos used in statusbars can be forced to refresh using
 L<statusbar_items_redraw|/statusbar_items_redraw $name>, even if they have no
 autorefresh signals set.
 
-=head3 C<expando_destroy $name>
+=head4 C<expando_destroy $name>
 
 This function removes the expando specified by C<$name>. Its handler function
 will no longer be called, and all update signal listeners are also removed.
 
 B<TODO: What is the value of a destroyed expando if used in a template/sbar?>
 
-=head2 Text GUI
+=head3 Text GUI
 
-=head3 C<gui_input_get_pos>
+=head4 C<gui_input_get_pos>
 
 Returns the position of the cursor in the input field.
 
-=head3 C<gui_input_set $str>
+=head4 C<gui_input_set $str>
 
 Replaces the contents of the input field with C<$str>
 
-=head3 C<gui_input_set_pos $pos>
+=head4 C<gui_input_set_pos $pos>
 
 Sets the position of the cursor in the input field.
 
-=head3 Getting the Input Field Contents
+=head4 Getting the Input Field Contents
 
 There is no equivalent function for accessing this directly as there
 are for the others above, but it can be determined using the C<$L> expando
@@ -914,7 +916,7 @@ For example:
 ```
 See L<parse_special|/parse_special $str, $data, $flags> for more detail.
 
-=head3 C<gui_printtext $x, $y, $str>
+=head4 C<gui_printtext $x, $y, $str>
 
 Prints C<$str> starting at the C<$x, $y> position on the current screen.
 
@@ -925,64 +927,62 @@ that screen position, but is transient, and will be replaced by the original
 content if the screen is redrawn (C</REDRAW> or C<Ctrl-L>).>
 
 
-=head2 Channels
+=head3 Channels
 
-=head3 C<channel_find $channel>
+=head4 C<channel_find $channel>
 
 Find channel from any server. Returns an L<Irssi::Channel> object.
 
 
-=head2 Ignores
+=head3 Ignores
 
-=head3 C<ignore_add_rec $ignore>
+=head4 C<ignore_add_rec $ignore>
 
 Add ignore record.
 
-=head3 C<ignore_update_rec $ignore>
+=head4 C<ignore_update_rec $ignore>
 
 Update ignore record in configuration
 
-=head3 C<ignore_check $nick, $host, $channel, $text, $level>
+=head4 C<ignore_check $nick, $host, $channel, $text, $level>
 
 B<TODO: Document what this does>
 
 
-=head2 Logging
+=head3 Logging
 
-=head3 C<log_create_rec $fname, $level>
+=head4 C<log_create_rec $fname, $level>
 
-Create log file. Returns L<Irssi::Log>
+Create log file. Returns [[Irssi::Log|log]]]
 
+=head4 C<log_find $fname>
 
-=head3 C<log_find $fname>
+Find log with file name. Returns [[Irssi::Log|log]]
 
-Find log with file name. Returns L<Irssi::Log>
+=head3 Raw Logging
 
+=head4 C<rawlog_create>
 
-=head2 Raw Logging
+Create a new rawlog. Returns an [[Irssi::Rawlog|rawlog]] object.
 
-=head3 C<rawlog_create>
-
-Create a new rawlog. Returns an L<Irssi::Rawlog> object.
-
-=head3 C<rawlog_set_size $lines>
+=head4 C<rawlog_set_size $lines>
 
 Set the default rawlog size for new rawlogs.
 
-=head2 Chat-Nets
+=head3 Chat-Nets
 
-=head3 C<chatnet_find $name>
+=head4 C<chatnet_find $name>
 
-Find chat network with name.
+Find chat network with C<$name>.
 
-=head2 Status Bars
+=head3 Status Bars
 
-See also L<Irssi::TextUI::Statusbaritem>
+See also [[Irssi::TextUI::Statusbaritem|statusbaritem]]
 
-=head3 C<statusbar_item_register $name, $value, $func>
+=head4 C<statusbar_item_register $name, $value, $func>
 
-=head3 C<statusbar_item_unregister $name>
+=head4 C<statusbar_item_unregister $name>
 
-=head3 C<statusbar_items_redraw $name>
+=head4 C<statusbar_items_redraw $name>
 
-=head3 C<statusbars_recreate_items>
+=head4 C<statusbars_recreate_items>
