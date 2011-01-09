@@ -2,15 +2,27 @@
 
 This wiki is primarily aimed at **scripting** information. If you are looking to learn how to use Irssi, try the [[Usage|usage]] page.
 
-It is intended to provide a more comprehensive listing and description of the scripting capabilities of the [Irssi](http://irssi.org) IRC Client than is currently
-available elsewhere.  In theory, it should be editable by anyone with a github account, and I encourage users to add further details where possible.  Please read the [[Contributions]] page for details on how to add additional info.
+## Overview
 
-Currently, the best place to get started is by reading the [[Guide]] page, or beginning with the [[Irssi]] article which contains much of the scripting
+It is intended to provide a more comprehensive listing and description of the
+scripting capabilities of the [Irssi](http://irssi.org)[[external_link.png]] IRC
+Client than is currently available elsewhere.  In theory, it should be editable
+by anyone with a github account, and I encourage users to add further details
+where possible.  Please read the [[Contributions]] page for details on how to
+add additional info.
+
+## Where to Start
+
+Currently, the best place to get started is by reading the [[Guide]] page, or
+beginning with the [[Irssi]] article which contains much of the scripting
 functionality and links to other items.
 
-For those who are looking for documentation on [[Signals]], an annotated list is available, or the full [[automatically extracted list|all_signals]] if you're feeling brave.
+For those who are looking for documentation on [[Signals]], an annotated list is
+available, or the full [[automatically extracted list|all_signals]] if you're
+feeling brave.
 
-Anyone interested in hacking on the Irssi internals themselves, or looking to write a loadable [[Module]] rather than just a script, should have a look at the
+Anyone interested in hacking on the Irssi internals themselves, or looking to
+write a loadable [[Module]] rather than just a script, should have a look at the
 [[Internals]] page.
 
 For the impatient, there are full lists of:
@@ -20,8 +32,8 @@ For the impatient, there are full lists of:
 
 ## Other Useful Resources
 
-* [[http://scripts.irssi.org/]] - A huge collection of pre-written scripts that may already do what you need.
-* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
-* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]]
-* [[Official Irssi Documentation|http://irssi.org/documentation]]
-* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]]
+* [[http://scripts.irssi.org/]][[external_link.png]] - A huge collection of pre-written scripts that may already do what you need.
+* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]][[external_link.png]]
+* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]][[external_link.png]]
+* [[Official Irssi Documentation|http://irssi.org/documentation]][[external_link.png]]
+* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[external_link.png]]

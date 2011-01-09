@@ -60,7 +60,6 @@ sub index_as_html {
 
     $filepath =~ s|.*?/([^/]+)\.pod$|$1|;
 
-
     #print "<ul>\n";
 
     my $done_li = 0;
