@@ -3,6 +3,16 @@ __END__
 =head1 Irssi::TextUI::TextBuffer
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
+
+
+=end html
+
+
+
 X<end header>
 
 I<Undocumented>

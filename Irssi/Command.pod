@@ -3,6 +3,16 @@ __END__
 =head1 Irssi::Command
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]]</small>
+
+
+=end html
+
+
+
 X<end header>
 
 =head2 ATTRIBUTES

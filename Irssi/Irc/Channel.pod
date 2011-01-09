@@ -3,6 +3,16 @@ __END__
 =head1 Irssi::Irc::Channel
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]] | [[Irc]]</small>
+
+
+=end html
+
+
+
 X<end header>
 
 

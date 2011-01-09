@@ -3,6 +3,16 @@ __END__
 =head1 Irssi::UI::Theme
 
 X<begin header>
+
+=begin html
+
+ <small>[[home]] | [[Irssi]] | [[UI]]</small>
+
+
+=end html
+
+
+
 X<end header>
 
 =head2 C<format_expand $theme, $format, $flags>
