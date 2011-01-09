@@ -247,7 +247,7 @@ For example:
 ```
 
 In all cases, the specified function will be passed arguments in C<@_> as
-specified in [[Signals|Signals#SIGNAL DEFINITIONS]].
+specified in [[Signals|Signals#SIGNAL%20DEFINITIONS]].
 
 =item C<signal_add_first $sig_name, $func>
 
