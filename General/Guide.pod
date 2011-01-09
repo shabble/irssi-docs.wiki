@@ -391,20 +391,20 @@ B<TODO: This is mostly a duplication of what's on the [[Usage]] page>
 
 =over
 
-=item L<http://irssi.org/documentation/perl>
+=item L<http://irssi.org/documentation/perl>[[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/signals>
+=item L<http://irssi.org/documentation/signals>[[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/special_vars>
+=item L<http://irssi.org/documentation/special_vars>[[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/formats>
+=item L<http://irssi.org/documentation/formats>[[img/external_link.png]]
 
-=item L<http://irssi.org/documentation/settings>
+=item L<http://irssi.org/documentation/settings>[[img/external_link.png]]
 
-=item L<http://juerd.nl/site.plp/irssiscripttut>
+=item L<http://juerd.nl/site.plp/irssiscripttut>[[img/external_link.png]]
 
-=item L<http://irchelp.org/irchelp/rfc/rfc.html>
+=item L<http://irchelp.org/irchelp/rfc/rfc.html>[[img/external_link.png]]
 
-=item L<http://wouter.coekaerts.be/site/irssi/irssi>
+=item L<http://wouter.coekaerts.be/site/irssi/irssi>[[img/external_link.png]]
 
 =back
