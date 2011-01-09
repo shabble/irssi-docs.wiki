@@ -21,3 +21,4 @@ You can also try:
 * [[https://github.com/msparks/irssiscripts]][[img/external_link.png]]
 * [[http://wouter.coekaerts.be/site/irssi/irssi]][[img/external_link.png]]
 * [[http://mindboggle.us/irssi/scripts/perl/]][[img/external_link.png]]
+* [[http://mauke.dyndns.org/stuff/irssi/]][[img/external_link.png]]
