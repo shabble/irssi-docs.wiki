@@ -3,20 +3,21 @@
 There are a number of excellent guides to doing various things with Irssi, and there is no need to repeat them here.
 Try checking through the following list:
 
-* [[Official Irssi FAQ|http://irssi.org/documentation/faq]]
-* [[Official Newbie Startup Guide|http://irssi.org/documentation/faq]]
-* [[Using Irssi Efficiently with GNU Screen|http://quadpoint.org/articles/irssi]]
-* [[Understanding Split Windows in Irssi|http://quadpoint.org/articles/irssisplit]]
-* [[Irssi Settings and their Meaning|http://irssi.org/documentation/settings]]
+* [[Official Irssi FAQ|http://irssi.org/documentation/faq]][[img/external_link.png]]
+* [[Official Newbie Startup Guide|http://irssi.org/documentation/faq]][[img/external_link.png]]
+* [[Using Irssi Efficiently with GNU Screen|http://quadpoint.org/articles/irssi]][[img/external_link.png]]
+* [[Understanding Split Windows in Irssi|http://quadpoint.org/articles/irssisplit]][[img/external_link.png]]
+* [[Irssi Settings and their Meaning|http://irssi.org/documentation/settings]][[img/external_link.png]]
+  
 ## Finding Scripts
 
-The most obvious location is [[http://scripts.irssi.org]], but there are some useful scripts that are not currently in the repository.
+The most obvious location is [[http://scripts.irssi.org]][[img/external_link.png]], but there are some useful scripts that are not currently in the repository.
 
 You can also try:
 
-* [[https://github.com/coekie/irssi-scripts/]]
-* [[https://github.com/shabble/irssi-scripts/]]
-* [[http://www.explodingferret.com/linux/irssi/]]
-* [[https://github.com/msparks/irssiscripts]]
-* [[http://wouter.coekaerts.be/site/irssi/irssi]]
-* [[http://mindboggle.us/irssi/scripts/perl/]]
+* [[https://github.com/coekie/irssi-scripts/]][[img/external_link.png]]
+* [[https://github.com/shabble/irssi-scripts/]][[img/external_link.png]]
+* [[http://www.explodingferret.com/linux/irssi/]][[img/external_link.png]]
+* [[https://github.com/msparks/irssiscripts]][[img/external_link.png]]
+* [[http://wouter.coekaerts.be/site/irssi/irssi]][[img/external_link.png]]
+* [[http://mindboggle.us/irssi/scripts/perl/]][[img/external_link.png]]
