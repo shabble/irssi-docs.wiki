@@ -17,8 +17,8 @@ X<end header>
 
 [[Irssi|http://irssi.org]] is a console based fullscreen IRC client.  It is
 written in the C programming language, and can be modified through both
-I<Modules> -- dynamically loadable compiled libraries -- and I<Scripts>, written
-in [[Perl|http://perl.org]]
+[[Modules|Module]] -- dynamically loadable compiled libraries -- and
+[[Scripts|Script]], written in [[Perl|http://perl.org]]
 
 Modules are not covered in this documentation, other than to note that Perl
 scripting support itself may be compiled as a module rather than built directly
