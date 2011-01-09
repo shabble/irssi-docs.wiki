@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-      * [[Code Organisation|Internals#Code_Organisation]]
-      * [[Display Output|Internals#Display_Output]]
-         * [[Message Levels|Internals#Message_Levels]]
+      [[Code Organisation|Internals#Code_Organisation]]
+      [[Display Output|Internals#Display_Output]]
+         [[Message Levels|Internals#Message_Levels]]
 
 
 X<end header>

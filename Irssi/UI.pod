@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-      * [[ATTRIBUTES|UI#ATTRIBUTES]]
-      * [[METHODS|UI#METHODS]]
+      [[ATTRIBUTES|UI#ATTRIBUTES]]
+      [[METHODS|UI#METHODS]]
 
 
 X<end header>

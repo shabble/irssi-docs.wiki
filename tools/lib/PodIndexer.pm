@@ -70,7 +70,7 @@ sub index_as_html {
 
         my $indent = " " x ($depth * 3);
         $output .= $indent;
-        $output .= "* [[$name|$filepath#$anchor]]\n";
+        $output .= "[[$name|$filepath#$anchor]]\n";
 
 
 

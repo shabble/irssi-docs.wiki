@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-      * [[ATTRIBUTES|Query#ATTRIBUTES]]
-      * [[METHODS|Query#METHODS]]
+      [[ATTRIBUTES|Query#ATTRIBUTES]]
+      [[METHODS|Query#METHODS]]
 
 
 X<end header>

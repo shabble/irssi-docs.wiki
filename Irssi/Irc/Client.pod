@@ -11,7 +11,7 @@ X<begin header>
 
 =end html
 
-      * [[ATTRIBUTES|Client#ATTRIBUTES]]
+      [[ATTRIBUTES|Client#ATTRIBUTES]]
 
 
 X<end header>
