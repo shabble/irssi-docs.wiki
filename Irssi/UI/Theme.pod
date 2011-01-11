@@ -11,6 +11,11 @@ X<begin header>
 
 =end html
 
+      [[format_expand $theme, $format, $flags|Theme#format_expand_$theme,_$format,_$flags]]
+      [[get_format $theme, $module, $tag|Theme#get_format_$theme,_$module,_$tag]]
+      [[Loading and Testing|Theme#Loading_and_Testing]]
+      [[TEMPLATES|Theme#TEMPLATES]]
+      [[COLOURS|Theme#COLOURS]]
 
 
 X<end header>

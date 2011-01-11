@@ -11,6 +11,16 @@ X<begin header>
 
 =end html
 
+      [[ATTRIBUTES|Rawlog#ATTRIBUTES]]
+      [[METHODS|Rawlog#METHODS]]
+         [[destroy|Rawlog#destroy]]
+         [[get_lines|Rawlog#get_lines]]
+         [[open $filename|Rawlog#open_$filename]]
+         [[close|Rawlog#close]]
+         [[save $filename|Rawlog#save_$filename]]
+         [[input $str|Rawlog#input_$str]]
+         [[output $str|Rawlog#output_$str]]
+         [[redirect $str|Rawlog#redirect_$str]]
 
 
 X<end header>

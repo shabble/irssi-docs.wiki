@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+      [[ATTRIBUTES|Logitem#ATTRIBUTES]]
+      [[METHODS|Logitem#METHODS]]
 
 
 X<end header>

@@ -2,7 +2,7 @@
 
 { foreach my $entry (@index) {
        my ($file, $content) = @$entry;
-      $OUT .=  "## $file
+      $OUT .=  "## [[$file|$file]]\n";
       $OUT .= $content;
   }
  ($SILENTLY)
