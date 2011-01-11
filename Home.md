@@ -1,41 +1,51 @@
 # (Unofficial) Irssi Scripting Documentation Wiki
 
-This wiki is primarily aimed at **scripting** information. If you are looking to learn how to use Irssi, try the [[Usage|usage]] page.
+This wiki is primarily aimed at **scripting** information. If you are looking to
+learn how to use Irssi, try the [[Usage|usage]] page.
 
 ## Overview
 
 It is intended to provide a more comprehensive listing and description of the
-scripting capabilities of the [Irssi](http://irssi.org)[[img/external_link.png]] IRC
-Client than is currently available elsewhere.  In theory, it should be editable
-by anyone with a github account, and I encourage users to add further details
-where possible.  Please read the [[Contributions]] page for details on how to
-add additional info.
+scripting capabilities of the
+[[Irssi|http://irssi.org]][[img/external_link.png]] IRC Client than is currently
+available elsewhere.  In theory, it should be editable by anyone with a github
+account, and I encourage users to add further details where possible.  Please
+read the [[Contributions]] page for details on how to add additional info.
 
 ## Where to Start
 
-Currently, the best place to get started is by reading the [[Guide]] page, or
-beginning with the [[Irssi]] article which contains much of the scripting
-functionality and links to other items.
+Currently, the best place to get started is by reading the [[Guide]] page, which
+covers a lot of the basics of Irssi scripting with plenty of helpful examples.
+
+Those looking for the API may with start with the [[Irssi]] article, whose
+namespace contains much of the scripting API, and has links to nearly all
+of the other objects it refers to.
 
 For those who are looking for documentation on [[Signals]], an annotated list is
 available, or the full [[automatically extracted list|all_signals]] if you're
 feeling brave.
 
-Anyone interested in hacking on the Irssi internals themselves, or looking to
-write a loadable [[Module]] rather than just a script, should have a look at the
-[[Internals]] page.
+A complete [[index]] is also available, although it must be generated off-site, 
+and may not be 100% up to date.
+
+## Going Deeper
 
 For the impatient, there are full lists of:
 
-* [[Functions|xsfuncs_args]]
-* [[Signals|all_signals]]
+* [[Functions|xsfuncs_args]] -- A complete dump of all the Perl accessible functions.
+* [[Signals|all_signals]] -- Note that these do not have their parameters listed.
+
+Anyone interested in hacking on the Irssi internals themselves, or looking to
+write a loadable [[Module]] rather than just a script, should have a look at the
+[[Internals]] page.
 
 ## Other Useful Resources
 
 * [[http://scripts.irssi.org/]][[img/external_link.png]] - A huge collection of
 pre-written scripts that may already do what you need.
 * [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
-[[img/external_link.png]]
+[[img/external_link.png]] -- Maybe a little out-of-date now, but still contains
+a lot of useful information about getting started with scripting.
 * [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]]
 [[img/external_link.png]]
 * [[Official Irssi Documentation|http://irssi.org/documentation]]
