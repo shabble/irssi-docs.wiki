@@ -209,7 +209,7 @@ This is sent when a command is entered via the GUI, or by scripts via L<Irssi::c
 
 =back
 
-=head3 F<chat-protocols.c>:
+=head3 F<chat-protocols.c>
 
 B<TODO: What are CHAT_PROTOCOL_REC types?>
 
@@ -241,7 +241,7 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
-=head3 F<channels.c>:
+=head3 F<channels.c>
 
 =over 4
 
@@ -265,7 +265,7 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
-=head3 F<chatnets.c>:
+=head3 F<chatnets.c>
 
 =over 4
 
@@ -287,7 +287,7 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
-=head3 F<commands.c>:
+=head3 F<commands.c>
 
 =over 4
 
@@ -369,7 +369,7 @@ B<TODO: check this "cmd" out?>
 
 =back
 
-=head3 F<ignore.c>:
+=head3 F<ignore.c>
 
 =over 4
 
@@ -399,7 +399,7 @@ B<TODO: check this "cmd" out?>
 
 =back
 
-=head3 F<log.c>:
+=head3 F<log.c>
 
 =over 4
 
@@ -471,7 +471,7 @@ B<TODO: check this "cmd" out?>
 
 =back
 
-=head3 F<modules.c>:
+=head3 F<modules.c>
 
 B<TODO: what are these types?>
 
@@ -513,7 +513,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<nicklist.c>:
+=head3 F<nicklist.c>
 
 =over 4
 
@@ -581,7 +581,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<pidwait.c>:
+=head3 F<pidwait.c>
 
 =over 4
 
@@ -597,7 +597,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<queries.c>:
+=head3 F<queries.c>
 
 =over 4
 
@@ -658,7 +658,7 @@ B<TODO: what are these types?>
 =back
 
 
-=head3 F<rawlog.c>:
+=head3 F<rawlog.c>
 
 =over 4
 
@@ -674,7 +674,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<server.c>:
+=head3 F<server.c>
 
 =over 4
 
@@ -747,7 +747,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<settings.c>:
+=head3 F<settings.c>
 
 =over 4
 
@@ -781,7 +781,7 @@ B<TODO: what are these types?>
 
 =head2 IRC Core
 
-=head3 F<bans.c>:
+=head3 F<bans.c>
 
 =over 4
 
@@ -795,7 +795,7 @@ B<TODO: what are these types?>
 
 =back
 
-=head3 F<channels>, F<nicklist>:
+=head3 F<channels>, F<nicklist>
 
 B<TODO: are these actual files? .c?>
 
@@ -835,7 +835,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<ctcp.c>:
+=head3 F<ctcp.c>
 
 =over
 
@@ -953,7 +953,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<irc-log.c>:
+=head3 F<irc-log.c>
 
 =over
 
@@ -971,7 +971,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<irc-nicklist.c>:
+=head3 F<irc-nicklist.c>
 
 =over
 
@@ -985,7 +985,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<irc-servers.c>:
+=head3 F<irc-servers.c>
 
 =over
 
@@ -999,7 +999,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<irc.c>:
+=head3 F<irc.c>
 
 =over
 
@@ -1085,7 +1085,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<lag.c>:
+=head3 F<lag.c>
 
 =over
 
@@ -1107,7 +1107,7 @@ B<TODO: are these actual files? .c?>
 
 =back
 
-=head3 F<massjoin.c>:
+=head3 F<massjoin.c>
 
 =over
 
@@ -1125,7 +1125,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<mode-lists.c>:
+=head3 F<mode-lists.c>
 
 =over
 
@@ -1153,7 +1153,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<modes.c>:
+=head3 F<modes.c>
 
 =over
 
@@ -1203,7 +1203,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<netsplit.c>:
+=head3 F<netsplit.c>
 
 =over
 
@@ -1248,7 +1248,7 @@ B<TODO: Check this is actually a perl list (array)>
 =head2 IRC Modules
 
 
-=head3 F<dcc*.c>:
+=head3 F<dcc*.c>
 
 =over
 
@@ -1480,7 +1480,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<autoignore.c>:
+=head3 F<autoignore.c>
 
 =over
 
@@ -1506,7 +1506,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<flood.c>:
+=head3 F<flood.c>
 
 =over
 
@@ -1528,7 +1528,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<notifylist.c>:
+=head3 F<notifylist.c>
 
 =over
 
@@ -1604,7 +1604,7 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
-=head3 F<proxy/listen.c>:
+=head3 F<proxy/listen.c>
 
 =over
 
@@ -1693,7 +1693,7 @@ C<$fg>, C<$bg>, and C<$flags> contain the formatting information for C<$text>.
 
 B<Provides signals:>
 
-=head3 F<completion.c>:
+=head3 F<completion.c>
 
 =over
 
@@ -1729,7 +1729,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<fe-common-core.c>:
+=head3 F<fe-common-core.c>
 
 =over
 
@@ -1743,7 +1743,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<fe-exec.c>:
+=head3 F<fe-exec.c>
 
 =over
 
@@ -1777,7 +1777,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<fe-messages.c>:
+=head3 F<fe-messages.c>
 
 =over
 
@@ -1959,7 +1959,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<keyboard.c>:
+=head3 F<keyboard.c>
 
 =over
 
@@ -1981,7 +1981,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<printtext.c>:
+=head3 F<printtext.c>
 
 =over
 
@@ -1999,7 +1999,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<themes.c>:
+=head3 F<themes.c>
 
 =over
 
@@ -2021,7 +2021,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<window-activity.c>:
+=head3 F<window-activity.c>
 
 =over
 
@@ -2071,7 +2071,7 @@ candidates should be appended with a space.
 
 =back
 
-=head3 F<window-items.c>:
+=head3 F<window-items.c>
 
 =over
 
@@ -2131,7 +2131,7 @@ B<TODO: Check ordering of arguments from/to here>
 
 =back
 
-=head3 F<windows.c>:
+=head3 F<windows.c>
 
 =over
 
@@ -2222,7 +2222,7 @@ for the window you're already on)>
 
 =head2 Display (FE) IRC
 
-=head3 F<fe-events.c>:
+=head3 F<fe-events.c>
 
 =over
 
@@ -2242,7 +2242,7 @@ for the window you're already on)>
 
 =back
 
-=head3 F<fe-irc-messages.c>:
+=head3 F<fe-irc-messages.c>
 
 =over
 
@@ -2364,7 +2364,7 @@ for the window you're already on)>
 
 =back
 
-=head3 F<fe-modes.c>:
+=head3 F<fe-modes.c>
 
 =over
 
@@ -2386,7 +2386,7 @@ for the window you're already on)>
 
 =back
 
-=head3 F<dcc/fe-dcc-chat-messages.c>:
+=head3 F<dcc/fe-dcc-chat-messages.c>
 
 =over
 
@@ -2458,7 +2458,7 @@ for the window you're already on)>
 
 =head2 Display (FE) Text
 
-=head3 F<gui-readline.c>:
+=head3 F<gui-readline.c>
 
 =over 4
 
@@ -2488,7 +2488,7 @@ B<TODO: Turn this into some sort of list>
 
 =back
 
-=head3 F<gui-printtext.c>:
+=head3 F<gui-printtext.c>
 
 =over 4
 
