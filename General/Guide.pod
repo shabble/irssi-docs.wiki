@@ -167,11 +167,52 @@ the current script namespace.
 
 =head3 Modifying an input line before sending
 
-B<TODO: catch "send text", modify it if necessary, signal_emit it>
+For any number of reasons, you might want to capture an input line before it is sent to the appropriate channel or query.  You might want to censor bad words, remove sensitive information, or just clean up your spelling. This is quite a simple task, as the following example shows:
+
+```perl
+Irssi::signal_add_first 'send text', 'my_handler';
+
+sub my_handler {
+    my ($text, $server, $win_item) = @_;
+    if ($text =~ m/My Secret Password/) {
+        Irssi::signal_stop(); # prevent it from being sent at all
+    }
+
+    if (contains_bad_words($text)) {
+        $text = filter_words($text);
+        # continue is necessary since you changed the contents of the signal
+        # parameters.
+        Irssi::continue($text, $server, $win_item);
+    }
+
+    if ($text =~ s/teh/the/g) {
+       # continue as before
+       Irssi::signal_continue($text, $server, $win_item);
+    }
+}
+
+```
 
 =head3 Responding to a public message
 
-B<TODO: catch "messsage public", check params, generate response>
+You might want to create a very simple "bot" type script, which responds to
+certain strings said to it.
+
+```perl
+Irssi::signal_add 'message public', 'sig_message_public';
+
+sub sig_message_public {
+     my ($server, $msg, $nick, $nick_addr, $target) = @_;
+     if ($target =~ m/#(?:chanA|chanB)/) { # only operate in these channels
+          $server->command("msg $target $nick: Hi There") if ($msg =~ m/hello/i);
+     }
+}
+
+```
+
+B<Note:> Caution is advised when setting up bots which automatically respond to certain
+inputs.  They can be abused by malicious users, and sometimes end up getting stuck
+in loops with other bots in which they trigger each other incessantly.
 
 =head3 Responding to a private message
 
@@ -280,7 +321,9 @@ Dump perl object (e.g. C</dump Irssi::active_win>):
     /alias DUMP script exec use Data::Dumper\; print Data::Dumper->new([\\$0-])->Dump
 
 A slight variation on the theme, is:
-    /alias DUMP script exec use Data::Dumper\; use Irssi (@Irssi::EXPORT_OK)\; print Data::Dumper->new([\\$0-])->Dump
+
+    /alias DUMP script exec use Data::Dumper\; use Irssi (@Irssi::EXPORT_OK)\;
+    print Data::Dumper->new([\\$0-])->Dump
 
 This allows you to refer to functions in the Irssi namespace without having to
 prepend C<Irssi::> each time.
