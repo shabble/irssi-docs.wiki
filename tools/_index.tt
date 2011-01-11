@@ -1,0 +1,11 @@
+# Irssi Documentation Index
+
+{ foreach my $entry (@index) {
+       my ($file, $content) = @$entry;
+      $OUT .=  "## [[$file|$file]]\n";
+      $OUT .= $content;
+  }
+ ($SILENTLY)
+}
+
+# END OF INDEX
