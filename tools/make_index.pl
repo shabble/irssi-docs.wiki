@@ -86,6 +86,8 @@ sub process_index_pages {
         print STDERR "Pushing $filename with $contents\n";
     }
 
+    @file_index = sort { $a->[0] cmp $b->[0] } @file_index;
+
     my $template_vars = {index => \@file_index};
 
     my $template_file = File::Spec->catfile($o_dir, 'tools', '_index.tt');
