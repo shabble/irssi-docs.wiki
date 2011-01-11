@@ -11,10 +11,6 @@ X<begin header>
 
 =end html
 
-      [[TODO|Irc#TODO]]
-      [[METHODS|Irc#METHODS]]
-      [[Accessors|Irc#Accessors]]
-         [[dccs|Irc#dccs]]
 
 
 X<end header>

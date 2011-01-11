@@ -11,8 +11,6 @@ X<begin header>
 
 =end html
 
-      [[ATTRIBUTES|Chatnet#ATTRIBUTES]]
-      [[METHODS|Chatnet#METHODS]]
 
 
 X<end header>
