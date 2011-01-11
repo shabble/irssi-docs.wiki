@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-      [[ATTRIBUTES|Ban#ATTRIBUTES]]
-      [[METHODS|Ban#METHODS]]
+   [[ATTRIBUTES|Ban#ATTRIBUTES]]
+   [[METHODS|Ban#METHODS]]
 
 
 X<end header>

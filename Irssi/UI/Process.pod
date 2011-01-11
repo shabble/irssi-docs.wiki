@@ -11,8 +11,8 @@ X<begin header>
 
 =end html
 
-      [[ATTRIBUTES|Process#ATTRIBUTES]]
-      [[METHODS|Process#METHODS]]
+   [[ATTRIBUTES|Process#ATTRIBUTES]]
+   [[METHODS|Process#METHODS]]
 
 
 X<end header>

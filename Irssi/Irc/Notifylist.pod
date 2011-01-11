@@ -11,9 +11,9 @@ X<begin header>
 
 =end html
 
-      [[ATTRIBUTES|Notifylist#ATTRIBUTES]]
-      [[METHODS|Notifylist#METHODS]]
-      [[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]
+   [[ATTRIBUTES|Notifylist#ATTRIBUTES]]
+   [[METHODS|Notifylist#METHODS]]
+   [[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]
 
 
 X<end header>
