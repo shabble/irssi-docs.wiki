@@ -175,7 +175,7 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 =over 4
 
-=item C<"gui exit">
+=item C<gui exit>
 
 =over
 
@@ -183,7 +183,7 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 =back
 
-=item C<"gui dialog">
+=item C<gui dialog>
 
 =over
 
@@ -2517,14 +2517,3 @@ B<TODO: Turn this into some sort of list>
 =back
 
 =back
-
-=for irssi_signal_defs END OF SIGNAL DEFINITIONS
-
-=head1 SIGNAL AUTO-GENERATION
-
-This file is used to auto-generate the signal definitions used by Irssi, and hence
-must be edited in order to add new signals.
-
-=head2 Format
-
-
