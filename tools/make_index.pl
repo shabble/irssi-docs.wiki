@@ -66,7 +66,7 @@ sub process_file {
     my $indexer = PodIndexer->new;
     $indexer->parse_from_file($fullname);
     $complete_index->{$fullname} =
-      $indexer->index_as_html($file, [qw/head2 head3 head4/]);
+      $indexer->index_as_html($fullname, [qw/head2 head3 head4/]);
 }
 
 
