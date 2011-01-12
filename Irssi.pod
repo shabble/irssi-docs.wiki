@@ -458,6 +458,8 @@ See also [[Irssi::Command|command]]
 
 =head3 Registering Commands
 
+
+
 =head4 C<command_bind $cmd, $func, $category>
 
 Bind a command string C<$cmd> to call function C<$func>. C<$func> can be

@@ -73,27 +73,67 @@ into your F<~/.irssi/startup> file.
 
 I<This tip was provided by C<Rhonda> on Freenode/#irssi>.
 
+Of course, you could just rename your symlinks to ensure your scripts load in
+lexicographical order.  But some might consider that cheating.
+
 =head3 Testing
-
-=for comment B<TODO: Forgotten what was going to go here>
-
-=head4 C</SCRIPT EXEC>
 
 The C<SCRIPT EXEC> command allows you to test various simple ideas straight from
 the Irssi interface.  It can also be used to register signal handlers and
 commands if run with the C<-permanent> option.
 
-B<NB: C<-permanent> only means that the script should not terminate
-immediately. It is still not persistent between restarts of the Irssi client.
+B<Note:> The C<-permanent> flag only means that the script should not terminate
+immediately. It is not persistent between restarts of the Irssi client.
 Truly permanent scripts should be placed in autorun scripts or added to
-F<~/.irssi/startup>>
+F<~/.irssi/startup>
 
+The script exec command can be very useful for testing out little snippets of
+code, especially when combined with the C</DUMP> alias described below.
 
-B<TODO: Using it for testing stuff out>
+One useful trick is to define an alias such as:
+    /ALIAS SE SCRIPT EXEC use Irssi (@Irssi::EXPORT_OK)\; $0-
+and
+    /ALIAS SEC SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
 
-B<TODO: Also for very short scripts (with -permanent?)>
+These allow you to quickly prototype ideas, such as:
 
-B<TODO: Quoting rules for vars and things?>
+    /SE active_win->print join ", ", map { $_->{tag} } servers()
+
+to access the list of currently connected servers, etc.
+
+If you wish to bind commands, add signal handlers, or use timeouts, you must
+use the C<-permanent> form of the command, otherwise the code will be destroyed
+before it ever has a chance to run.
+
+Using C<SCRIPT EXEC> in conjunction with aliases can make for small (or
+not-so-small) "scriptlets", which you can use in everyday operation.
+
+B<Note:> When wrapping scriptlets in aliases, you must be aware of the escaping
+rules necessary.  Aliases treat C<;> as a command separator, so you must escape
+it within your script as C<\;>.  Variable (C<$> symbols must also be protected,
+either with a backslash escape, or by doubling them up (C<$foo> becomes
+C<$$foo>, etc.  You must also be careful about where your actual alias argumentsa
+are going to be inserted.  If you do not specify them anywhere, they will be
+added at the end in the form C<$0->.
+
+Terminating your scripts with C<\;> can protect them from arguments breaking
+them, but the most interesting script(lets) I<use> their arguments for
+something.  This can lead to problems, since no matter how you try to escape it, there
+will always be some form of input which the script cannot handle.  For example:
+
+    /ALIAS FOO SCRIPT EXEC print 'You said %_$0%_'\;
+
+This works fine, until the input contains a C<'> character, at which point
+everything breaks.  Judicious use of Perl's weird and wonderful [[quoting
+rules|http://perldoc.perl.org/perlop.html#Quote-and-Quote-like-Operators]] can
+minimise this problem, by picking a delimiter unlikely to appear in common
+usage, but there is always the change of it going wrong.
+
+Should you find yourself in this situation, the only real option is to use an
+actual command, via the
+C<[[command_bind|Irssi#command_bind_$cmd,_$func,_$category]]> function.  This is
+around the point it starts becoming worth writing a script, rather than ad-hoc
+commandline-pokery, however.
 
 =head3 Loading
 
@@ -162,12 +202,19 @@ C<use Irssi> tells the script to make the various L<Irssi> support functions ava
 Additional parameters passed here with C<qw/.../> can be used to import functions into
 the current script namespace.
 
+The C<%IRSSI> hash is not used directly by irssi, but scripts such as
+F<scriptassist.pl> can use this information to help keep track of script
+versions and notify you of upgrades.
+
 
 =head2 COMMONLY SCRIPTED TASKS
 
 =head3 Modifying an input line before sending
 
-For any number of reasons, you might want to capture an input line before it is sent to the appropriate channel or query.  You might want to censor bad words, remove sensitive information, or just clean up your spelling. This is quite a simple task, as the following example shows:
+For any number of reasons, you might want to capture an input line before it is
+sent to the appropriate channel or query.  You might want to censor bad words,
+remove sensitive information, or just clean up your spelling. This is quite a
+simple task, as the following example shows:
 
 ```perl
 Irssi::signal_add_first 'send text', 'my_handler';
@@ -222,8 +269,11 @@ B<TODO: catch "messsage private", check params, generate response>
 
 =head3 Dealing with Blocking IO
 
-B<TODO: see F<hddtemp.pl> on SIO> - fork and use pipes to communicate. Also
-remember to pidwait the child>
+See
+[[https://github.com/shabble/irssi-scripts/blob/master/feature-tests/pipes.pl]]
+for a minimalist example of script which uses forking and the C<input_add>
+features to ensure that the main Irssi instance does not block whilst reading
+from some other source, such as a network socket.
 
 =head2 Getting the Response Value of a Remote Command
 
@@ -471,6 +521,23 @@ The following example demonstrates how to use subcommands from within a script:
         print "subcommand called with: $args";
     }
 ```
+
+=head3 Creating a new Statusbar Item
+
+A default irssi instance contains 4 statusbars:
+
+=over 4
+
+=item C<rompt>
+
+=item C<windo>
+
+=item <window_inact>
+
+=item <topic>
+
+=back
+
 
 =head2 THANKS
 
