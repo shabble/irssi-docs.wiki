@@ -34,7 +34,7 @@ For the impatient, there are full lists of:
 
 * [[Functions|xsfuncs_args]] -- A complete dump of all the Perl accessible functions.
 * [[Signals|all_signals]] -- Note that these do not have their parameters listed.
-* [[Theme Dump|WritingTheme]] - A list of all the abstracts and internal
+* [[Theme Dump|ThemeWriting]] - A list of all the abstracts and internal
   formats.
   
 Anyone interested in hacking on the Irssi internals themselves, or looking to
