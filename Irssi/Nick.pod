@@ -11,8 +11,6 @@ X<begin header>
 
 =end html
 
-   [[ATTRIBUTES|Nick#ATTRIBUTES]]
-   [[METHODS|Nick#METHODS]]
 
 
 X<end header>

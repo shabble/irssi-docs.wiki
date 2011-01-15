@@ -11,31 +11,6 @@ X<begin header>
 
 =end html
 
-   [[ATTRIBUTES|Window#ATTRIBUTES]]
-   [[METHODS|Window#METHODS]]
-      [[command $cmd|Window#command_$cmd]]
-      [[print $str, [$level]|Window#print_$str,_[$level]]]
-      [[items|Window#items]]
-      [[window_create $automatic|Window#window_create_$automatic]]
-      [[destroy|Window#destroy]]
-   [[Irssi::Window|Window#Irssi::Window]]
-   [[window_find_name $name|Window#window_find_name_$name]]
-   [[window_find_refnum $refnum|Window#window_find_refnum_$refnum]]
-   [[item_add $item, $automatic|Window#item_add_$item,_$automatic]]
-   [[item_remove $item|Window#item_remove_$item]]
-   [[item_destroy $item|Window#item_destroy_$item]]
-   [[set_active|Window#set_active]]
-   [[change_server $server|Window#change_server_$server]]
-   [[set_refnum $refnum|Window#set_refnum_$refnum]]
-   [[set_name $name|Window#set_name_$name]]
-   [[set_history $name|Window#set_history_$name]]
-   [[set_level $level|Window#set_level_$level]]
-   [[item_prev|Window#item_prev]]
-   [[item_next|Window#item_next]]
-   [[get_active_name|Window#get_active_name]]
-   [[item_find $server, $name|Window#item_find_$server,_$name]]
-   [[command $string|Window#command_$string]]
-   [[activity $data_level, $hilight_color|Window#activity_$data_level,_$hilight_color]]
 
 
 X<end header>

@@ -11,17 +11,6 @@ X<begin header>
 
 =end html
 
-   [[Code Organisation|Internals#Code_Organisation]]
-      [[Design Hierarchy|Internals#Design_Hierarchy]]
-      [[Filesystem Layout|Internals#Filesystem_Layout]]
-   [[Mainloop|Internals#Mainloop]]
-   [[Signals, And Their Handling|Internals#Signals,_And_Their_Handling]]
-      [[Adding Signals|Internals#Adding_Signals]]
-      [[notes|Internals#notes]]
-   [[Curses and Terminals|Internals#Curses_and_Terminals]]
-   [[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]
-   [[Perl Scripting Support|Internals#Perl_Scripting_Support]]
-      [[Message Levels|Internals#Message_Levels]]
 
 
 X<end header>

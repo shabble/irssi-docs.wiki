@@ -11,8 +11,6 @@ X<begin header>
 
 =end html
 
-   [[ATTRIBUTES|TextDest#ATTRIBUTES]]
-   [[METHODS|TextDest#METHODS]]
 
 
 X<end header>
