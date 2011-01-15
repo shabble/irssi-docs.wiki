@@ -91,9 +91,12 @@ The script exec command can be very useful for testing out little snippets of
 code, especially when combined with the C</DUMP> alias described below.
 
 One useful trick is to define an alias such as:
+
     /ALIAS SE SCRIPT EXEC use Irssi (@Irssi::EXPORT_OK)\; $0-
+
 and
-    /ALIAS SEC SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
+
+    /ALIAS SEP SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
 
 These allow you to quickly prototype ideas, such as:
 
