@@ -23,7 +23,19 @@ to customise a specific aspect.
 ## Templates
 
 Templates are the main workhorse of Irssi the display customisations.
-They take the form '{template_name arg1 arg2 ...}` 
+In use, they take the form '{template_name arg1 arg2 ...}`, or are used
+in the [[`printformat $msg_level, $format, @params`|Irssi#Printing]]
+
+In construction, they are typically written as
+
+```perl
+# bold the first argument, followed by a space and then all subsequent args.
+some_format = "%_$0%_ $1-";
+```
+
+Named arguments are not possible, they exand only based on positional arguments,
+so it is often necessary to read the code or comments surrounding them
+to determine the positional value of each argument.
 
 They are subject to various rules of expansion before display, as will be
 outlined below.
