@@ -26,6 +26,8 @@ Those looking for the API may with start with the [[Irssi]] article, whose
 namespace contains much of the scripting API, and has links to nearly all
 of the other objects it refers to.
 
+Another useful article is the [[Class Index|classindex]].
+
 ### Theme Writing
 
 * [[UIOverview]]
