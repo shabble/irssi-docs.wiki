@@ -14,12 +14,24 @@ read the [[Contributions]] page for details on how to add additional info.
 
 ## Where to Start
 
+
+### Diving In
+
 Currently, the best place to get started is by reading the [[Guide]] page, which
 covers a lot of the basics of Irssi scripting with plenty of helpful examples.
+
+### API Documents
 
 Those looking for the API may with start with the [[Irssi]] article, whose
 namespace contains much of the scripting API, and has links to nearly all
 of the other objects it refers to.
+
+### Theme Writing
+
+* [[UIOverview]]
+* [[Irssi::UI::Theme|theme]]
+
+### Internals
 
 For those who are looking for documentation on [[Signals]], an annotated list is
 available, or the full [[automatically extracted list|all_signals]] if you're
@@ -34,7 +46,7 @@ For the impatient, there are full lists of:
 
 * [[Functions|xsfuncs_args]] -- A complete dump of all the Perl accessible functions.
 * [[Signals|all_signals]] -- Note that these do not have their parameters listed.
-* [[Theme Dump|ThemeWriting]] - A list of all the abstracts and internal
+* [[Theme Dump|complete_themes]] - A list of all the abstracts and internal
   formats.
   
 Anyone interested in hacking on the Irssi internals themselves, or looking to
