@@ -16,7 +16,7 @@
       * [[Irssi::TextUI::Line|Line]]
       * [[Irssi::TextUI::StatusbarItem|StatusbarItem]]
       * [[Irssi::TextUI::TextBufferView|TextBufferView]]
-      * [[Irssi::UI|textUI]]
+   * [[Irssi::UI|ui]]
       * [[Irssi::UI::Server|Server]]
       * [[Irssi::UI::TextDest|TextDest]]
       * [[Irssi::UI::Theme|Theme]]

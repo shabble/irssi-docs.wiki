@@ -30,7 +30,7 @@ Another useful article is the [[Class Index|classindex]].
 
 ### Theme Writing
 
-* [[UIOverview]]
+* [[User Interface Overview|Overview]]
 * [[Irssi::UI::Theme|theme]]
 
 ### Internals

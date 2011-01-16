@@ -55,35 +55,35 @@ Valid values for C<$module> are:
 
 =item C<fe-common/perl>
 
-[[themewriting#fe-common/perl]]
+[[fe-common/perl|complete_themes#fe-common/perl]]
 
 =item C<fe-common/irc/dcc>
 
-[[themewriting#fe-common/irc/dcc]]
+[[complete_themes#fe-common/irc/dcc]]
 
 =item C<fe-common/irc>
 
-[[themewriting#fe-common/irc]]
+[[complete_themes#fe-common/irc]]
 
 =item C<fe-common/core>
 
-[[themewriting#fe-common/core]]
+[[complete_themes#fe-common/core]]
 
 =item C<fe-common/irc/notifylist>
 
-[[themewriting#fe-common/irc/notifylist]]
+[[complete_themes#fe-common/irc/notifylist]]
 
 =item C<fe-text>
 
-[[themewriting#fe-text]]
+[[complete_themes#fe-text]]
 
 =back
 
 Example:
 
-    my $pubmsg_format = Irssi::current_theme()->get_format('fe-common/core', 'pubmsg');
-
-
+```perl
+  my $pubmsg_format = Irssi::current_theme()->get_format('fe-common/core', 'pubmsg');
+```
 
 =head2 Loading and Testing
 

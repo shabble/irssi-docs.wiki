@@ -68,7 +68,7 @@ One useful trick is to define an alias such as:
 
 and
 
-    /ALIAS SEP SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
+    /Alias SEPp SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
 
 These allow you to quickly prototype ideas, such as:
 
