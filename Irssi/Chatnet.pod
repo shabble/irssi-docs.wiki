@@ -8,11 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Chatnet#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Chatnet#METHODS]]<br />
+
+
+=end html
 
 
 X<end header>

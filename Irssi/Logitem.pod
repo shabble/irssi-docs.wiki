@@ -8,11 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Logitem#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Logitem#METHODS]]<br />
+
+
+=end html
 
 
 X<end header>

@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | </small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[Code Organisation|Internals#Code_Organisation]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Design Hierarchy|Internals#Design_Hierarchy]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Filesystem Layout|Internals#Filesystem_Layout]]<br />
@@ -24,6 +21,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]<br />
 &nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#Perl_Scripting_Support]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Internals#Message_Levels]]<br />
+
+
+=end html
 
 
 X<end header>

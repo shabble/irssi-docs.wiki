@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Rawlog#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Rawlog#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[destroy|Rawlog#destroy]]<br />
@@ -21,6 +18,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[input $str|Rawlog#input_$str]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[output $str|Rawlog#output_$str]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[redirect $str|Rawlog#redirect_$str]]<br />
+
+
+=end html
 
 
 X<end header>

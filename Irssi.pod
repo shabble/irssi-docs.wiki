@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | </small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Irssi#DESCRIPTION]]<br />
 &nbsp;&nbsp;&nbsp;[[EXPORTS|Irssi#EXPORTS]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Irssi#METHODS]]<br />
@@ -128,6 +125,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbar_item_unregister $name|Irssi#statusbar_item_unregister_$name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbar_items_redraw $name|Irssi#statusbar_items_redraw_$name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbars_recreate_items|Irssi#statusbars_recreate_items]]<br />
+
+
+=end html
 
 
 X<end header>

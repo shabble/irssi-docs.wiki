@@ -9,8 +9,8 @@ X<begin header>
  <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
 
-=end html
 
+=end html
 
 
 X<end header>

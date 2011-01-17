@@ -8,10 +8,10 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+&nbsp;&nbsp;&nbsp;[[Writing your own Module|Module#Writing_your_own_Module]]<br />
+
 
 =end html
-
-&nbsp;&nbsp;&nbsp;[[Writing your own Module|Module#Writing_your_own_Module]]<br />
 
 
 X<end header>

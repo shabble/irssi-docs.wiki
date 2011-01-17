@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Log#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Log#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;[[update|Log#update]]<br />
@@ -21,6 +18,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;[[item_destroy $item|Log#item_destroy_$item]]<br />
 &nbsp;&nbsp;&nbsp;[[item_find $type, $item, $server|Log#item_find_$type,_$item,_$server]]<br />
 &nbsp;&nbsp;&nbsp;[[write_rec|Log#write_rec]]<br />
+
+
+=end html
 
 
 X<end header>

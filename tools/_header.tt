@@ -11,9 +11,9 @@ X<begin header>
               } else { ($SILENTLY) }
 }</small>
 
+{$index}
 
 =end html
 
-{$index}
 
 X<end header>

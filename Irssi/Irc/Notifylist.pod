@@ -8,12 +8,12 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Notifylist#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Notifylist#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;[[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]<br />
+
+
+=end html
 
 
 X<end header>

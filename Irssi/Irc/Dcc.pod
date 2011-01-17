@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Dcc#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[Dcc-|Dcc#Dcc-]]<br />
 &nbsp;&nbsp;&nbsp;[[Dcc::Chat-|Dcc#Dcc::Chat-]]<br />
@@ -23,6 +20,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;[[close|Dcc#close]]<br />
 &nbsp;&nbsp;&nbsp;[[init_rec|Dcc#init_rec]]<br />
 &nbsp;&nbsp;&nbsp;[[reject|Dcc#reject]]<br />
+
+
+=end html
 
 
 X<end header>

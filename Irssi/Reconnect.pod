@@ -8,10 +8,10 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Reconnect#ATTRIBUTES]]<br />
+
 
 =end html
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Reconnect#ATTRIBUTES]]<br />
 
 
 X<end header>

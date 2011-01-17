@@ -8,10 +8,10 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#ATTRIBUTES]]<br />
+
 
 =end html
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#ATTRIBUTES]]<br />
 
 
 X<end header>

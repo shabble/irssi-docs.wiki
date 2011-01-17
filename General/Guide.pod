@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | </small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Guide#DESCRIPTION]]<br />
 &nbsp;&nbsp;&nbsp;[[LOADING AND UNLOADING SCRIPTS|Guide#LOADING_AND_UNLOADING_SCRIPTS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[File Locations|Guide#File_Locations]]<br />
@@ -40,6 +37,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Existing Formats for Consistency|Guide#Use_Existing_Formats_for_Consistency]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Statusbar Item|Guide#Creating_a_new_Statusbar_Item]]<br />
 &nbsp;&nbsp;&nbsp;[[THANKS|Guide#THANKS]]<br />
+
+
+=end html
 
 
 X<end header>

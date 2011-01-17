@@ -8,11 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Process#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Process#METHODS]]<br />
+
+
+=end html
 
 
 X<end header>

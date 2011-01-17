@@ -8,11 +8,11 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|TextBufferView#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|TextBufferView#METHODS]]<br />
+
+
+=end html
 
 
 X<end header>

@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | </small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
 &nbsp;&nbsp;&nbsp;[[USING SIGNALS|Signals#USING_SIGNALS]]<br />
 &nbsp;&nbsp;&nbsp;[[SIGNAL DEFINITIONS|Signals#SIGNAL_DEFINITIONS]]<br />
@@ -67,6 +64,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-readline.c|Signals#gui-readline.c]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-printtext.c|Signals#gui-printtext.c]]<br />
 &nbsp;&nbsp;&nbsp;[[Perl Scripting|Signals#Perl_Scripting]]<br />
+
+
+=end html
 
 
 X<end header>

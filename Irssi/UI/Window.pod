@@ -8,9 +8,6 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
-
-=end html
-
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Window#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Window#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Printing and Formatting|Window#Printing_and_Formatting]]<br />
@@ -41,6 +38,9 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_next|Window#item_next]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_active_name|Window#get_active_name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_find $server, $name|Window#item_find_$server,_$name]]<br />
+
+
+=end html
 
 
 X<end header>
