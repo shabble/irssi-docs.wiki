@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Command#ATTRIBUTES]]<br />
 
 
 X<end header>

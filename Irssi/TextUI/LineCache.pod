@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineCache#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|LineCache#METHODS]]<br />
 
 
 X<end header>

@@ -11,6 +11,11 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Line#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Line#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[get_text|Line#get_text]]<br />
+&nbsp;&nbsp;&nbsp;[[next|Line#next]]<br />
+&nbsp;&nbsp;&nbsp;[[prev|Line#prev]]<br />
 
 
 X<end header>

@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Server#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Server#METHODS]]<br />
 
 
 X<end header>

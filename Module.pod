@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[Writing your own Module|Module#Writing_your_own_Module]]<br />
 
 
 X<end header>

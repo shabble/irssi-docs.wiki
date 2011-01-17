@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Channel#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Channel#METHODS]]<br />
 
 
 X<end header>

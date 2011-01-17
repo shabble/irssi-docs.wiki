@@ -11,6 +11,7 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Reconnect#ATTRIBUTES]]<br />
 
 
 X<end header>

@@ -11,6 +11,16 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Log#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Log#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[update|Log#update]]<br />
+&nbsp;&nbsp;&nbsp;[[close|Log#close]]<br />
+&nbsp;&nbsp;&nbsp;[[start_logging|Log#start_logging]]<br />
+&nbsp;&nbsp;&nbsp;[[stop_logging|Log#stop_logging]]<br />
+&nbsp;&nbsp;&nbsp;[[item_add $type, $name, $server|Log#item_add_$type,_$name,_$server]]<br />
+&nbsp;&nbsp;&nbsp;[[item_destroy $item|Log#item_destroy_$item]]<br />
+&nbsp;&nbsp;&nbsp;[[item_find $type, $item, $server|Log#item_find_$type,_$item,_$server]]<br />
+&nbsp;&nbsp;&nbsp;[[write_rec|Log#write_rec]]<br />
 
 
 X<end header>

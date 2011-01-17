@@ -11,6 +11,19 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[Code Organisation|Internals#Code_Organisation]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Design Hierarchy|Internals#Design_Hierarchy]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Filesystem Layout|Internals#Filesystem_Layout]]<br />
+&nbsp;&nbsp;&nbsp;[[Mainloop|Internals#Mainloop]]<br />
+&nbsp;&nbsp;&nbsp;[[Signals, And Their Handling|Internals#Signals,_And_Their_Handling]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Adding Signals|Internals#Adding_Signals]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notes|Internals#notes]]<br />
+&nbsp;&nbsp;&nbsp;[[Curses and Terminals|Internals#Curses_and_Terminals]]<br />
+&nbsp;&nbsp;&nbsp;[[Input Processing (keybindings, etc)|Internals#Input_Processing_(keybindings,_etc)]]<br />
+&nbsp;&nbsp;&nbsp;[[Window Management|Internals#Window_Management]]<br />
+&nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]<br />
+&nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#Perl_Scripting_Support]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Internals#Message_Levels]]<br />
 
 
 X<end header>

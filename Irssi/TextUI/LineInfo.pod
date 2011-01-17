@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineInfo#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|LineInfo#METHODS]]<br />
 
 
 X<end header>

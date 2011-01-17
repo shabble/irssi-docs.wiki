@@ -11,6 +11,8 @@ X<begin header>
 
 =end html
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|TextBufferView#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|TextBufferView#METHODS]]<br />
 
 
 X<end header>
