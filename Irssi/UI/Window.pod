@@ -146,7 +146,7 @@ elements.
 =head4 C<change_server $server>
 
 Change the specified server context for this window.  C<$server> should be
-an [[Irssi::Server|server] reference.
+an [[Irssi::Server|server]] reference.
 
 B<Note:> This can be looked up via B<TODO....>
 
