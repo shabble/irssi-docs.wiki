@@ -4,8 +4,9 @@ These have been extracted automatically from the Irssi source via [a script](htt
 and may not be 100% accurate or useful.  In most cases, useful ones have been
 documented elsewhere on this wiki, try starting at [[here|Irssi]].
 
-Functions marked with a C<*> prefix are unlikely to be of any use in normal
-scripting, and will probably remain undocumented.
+Functions marked with a C<*> (secifically the `*::(de)init()` funcions) prefix
+are unlikely to be of any use in normal scripting, and will probably remain
+undocumented.
 
 ```perl
     Irssi::Channel::destroy(Irssi::Channel $channel)
@@ -15,13 +16,16 @@ scripting, and will probably remain undocumented.
     Irssi::Channel::nick_remove(Irssi::Channel $channel, Irssi::Nick $nick)
     Irssi::Channel::nicks(Irssi::Channel $channel)
 
+    # Flags for Format expansion
     Irssi::EXPAND_FLAG_IGNORE_EMPTY()
     Irssi::EXPAND_FLAG_IGNORE_REPLACES()
     Irssi::EXPAND_FLAG_RECURSIVE_MASK()
 
+    # Flags for IO Poll Management
     Irssi::INPUT_READ()
     Irssi::INPUT_WRITE()
 
+    # Flags for determining the type of frontend Irssi is using
     Irssi::IRSSI_GUI_GNOME()
     Irssi::IRSSI_GUI_GTK()
     Irssi::IRSSI_GUI_KDE()
@@ -31,15 +35,24 @@ scripting, and will probably remain undocumented.
 
     Irssi::Ignore::add_rec(Irssi::Ignore $rec)
     Irssi::Ignore::update_rec(Irssi::Ignore $rec)
-    Irssi::Irc::Channel::ban_get_mask(Irssi::Irc::Channel $channel, string $nick, int $ban_type)
-    Irssi::Irc::Channel::banlist_add(Irssi::Irc::Channel $channel, string $ban, string $nick, time_t $time)
-    Irssi::Irc::Channel::banlist_remove(Irssi::Irc::Channel $channel, string $ban, string $nick)
-    Irssi::Irc::Channel::bans(Irssi::Irc::Channel $channel)
-    Irssi::Irc::Channel::nick_insert(Irssi::Irc::Channel $channel, string $nick, int $op, int $halfop, int $voice, int $send_massjoin)
 
+    Irssi::Irc::Channel::ban_get_mask(Irssi::Irc::Channel $channel, string
+    $nick, int $ban_type)
+
+    Irssi::Irc::Channel::banlist_add(Irssi::Irc::Channel $channel, string $ban,
+    string $nick, time_t $time)
+    
+    Irssi::Irc::Channel::banlist_remove(Irssi::Irc::Channel $channel, string
+    $ban, string $nick)
+    
+    Irssi::Irc::Channel::bans(Irssi::Irc::Channel $channel)
+    Irssi::Irc::Channel::nick_insert(Irssi::Irc::Channel $channel, string $nick,
+    int $op, int $halfop, int $voice, int $send_massjoin)
+    
     Irssi::Irc::Dcc::close(Irssi::Irc::Dcc $dcc)
     Irssi::Irc::Dcc::destroy(Irssi::Irc::Dcc $dcc)
-    Irssi::Irc::Dcc::init_rec(Irssi::Irc::Dcc $dcc, Irssi::Irc::Server $server, Irssi::Irc::Dcc::Chat $chat, string $nick, string $arg)
+    Irssi::Irc::Dcc::init_rec(Irssi::Irc::Dcc $dcc, Irssi::Irc::Server $server,
+    Irssi::Irc::Dcc::Chat $chat, string $nick, string $arg)
     Irssi::Irc::Dcc::reject(Irssi::Irc::Dcc $dcc, Irssi::Irc::Server $server)
 
     Irssi::Irc::MASK_DOMAIN()
@@ -52,21 +65,38 @@ scripting, and will probably remain undocumented.
     Irssi::Irc::Server::ctcp_send_reply(Irssi::Irc::Server $server, string $data)
     Irssi::Irc::Server::get_channels(Irssi::Irc::Server $server)
     Irssi::Irc::Server::isupport(Irssi::Irc::Server $server, string $name)
-    Irssi::Irc::Server::netsplit_find(Irssi::Irc::Server $server, string $nick, string $address)
-    Irssi::Irc::Server::netsplit_find_channel(Irssi::Irc::Server $server, string $nick, string $address, string $channel)
+    Irssi::Irc::Server::netsplit_find(Irssi::Irc::Server $server, string $nick,
+    string $address)
+    
+    Irssi::Irc::Server::netsplit_find_channel(Irssi::Irc::Server $server, string
+    $nick, string $address, string $channel)
+    
     Irssi::Irc::Server::notifylist_ison_server(Irssi::Irc::Server $server, string $nick)
     Irssi::Irc::Server::query_create(string $server_tag, string $nick, int $automatic)
-    Irssi::Irc::Server::redirect_event(Irssi::Irc::Server $server, string $command, int $count, string $arg, int $remote, string $failure_signal, SVptr $signals)
-    Irssi::Irc::Server::redirect_get_signal(Irssi::Irc::Server $server, string $prefix, string $event, string $args)
-    Irssi::Irc::Server::redirect_peek_signal(Irssi::Irc::Server $server, string $prefix, string $event, string $args)
-    Irssi::Irc::Server::redirect_register(string $command, int $remote, int $timeout, SVptr $start, SVptr $stop, SVptr $opt)
+    Irssi::Irc::Server::redirect_event(Irssi::Irc::Server $server, string
+    $command, int $count, string $arg, int $remote, string $failure_signal,
+    SVptr $signals)
+    
+    Irssi::Irc::Server::redirect_get_signal(Irssi::Irc::Server $server, string
+    $prefix, string $event, string $args)
+    
+    Irssi::Irc::Server::redirect_peek_signal(Irssi::Irc::Server $server, string
+    $prefix, string $event, string $args)
+    
+    Irssi::Irc::Server::redirect_register(string $command, int $remote, int
+    $timeout, SVptr $start, SVptr $stop, SVptr $opt)
+    
     Irssi::Irc::Server::send_raw(Irssi::Irc::Server $server, string $cmd)
     Irssi::Irc::Server::send_raw_first(Irssi::Irc::Server $server, string $cmd)
     Irssi::Irc::Server::send_raw_now(Irssi::Irc::Server $server, string $cmd)
-    Irssi::Irc::Server::send_raw_split(Irssi::Irc::Server $server, string $cmd, int $nickarg, int $max_nicks)
+    Irssi::Irc::Server::send_raw_split(Irssi::Irc::Server $server, string $cmd,
+    int $nickarg, int $max_nicks)
+    
     Irssi::Irc::dcc_chat_find_id(string $id)
     Irssi::Irc::dcc_chat_send(Irssi::Irc::Dcc::Chat $dcc, string $data)
-    Irssi::Irc::dcc_ctcp_message(Irssi::Irc::Server $server, string $target, Irssi::Irc::Dcc::Chat $chat, int $notice, string $msg)
+    Irssi::Irc::dcc_ctcp_message(Irssi::Irc::Server $server, string $target,
+    Irssi::Irc::Dcc::Chat $chat, int $notice, string $msg)
+    
     Irssi::Irc::dcc_find_request(int $type, string $nick, string $arg)
     Irssi::Irc::dcc_find_request_latest(int $type)
     Irssi::Irc::dcc_get_download_path(string $fname)
@@ -78,9 +108,13 @@ scripting, and will probably remain undocumented.
 *    Irssi::Irc::deinit()
     Irssi::Irc::get_mask(string $nick, string $address, int $flags)
 *    Irssi::Irc::init()
-    Irssi::Irc::modes_join(Irssi::Irc::Server $server, string $old, string $mode, int $channel)
+    Irssi::Irc::modes_join(Irssi::Irc::Server $server, string $old, string
+    $mode, int $channel)
+    
     Irssi::Irc::notifies()
-    Irssi::Irc::notifylist_add(string $mask, string $ircnets, int $away_check, int $idle_check_time)
+    Irssi::Irc::notifylist_add(string $mask, string $ircnets, int $away_check,
+    int $idle_check_time)
+    
     Irssi::Irc::notifylist_find(string $mask, string $ircnet)
     Irssi::Irc::notifylist_ison(string $nick, string $serverlist)
     Irssi::Irc::notifylist_remove(string $mask)
@@ -137,22 +171,39 @@ scripting, and will probably remain undocumented.
     Irssi::Server::channels_join(Irssi::Server $server, string $channels, int $automatic)
     Irssi::Server::command(Irssi::Server $server, string $cmd)
     Irssi::Server::disconnect(Irssi::Server $server)
-    Irssi::Server::format_create_dest(Irssi::Server $server, string $target, int $level, Irssi::UI::Window $window)
+    Irssi::Server::format_create_dest(Irssi::Server $server, string $target, int
+    $level, Irssi::UI::Window $window)
+    
     Irssi::Server::get_nick_flags(Irssi::Server $server)
-    Irssi::Server::ignore_check(Irssi::Server $server, string $nick, string $host, string $channel, string $text, int $level)
+    Irssi::Server::ignore_check(Irssi::Server $server, string $nick, string
+    $host, string $echannel, string $text, int $level)
+    
     Irssi::Server::ischannel(Irssi::Server $server, string $data)
     Irssi::Server::isnickflag(Irssi::Server $server, char $flag)
-    Irssi::Server::mask_match(Irssi::Server $server, string $mask, string $nick, string $user, string $host)
-    Irssi::Server::mask_match_address(Irssi::Server $server, string $mask, string $nick, string $address)
-    Irssi::Server::masks_match(Irssi::Server $server, string $masks, string $nick, string $address)
+    Irssi::Server::mask_match(Irssi::Server $server, string $mask, string $nick,
+    string $user, string $host)
+    
+    Irssi::Server::mask_match_address(Irssi::Server $server, string $mask,
+    string $nick, string $address)
+    Irssi::Server::masks_match(Irssi::Server $server, string $masks, string
+    $nick, string $address)
+    
     Irssi::Server::nicks_get_same(Irssi::Server $server, string $nick)
-    Irssi::Server::parse_special(Irssi::Server $server, string $cmd, string $data, int $flags)
-    Irssi::Server::print(Irssi::Server $server, string $channel, string $str, int $level)
-    Irssi::Server::printformat(Irssi::Server $server, string $target, int $level, string $format, ...)
+    Irssi::Server::parse_special(Irssi::Server $server, string $cmd, string
+    $data, int $flags)
+    
+    Irssi::Server::print(Irssi::Server $server, string $channel, string $str,
+    int $level)
+    
+    Irssi::Server::printformat(Irssi::Server $server, string $target, int
+    $level, string $format, ...)
+    
     Irssi::Server::queries(Irssi::Server $server)
     Irssi::Server::query_find(Irssi::Server $server, string $nick)
     Irssi::Server::ref(Irssi::Server $server)
-    Irssi::Server::send_message(Irssi::Server $server, string $target, string $msg, int $target_type)
+    Irssi::Server::send_message(Irssi::Server $server, string $target, string
+    $msg, int $target_type)
+    
     Irssi::Server::unref(Irssi::Server $server)
     Irssi::Server::window_find_closest(Irssi::Server $server, string $name, int $level)
     Irssi::Server::window_find_item(Irssi::Server $server, string $name)
@@ -161,47 +212,86 @@ scripting, and will probably remain undocumented.
     Irssi::TextUI::Line::get_text(Irssi::TextUI::Line $line, int $coloring)
     Irssi::TextUI::Line::next(Irssi::TextUI::Line $line)
     Irssi::TextUI::Line::prev(Irssi::TextUI::Line $line)
-    Irssi::TextUI::StatusbarItem::default_handler(Irssi::TextUI::StatusbarItem $item, int $get_size_only, string $str, string $data, int $escape_vars)
+    Irssi::TextUI::StatusbarItem::default_handler(Irssi::TextUI::StatusbarItem
+    $item, int $get_size_only, string $str, string $data, int $escape_vars)
+    
     Irssi::TextUI::TextBufferView::clear(Irssi::TextUI::TextBufferView $view)
-    Irssi::TextUI::TextBufferView::get_bookmark(Irssi::TextUI::TextBufferView $view, string $name)
-    Irssi::TextUI::TextBufferView::get_line_cache(Irssi::TextUI::TextBufferView $view, Irssi::TextUI::Line $line)
+    Irssi::TextUI::TextBufferView::get_bookmark(Irssi::TextUI::TextBufferView
+    $view, string $name)
+    
+    Irssi::TextUI::TextBufferView::get_line_cache(Irssi::TextUI::TextBufferView
+    $view, Irssi::TextUI::Line $line)
+    
     Irssi::TextUI::TextBufferView::get_lines(Irssi::TextUI::TextBufferView $view)
     Irssi::TextUI::TextBufferView::redraw(Irssi::TextUI::TextBufferView $view)
     Irssi::TextUI::TextBufferView::remove_all_lines(Irssi::TextUI::TextBufferView $view)
-    Irssi::TextUI::TextBufferView::remove_line(Irssi::TextUI::TextBufferView $view, Irssi::TextUI::Line $line)
-    Irssi::TextUI::TextBufferView::scroll(Irssi::TextUI::TextBufferView $view, int $lines)
-    Irssi::TextUI::TextBufferView::scroll_line(Irssi::TextUI::TextBufferView $view, Irssi::TextUI::Line $line)
-    Irssi::TextUI::TextBufferView::set_bookmark(Irssi::TextUI::TextBufferView $view, string $name, Irssi::TextUI::Line $line)
-    Irssi::TextUI::TextBufferView::set_bookmark_bottom(Irssi::TextUI::TextBufferView $view, string $name)
-    Irssi::TextUI::TextBufferView::set_default_indent(Irssi::TextUI::TextBufferView $view, int $default_indent, int $longword_noindent)
-    Irssi::TextUI::TextBufferView::set_scroll(Irssi::TextUI::TextBufferView $view, int $scroll)
+    Irssi::TextUI::TextBufferView::remove_line(Irssi::TextUI::TextBufferView
+    $view, Irssi::TextUI::Line $line)
+    
+    Irssi::TextUI::TextBufferView::scroll(Irssi::TextUI::TextBufferView $view,
+    int $lines)
+    
+    Irssi::TextUI::TextBufferView::scroll_line(Irssi::TextUI::TextBufferView
+    $view, Irssi::TextUI::Line $line)
+    
+    Irssi::TextUI::TextBufferView::set_bookmark(Irssi::TextUI::TextBufferView
+    $view, stringe $name, Irssi::TextUI::Line $line)
+    
+    Irssi::TextUI::TextBufferView::set_bookmark_bottom(Irssi::TextUI::TextBufferView
+    $view, string $name)
+    
+    Irssi::TextUI::TextBufferView::set_default_indent(Irssi::TextUI::TextBufferView
+    $view, int $default_indent, int $longword_noindent)
+    
+    Irssi::TextUI::TextBufferView::set_scroll(Irssi::TextUI::TextBufferView
+    $view, int $scroll)
+    
 *    Irssi::TextUI::deinit()
 *    Irssi::TextUI::init()
-    Irssi::UI::Server::gui_printtext_after(Irssi::Server $server, string $target, Irssi::TextUI::Line $prev, int $level, string $str)
+
+    Irssi::UI::Server::gui_printtext_after(Irssi::Server $server, string
+    $target, Irssi::TextUI::Line $prev, int $level, string $str)
+    
     Irssi::UI::Server::term_refresh_freeze()
     Irssi::UI::Server::term_refresh_thaw()
     Irssi::UI::TextDest::print(Irssi::UI::TextDest $dest, string $str)
-    Irssi::UI::Theme::format_expand(Irssi::UI::Theme $theme, string $format, int $flags)
+    Irssi::UI::Theme::format_expand(Irssi::UI::Theme $theme, string $format, int
+    $flags)
+    
     Irssi::UI::Theme::get_format(Irssi::UI::Theme $theme, string $module, string $tag)
-    Irssi::UI::Window::activity(Irssi::UI::Window $window, int $data_level, string $hilight_color)
+    Irssi::UI::Window::activity(Irssi::UI::Window $window, int $data_level,
+    string $hilight_color)
+    
     Irssi::UI::Window::change_server(Irssi::UI::Window $window, Irssi::Server $server)
     Irssi::UI::Window::command(Irssi::UI::Window $window, string $cmd)
     Irssi::UI::Window::destroy(Irssi::UI::Window $window)
-    Irssi::UI::Window::format_get_text(Irssi::UI::Window $window, string $module, Irssi::Server $server, string $target, int $formatnum, ...)
+    Irssi::UI::Window::format_get_text(Irssi::UI::Window $window, string
+    $module, Irssi::Server $server, string $target, int $formatnum, ...)
+    
     Irssi::UI::Window::get_active_name(Irssi::UI::Window $window)
     Irssi::UI::Window::get_history_lines(Irssi::UI::Window $window)
-    Irssi::UI::Window::gui_printtext_after(Irssi::UI::Window $window, Irssi::TextUI::Line $prev, int $level, string $str)
-    Irssi::UI::Window::item_add(Irssi::UI::Window $window, Irssi::Windowitem $item, int $automatic)
+    Irssi::UI::Window::gui_printtext_after(Irssi::UI::Window $window,
+    Irssi::TextUI::Line $prev, int $level, string $str)
+    
+    Irssi::UI::Window::item_add(Irssi::UI::Window $window, Irssi::Windowitem
+    $item, int $automatic)
+    
     Irssi::UI::Window::item_destroy(Irssi::Windowitem $item)
-    Irssi::UI::Window::item_find(Irssi::UI::Window $window, Irssi::Server $server, string $name)
+    Irssi::UI::Window::item_find(Irssi::UI::Window $window, Irssi::Server
+    $server, string $name)
+    
     Irssi::UI::Window::item_next(Irssi::UI::Window $window)
     Irssi::UI::Window::item_prev(Irssi::UI::Window $window)
     Irssi::UI::Window::item_remove(Irssi::Windowitem $item)
     Irssi::UI::Window::items(Irssi::UI::Window $window)
     Irssi::UI::Window::last_line_insert(Irssi::UI::Window $window)
     Irssi::UI::Window::print(Irssi::UI::Window $window, string $str, int $level)
-    Irssi::UI::Window::print_after(Irssi::UI::Window $window, Irssi::TextUI::Line $prev, int $level, string $str)
-    Irssi::UI::Window::printformat(Irssi::UI::Window $window, int $level, string $format, ...)
+    Irssi::UI::Window::print_after(Irssi::UI::Window $window,
+    Irssi::TextUI::Line $prev, int $level, string $str)
+    
+    Irssi::UI::Window::printformat(Irssi::UI::Window $window, int $level, string
+    $format, ...)
+    
     Irssi::UI::Window::set_active(Irssi::UI::Window $window)
     Irssi::UI::Window::set_history(Irssi::UI::Window $window, string $name)
     Irssi::UI::Window::set_level(Irssi::UI::Window $window, int $level)
@@ -212,14 +302,20 @@ scripting, and will probably remain undocumented.
 *    Irssi::UI::init()
     Irssi::UI::processes()
     Irssi::Window::format_create_dest(Irssi::UI::Window $window, int $level)
-    Irssi::Windowitem::activity(Irssi::Windowitem $item, int $data_level, string $hilight_color)
+    Irssi::Windowitem::activity(Irssi::Windowitem $item, int $data_level, string
+    $hilight_color)
+    
     Irssi::Windowitem::change_server(Irssi::Windowitem $item, Irssi::Server $server)
     Irssi::Windowitem::command(Irssi::Windowitem $item, string $cmd)
     Irssi::Windowitem::get_dcc(Irssi::Windowitem $item)
     Irssi::Windowitem::is_active(Irssi::Windowitem $item)
-    Irssi::Windowitem::parse_special(Irssi::Windowitem $item, string $cmd, string $data, int $flags)
+    Irssi::Windowitem::parse_special(Irssi::Windowitem $item, string $cmd,
+    string $data, int $flags)
+    
     Irssi::Windowitem::print(Irssi::Windowitem $item, string $str, int $level)
-    Irssi::Windowitem::printformat(Irssi::Windowitem $item, int $level, string $format, ...)
+    Irssi::Windowitem::printformat(Irssi::Windowitem $item, int $level, string
+    $format, ...)
+    
     Irssi::Windowitem::set_active(Irssi::Windowitem $item)
     Irssi::Windowitem::window(Irssi::Windowitem $item)
     Irssi::Windowitem::window_create(Irssi::Windowitem $item, int $automatic)
@@ -237,7 +333,9 @@ scripting, and will probably remain undocumented.
     Irssi::command_bind_first(...)
     Irssi::command_bind_last(...)
     Irssi::command_parse_options(string $cmd, string $data)
-    Irssi::command_runsub(string $cmd, string $data, Irssi::Server $server, Irssi::Windowitem $item)
+    Irssi::command_runsub(string $cmd, string $data, Irssi::Server $server,
+    Irssi::Windowitem $item)
+    
     Irssi::command_set_options(string $cmd, string $options)
     Irssi::command_unbind(string $cmd, SVptr $func)
     Irssi::commands()
@@ -258,7 +356,9 @@ scripting, and will probably remain undocumented.
     Irssi::gui_input_set(string $str)
     Irssi::gui_input_set_pos(int $pos)
     Irssi::gui_printtext(int $xpos, int $ypos, string $str)
-    Irssi::ignore_check(string $nick, string $host, string $channel, string $text, int $level)
+    Irssi::ignore_check(string $nick, string $host, string $channel, string
+    $text, int $level)
+    
     Irssi::ignores()
 *    Irssi::init()
     Irssi::input_add(int $source, int $condition, SVptr $func, SVptr $data)
@@ -280,7 +380,9 @@ scripting, and will probably remain undocumented.
     Irssi::rawlog_create()
     Irssi::rawlog_set_size(int $lines)
     Irssi::reconnects()
-    Irssi::server_create_conn(int $chat_type, string $dest, int $port, string $chatnet, string $password, string $nick)
+    Irssi::server_create_conn(int $chat_type, string $dest, int $port, string
+    $chatnet, string $password, string $nick)
+    
     Irssi::server_find_chatnet(string $chatnet)
     Irssi::server_find_tag(string $tag)
     Irssi::servers()

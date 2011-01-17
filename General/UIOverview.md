@@ -22,11 +22,16 @@ to customise a specific aspect.
 See also [[Theme Editing|themeediting]] for practical details on writing
 or modifying a theme file.
 
+
+One of hte prime benefits of this approach is the ability to modify abstracts
+and formats to produce completely different themed instanes, or even to
+translate into other languages.
+
 ## Templates
 
 Templates are the main workhorse of Irssi the display customisations.
 In use, they take the form '{template_name arg1 arg2 ...}`, or are used
-in the [[`printformat $msg_level, $format, @params`|Irssi#Printing]]
+in the \='[[printformat $msg_level, $format, @params`|Irssi#Printing]]'
 
 In construction, they are typically written as
 
@@ -40,7 +45,8 @@ so it is often necessary to read the code or comments surrounding them
 to determine the positional value of each argument.
 
 They are subject to various rules of expansion before display, as will be
-outlined below.
+outlined below.  The variables and custom variable syntax is defined in
+[[Formats|formats]].
 
 Templates are often built on top of other templates, to make global changes
 easier.
@@ -55,6 +61,8 @@ format, which is defined as an abstract.
 The second and third and rendered directly, whilst `$3` is also a recursively
 expanded pattern `{hilight}`.
 
+`{hilight $0-}` itself, is merely a wrapper for `'%_$0-%_'`;
+
 ## Replaces
 
 Replaces are a special case of "not-quite-templates", but rather global mappings
@@ -68,6 +76,15 @@ evaluated using the
 [[format_expand()|theme#format_expand_$theme,_$format,$_flags]] using
 the `EXPAND_FLAG_IGNORE_REPLACES` flag, they are not.
 
+`format_expand()` also has a few other interesting flags.
+
+* `EXPAND_FLAG_IGNORE_EMPTY`  -- If the root template expands to the empty
+ string, it is not returned.  Useful for places where varables may be optional,
+ and a half-filled template would look out of places.
+ 
+* `EXPAND_FLAG_RECURSIVE_MASK` -- The template processor only runs a single pass
+over the template. Embedded templates more than one cycle deep remain untouched
+and appear verbatim.
 
 ## Abstracts
 
@@ -76,12 +93,18 @@ templates which are built upon by formats.
 
 In order to decouple the actual display syntax from the internal formats,
 abstracts are used as a bridge, and define such templates as:
+
 ```perl
 hilight = "%_$*%_";
 ```
 
 Abstracts are used not only in the construction of formats, but also play a
 significant role in the renderng of window items, such as status bars.
+
+
+Abstracts are difficult to work with in a running Irssi instance.  The functions
+that operate on them [[theme#get_format_$theme_$module_$tag]] explicitly
+prohibit scripts from ca
 
 ## Formats
 
@@ -93,7 +116,7 @@ easy to break, especially if you place the arguments in the wrong order, and
 a `/SAVE` command will save them to the theme file where they will persist.
 
 Unlike abstracts and replaces, formats each reside in a particular namespace,
-as defined by their module identifiers.
+as defined by their module identifiers (i.e.: perl Packages}..
 
 Those identifiers are (assuming core modules are loaded:)
 

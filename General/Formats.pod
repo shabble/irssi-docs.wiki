@@ -17,6 +17,20 @@ X<end header>
 
 =head2 COLOURS
 
+In the following table, C<C1> indicates the bright or bold version of a character,
+dependng on your terminal configuration.  C<C2> produces the standard (dull/dark)
+characters of the specified colour, whilst C<3> manipulates the background colour.
+
+After the initial table, there are a list of special formatting codes
+such as C<%_> and C<%*>.  These behave in exactly the same way as the other colour
+formatting codes.
+
+Once a code is inserted into a printable string, its attributes will be applied
+to the string until the next code.  C<%n> and C<%N> are useful in this matter
+for resorting the original colour/format of the text in question. C<%n> reverts
+to the previous code, whilst C<%N> switches to the terminal default, which
+is configured in [[complete_themes#Misc]].
+
 Irssi's colors that you can use in text formats, hilights, etc:
 
    C1      C2      C3       Text Colour (C1) Text Colour (C2) Background (C3)
@@ -49,12 +63,15 @@ Irssi's colors that you can use in text formats, hilights, etc:
    %%                       A single %
 
 
+Some terminals do no support all of these attributes, and it may necessary to
+troubleshooter your terminal for those kinds of problems before blaming irssi.
+
 =head2 VARIABLE SYNTAX
 
-Irssi supports a number of reserved, dynamic variables, sometimes
-referred to as I<expandos>.  They are special in that the client is
-constantly updating their values automatically.  There are also
-numerous variable modifiers available.
+Irssi supports variable expansion in a number of places, including within formats
+and templates.  The expansion operates are somewhat limited, but are listed below.
+
+
 
    Modifier          Description
    ------------------------------------------------------------------------
@@ -80,6 +97,20 @@ numerous variable modifiers available.
                      | unambiguously.
    $!history!        Expands to a matching entry in the client's command
                      | history, wildcards allowed.
+
+=head3 Some Examples:
+
+```perl
+> /set ctcp_version_reply
+< ctcp_version_reply = irssi v$J - running on $sysname $sysarch
+>/eval echo $ctcp_version_reply
+< Irssi v$J - running on $sysname $sysarch
+>/eval echo $ctcp_version_reply
+< 40
+>/eval echo $ctcp_version_reply
+> 7
+```
+
 
 B<TODO: provide some examples of the various forms of truncation/padding, etc>
 

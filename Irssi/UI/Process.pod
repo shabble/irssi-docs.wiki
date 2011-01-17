@@ -1,4 +1,4 @@
-__END__
+__end__
 
 =head1 Irssi::UI::Process
 
@@ -12,8 +12,20 @@ X<begin header>
 =end html
 
 
-
 X<end header>
+
+Due to the way Irssi operations in an cooperative, aysnchornous matter, external
+program cannot be replied upton to return within a sufficiently small timescale
+to allow for irsi to continue operating properly.
+
+Instead, the irssi forks to run the external appliacation, and communicates
+with it ovr a pair of sockets.  The GLib mainloop handles hte polling via a
+[[GLIB IO Channel|http://library.gnome.org/devel/glib/stable/glib-IO-Channels.html]]
+
+Once a respose is signalled by he polling system, callbacks are triggered
+immmediaely, which allow the script to read data from the pipes, knowing it
+won't block.
+
 
 =head2 ATTRIBUTES
 
@@ -33,6 +45,5 @@ C<Process-E<gt>{}>
 
 =head2 METHODS
 
-
-
 I<None found yet>
+

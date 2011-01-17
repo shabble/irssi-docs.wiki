@@ -83,6 +83,8 @@ Example:
 
 ```perl
   my $pubmsg_format = Irssi::current_theme()->get_format('fe-common/core', 'pubmsg');
+
+  # returns: '{pubmsgnick $2 {pubnick $0}}$1'
 ```
 
 =head2 Loading and Testing
