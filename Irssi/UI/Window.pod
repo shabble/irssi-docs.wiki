@@ -141,7 +141,8 @@ print "Last  command: " . $history[-1];
 ```
 
 The length of the list can be anywhere from 0 to C</SET max_command_history>
-elements.
+elements. Once the maximum length is reached, items are dropped from the beginning
+(the oldest) to make way for new entries.
 
 =head4 C<change_server $server>
 
@@ -180,6 +181,8 @@ windowitems.  It can be accessed via the C<$winname> expando though. See
 Change server/refnum/name/history/level in window.
 
 =head4 C<activity $data_level, $hilight_color>
+
+B<TODO>
 
 =head4 C<view>
 

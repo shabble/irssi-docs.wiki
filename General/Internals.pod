@@ -189,6 +189,10 @@ Any way to figure out what other signals are around?
 
 =back
 
+=head2 Input Processing (keybindings, etc)
+
+History (inc. window level history)
+
 =head2 Window Management
 
 How windows are created/manipulated, drawn.

@@ -15,15 +15,18 @@ X<begin header>
 
 X<end header>
 
+See [[Creating a Statusbar Item|guide#Creating_a_new_Statusbar_Item]] in the Guide
+for further details on implementing Statusbaritems.
+
 =head2 ATTRIBUTES
+
+B<TODO>
 
 =head2 METHODS
 
+=head3 C<default_handler $item, $get_size_only, $str, $data, $escape_vars>
+
 =over 4
-
-=item C<default_handler>
-
-=over
 
 =item C<$item>
 
@@ -37,4 +40,3 @@ X<end header>
 
 =back
 
-=back

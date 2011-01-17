@@ -15,19 +15,52 @@ X<begin header>
 
 X<end header>
 
-    Irssi::TextUI::TextBufferView::clear
-    Irssi::TextUI::TextBufferView::get_bookmark
-    Irssi::TextUI::TextBufferView::get_line_cache
-    Irssi::TextUI::TextBufferView::get_lines
-    Irssi::TextUI::TextBufferView::redraw
-    Irssi::TextUI::TextBufferView::remove_all_lines
-    Irssi::TextUI::TextBufferView::remove_line
-    Irssi::TextUI::TextBufferView::scroll
-    Irssi::TextUI::TextBufferView::scroll_line
-    Irssi::TextUI::TextBufferView::set_bookmark
-    Irssi::TextUI::TextBufferView::set_bookmark_bottom
-    Irssi::TextUI::TextBufferView::set_default_indent
-    Irssi::TextUI::TextBufferView::set_scroll
 
-I<undocumented>
+=head2 ATTRIBUTES
+
+C<TextUI::TextBufferView-E<gt>{}>
+
+    width  - width
+    height - height
+    scroll => 1, - TODO
+
+    startline => Irssi::TextUI::Line=HASH(0x875840), - TODO
+    longword_noindent => 1, - TODO
+    buffer - TextBuffer reference
+    bottom - flag for "is view at the bottom of the buffer"
+    bottom_startline => Irssi::TextUI::Line=HASH(0x886fc0), - TODO
+    default_indent => 10 - TODO
+    bottom_subline - flag indicating whether the bottom line is a continuation line
+    ypos - the y position of the view within the buffer
+    empty_linecount - the number of empty lines within the view
+    subline => - TODO
+
+=head2 METHODS
+
+=item3 clear
+
+=item3 get_bookmark
+
+=item3 get_line_cache
+
+=item3 get_lines
+
+=item3 redraw
+
+=item3 remove_all_lines
+
+=item3 remove_line
+
+=item3 scroll
+
+=item3 scroll_line
+
+=item3 set_bookmark
+
+=item3 set_bookmark_bottom
+
+=item3 set_default_indent
+
+=item3 set_scroll
+
 
