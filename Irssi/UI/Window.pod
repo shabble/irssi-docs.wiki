@@ -12,171 +12,195 @@ X<begin header>
 =end html
 
 
-
 X<end header>
 
 =head2 ATTRIBUTES
 
 C<UI::Window-E<gt>{}>
 
-   refnum - Reference number
-   name - Name
+   refnum         - Reference number
+   name           - Name
 
-   width - Width
-   height - Height
+   width          - Width
+   height         - Height
 
-   history_name - Name of named historylist for this window
+   history_name   - Name of named historylist for this window
 
-   active - Active window item
-   active_server - Active server
+   active         - Active window item
+   active_server  - Active server
 
-   servertag - active_server must be either undef or have this same tag
-              (unless there's items in this window). This is used by
-	      /WINDOW SERVER -sticky
-   level - Current window level
+   servertag      - active_server must be either undef or have this same tag
+                    (unless there's items in this window). This is used by
+	                /WINDOW SERVER -sticky
 
-   sticky_refnum - 1 if reference number is sticky
+   level          - Current window level
 
-   data_level - Current data level
-   hilight_color - Current activity hilight color
+   sticky_refnum  - 1 if reference number is sticky
+
+   data_level     - Current data level
+   hilight_color  - Current activity hilight color
 
    last_timestamp - Last time timestamp was written in window
-   last_line - Last time text was written in window
+   last_line      - Last time text was written in window
 
-   theme_name - Active theme in window, undef = default
-
-C<UI::TextDest-E<gt>{}>
-
-  window - Window where the text will be written
-  server - Target server
-  target - Target channel/query/etc name
-  level - Text level
-
-  hilight_priority - Priority for the hilighted text
-  hilight_color - Color for the hilighted text
+   theme_name     - Active theme in window, undef = default
 
 
 =head2 METHODS
 
-=head3 C<command $cmd>
+=head3 Printing and Formatting
 
-=head3 C<print $str, [$level]>
+=head4 C<print $str, [$level]>
 
-=head3 C<items>
+Print C<$str> to this window, optionally specifying a messagelevel.
 
-Return a list of items in window.
+=head4 C<format_get_text $module, $server, $target, $format_num, @rest>
+
+=head4 C<gui_printtext_after $prev, $level, $str>
+
+C<$line> is [[Irssi::TextUI::Line|line]]
+
+=head4 C<last_line_insert>
+
+=head4 C<print_after $prev, $level, $str>
+
+C<$line> is [[Irssi::TextUI::Line|line]]
+
+=head4 C<printformat $level, $format, @rest>
+
+Prints the format specified in C<$format> to the window at the level
+indicated by C<$level>.  The format should be a plain name, not
+quoted in format expansion braces.  The remaining arguments C<@rest>
+are used expanded as variables within the format.
+
+B<NOTE:> By default, this function will only print I<local> formats, (that is,
+ones which you have defined within your script using the [[Irssi::theme_register|
+irssi#theme_register_$format_list_ref]] function.
+
+```perl
+my $format = Irssi::theme_register([ test => '{hilight $0} Testing $1-' ]);
+my $win = Irssi::active_win;
+$win->printformat(Irssi::MSGLEVEL_CLIENTCRAP, 'test', qw/cakes are delicious/ );
+```
+
+There is a (somewhat hacky) workaround if you wish to use a built-in format
+for printing. See the [[Guide|guide]] for details.
+
+=head3 Window Management
+
+=head4 C<command $cmd>
+
+Execute the string C<$cmd> in the context of this window.
+
+=head4 C<destroy>
+
+Destroys the window.
+
+B<Note:> It is unclear whether it is better to use this function, or
+issue a command such as
+
+```perl
+Irssi::command("/WINDOW $n CLOSE");
+```
+
+=head4 C<set_active>
+
+Set this window active. For example:
+
+```perl
+# Equivalent to /WINDOW 10
+
+my $win = Irssi::window_find_by_refnum(10);
+$win->set_active();
+```
+
+=head4 C<get_history_lines>
 
 
-=head3 C<window_create $automatic>
+=head4 C<change_server $server>
 
-=head3 C<destroy>
+Change the specified server context for this window.  C<$server> should be
+an [[Irssi::Server|server] reference.
 
-Destroy the window.
+B<Note:> This can be looked up via B<TODO....>
 
-=head2 Irssi::Window
+=head4 C<set_refnum $refnum>
 
-Windowitem::window()
-  Returns parent window for window item.
+Change the refnum of this window.  Note that specifying a refnum which is already
+in use will swap the current and targeted window refnums.
+For example:
 
-=head2 C<window_find_name $name>
+```perl
+my $win = Irssi::window_find_by_refnum(5);
+$win->set_refnum(2); # the old window 2 is now window 5
+```
 
-Find window with name.L<Irssi::UI::Window>
+Additionally, Window refnums do not have to be I<dense>, that is, sequential without
+gaps.  It is possible to have a set of windows I<{1, 2, 5, 50}> if desired.
+Creating new windows (with C</WINDOW NEW> or whatever), will always attempt
+to use the lowest free refnum.  In the example above, new windows allocated would
+be numbered I<{3, 4, 6, 7, ...}>.
 
-=head2 C<window_find_refnum $refnum>
+=head4 C<set_name $name>
 
-Find window with reference number.
+Set the name of the window to the string in C<$name>
 
-Window
-window_find_level(level)
+B<Note:> The name of the window is not usually used if it has active
+windowitems.  It can be accessed via the C<$winname> expando though. See
+[[Formats#EXPANDOS_(SPECIAL_VARIABLES)]]
 
-Server::window_find_level(level)
-  Find window with level.
+=head4 C<set_history $name>
 
-Window
-window_find_closest(name, level)
-
-Server::window_find_closest(name, level)
-  Find window that matches best to given arguments. `name' can be either
-  window name or name of one of the window items.
-
-Window
-window_find_item(name)
-
-Server::window_find_item(name)
-  Find window which contains window item with specified name/server.
-
-
-=head2 C<item_add $item, $automatic>
-
-Add specified windowitem
-
-=head2 C<item_remove $item>
-
-remove specified windowitem
-
-=head2 C<item_destroy $item>
-
-destroy specified windowitem
-
-=head2 C<set_active>
-
-Set window active.
-
-=head2 C<change_server $server>
-
-=head2 C<set_refnum $refnum>
-
-=head2 C<set_name $name>
-
-=head2 C<set_history $name>
-
-=head2 C<set_level $level>
+=head4 C<set_level $level>
 
 Change server/refnum/name/history/level in window.
 
-=head2 C<item_prev>
+=head4 C<activity $data_level, $hilight_color>
 
-=head2 C<item_next>
+=head4 C<view>
+
+Returns the [[Irssi::TextUI::TextBufferView|textbufferview]] object
+associated with this window.
+
+=head3 Window Item Management
+
+=head4 C<items>
+
+Returns a list of the [[Irssi::Windowitems|windowitem]] in the window.
+
+=head4 C<item_add $item, $automatic>
+
+Adds the specified [[Irssi::Windowitem|windowitem]] to this window.
+The C<$automatic> flag indicates B<TODO:> what?
+
+=head4 C<item_remove $item>
+
+Removes the specified Windowitem from this window.
+
+=head4 C<item_destroy $item>
+
+Destroys the specified windowitem
+
+=head4 C<item_prev>
+
+=head4 C<item_next>
 
 Change to previous/next window item within this window.
 
-=head2 C<get_active_name>
+=head4 C<get_active_name>
 
 Return active item's name, or if none is active, window's name
 
-=head2 C<item_find $server, $name>
+=head4 C<item_find $server, $name>
 
 Find window item that matches best to given arguments.
+B<C<$server> is a server object.>
 
-=head2 C<command $string>
 
-=head2 C<activity $data_level, $hilight_color>
 
 
 =head1 B<TODO:>
 
 
-    Irssi::UI::Window::change_server
-    Irssi::UI::Window::destroy
-    Irssi::UI::Window::format_get_text
-    Irssi::UI::Window::get_active_name
-    Irssi::UI::Window::get_history_lines
-    Irssi::UI::Window::gui_printtext_after
-    Irssi::UI::Window::item_add
-    Irssi::UI::Window::item_destroy
-    Irssi::UI::Window::item_find
-    Irssi::UI::Window::item_next
-    Irssi::UI::Window::item_prev
-    Irssi::UI::Window::item_remove
-    Irssi::UI::Window::items
-    Irssi::UI::Window::last_line_insert
-    Irssi::UI::Window::print
-    Irssi::UI::Window::print_after
-    Irssi::UI::Window::printformat
-    Irssi::UI::Window::set_active
-    Irssi::UI::Window::set_history
-    Irssi::UI::Window::set_level
-    Irssi::UI::Window::set_name
-    Irssi::UI::Window::set_refnum
-    Irssi::UI::Window::view
+
 

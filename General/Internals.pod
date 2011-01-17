@@ -179,14 +179,41 @@ Signals can be nested - that's why we need C<stop_by_name()>
 Any way to figure out what other signals are around?
 
 
-
 =head2 Curses and Terminals
+
+=over 4
+
+=item mainwindow
+
+=item drawing stuff
+
+=back
+
+=head2 Window Management
+
+How windows are created/manipulated, drawn.
+
+Stuff about split windows
+
+Message levels
+
+Highlights / Activity
 
 =head2 Formats, Abstracts, and Themes
 
+Internals of parsing/colours/layering of formats/theme abstracts, defaults.
+
 =head2 Perl Scripting Support
 
-B
+=over 4
+
+=item Where datastructures are set
+
+=item how they are made
+
+=item .xs files where everything lives / code organisation
+
+=back
 
 
 

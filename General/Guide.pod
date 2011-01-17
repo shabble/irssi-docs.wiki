@@ -497,6 +497,32 @@ The following example demonstrates how to use subcommands from within a script:
     }
 ```
 
+=head3 Use existing formats for consistency
+
+Unfortunately, the C<printformat()> functions provided in the
+[Irssi|irssi]], [[Irssi::Server|server]], [[Irssi::UI::Window]], and
+[[Irssi::Windowitem|windowitem]] objects are written in such a way that
+they can only access formats created by the scripts that contain them.
+
+This is done by checking their I<package> of origin using the perl C<caller()>
+function.  The following function demonstrates an example of subverting the
+caller function to allow it access to formats in other modules.
+
+The C<$module> parameter corresponds to the module the format is stored in.
+A full listing of module names and their formats is [[here|complete_themes]].
+
+```perl
+sub actually_printformat {
+    my ($win, $level, $module, $format, @args) = @_;
+    {
+        # deeeeeeep black magic.
+        local *CORE::GLOBAL::caller = sub { $module };
+        $win->printformat($level, $format, @args);
+    }
+}
+```
+
+
 =head3 Creating a new Statusbar Item
 
 A default irssi instance contains 4 statusbars:

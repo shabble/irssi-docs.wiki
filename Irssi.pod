@@ -1031,3 +1031,36 @@ See also [[Irssi::TextUI::Statusbaritem|statusbaritem]]
 =head4 C<statusbar_items_redraw $name>
 
 =head4 C<statusbars_recreate_items>
+
+
+
+=head2 Move me.
+
+
+=head2 C<window_find_name $name>
+
+
+Find window with name.L<Irssi::UI::Window>
+
+=head2 C<window_find_refnum $refnum>
+
+Find window with reference number.
+
+Window
+window_find_level(level)
+
+Server::window_find_level(level)
+  Find window with level.
+
+Window
+window_find_closest(name, level)
+
+Server::window_find_closest(name, level)
+  Find window that matches best to given arguments. `name' can be either
+  window name or name of one of the window items.
+
+Window
+find_item(name)
+
+Server::window_find_item(name)
+  Find window which contains window item with specified name/server.

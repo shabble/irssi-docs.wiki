@@ -11,12 +11,20 @@ X<begin header>
 
 =end html
 
-
-
 X<end header>
 
 =head2 ATTRIBUTES
 
+C<UI::TextDest-E<gt>{}>
+
+  window - Window where the text will be written
+  server - Target server
+  target - Target channel/query/etc name
+  level - Text level
+
+  hilight_priority - Priority for the hilighted text
+  hilight_color - Color for the hilighted text
+
 =head2 METHODS
 
-    Irssi::UI::TextDest::print
+=head3 C<Irssi::UI::TextDest::print>

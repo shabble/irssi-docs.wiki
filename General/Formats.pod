@@ -103,12 +103,13 @@ and templates.  The expansion operates are somewhat limited, but are listed belo
 ```perl
 > /set ctcp_version_reply
 < ctcp_version_reply = irssi v$J - running on $sysname $sysarch
->/eval echo $ctcp_version_reply
+
+> /eval echo $ctcp_version_reply
 < Irssi v$J - running on $sysname $sysarch
->/eval echo $ctcp_version_reply
-< 40
->/eval echo $ctcp_version_reply
-> 7
+
+# double eval expands the internal variables.
+> /eval /eval echo $ctcp_version_reply
+< Irssi v0.8.15-svn - running on Darwin i386
 ```
 
 
