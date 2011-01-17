@@ -808,13 +808,19 @@ Printing happens with one of the following functions:
 
 =over
 
-=item C<printformat $level, $format, ...>
+=item C<printformat $level, $format, @rest>
 
-=item C<$window->printformat $level, $format, ...>
+=item C<$window->printformat $level, $format, @rest>
 
-=item C<$server->printformat $target, $level, $format, ...>
+See [[Irssi::UI::Window|window#printformat_$level,_$format,_@rest]]
 
-=item C<$window_item->printformat $level, $format, ...>
+=item C<$server->printformat $target, $level, $format, @rest>
+
+See [[Irssi::Server|server#printformat_$level,_$format,_@rest]]
+
+=item C<$window_item->printformat $level, $format, @rest>
+
+See [[Irssi::Windowitem|windowitem#printformat_$level,_$format,_@rest]]
 
 =back
 
@@ -840,10 +846,35 @@ codes|General::Formats/COLOURS> and L<expandos|General::Formats/EXPANDOS
 (SPECIAL VARIABLES)> and ordinary text, returns a string with all variables,
 formats and expandos expanded to their appropriate values.
 
-B<TODO: What is data?>
+C<$data> is a space-separated string which is used to expand any positional variables
+in the C<$str> string.
 
-B<TODO: What are flags?>
+For example:
+```perl
+my $str = '$0: commandchars are: $K. The rest of your arguments are %_$1-%_';
+print Irssi::parse_special($str, "first second third dotdotdot", 0);
+```
 
+The C<$flags> are as follows (taken from F<src/core/special-vars.h>):
+
+    /* return argument name instead of it's value */
+    PARSE_FLAG_GETNAME      0x01
+
+    /* arg_used field specifies that at least one of the $variables was non-empty */
+    PARSE_FLAG_ISSET_ANY    0x02
+
+    /* if any arguments/variables contain % chars, escape them with another % */
+    PARSE_FLAG_ESCAPE_VARS  0x04
+
+    /* if any arguments/variables contain { or } chars, escape them with % */
+    PARSE_FLAG_ESCAPE_THEME 0x08
+
+    /* expand only arguments ($0 $1 etc.) but no other
+    PARSE_FLAG_ONLY_ARGS    0x10
+
+B<Note:> The symbolic names of these flags are not exposed via the perl API, so
+any desired flags should be specified by the equivalent values above.  If more
+than one flag is needed, they can be added/bitwise-OR'd together.
 
 =head3 Expandos
 
