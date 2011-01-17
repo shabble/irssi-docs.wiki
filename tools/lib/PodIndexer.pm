@@ -68,7 +68,7 @@ sub index_as_html {
         my ($name, $anchor, $depth) = @$entry;
 
         my $indent = " " x (($depth -1 ) * 3) ;
-        $output .= $indent;
+        #$output .= $indent;
         $output .= "[[$name|$filepath#$anchor]]<br />\n";
         $prev_depth = $depth;
     }
