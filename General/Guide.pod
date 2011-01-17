@@ -520,6 +520,9 @@ sub actually_printformat {
         $win->printformat($level, $format, @args);
     }
 }
+
+Irssi::active_win->actually_printformat(Irssi::MSGLEVEL_CRAP, 'fe-common/core',
+                                        'window_name_not_unique'); # takes no args.
 ```
 
 
