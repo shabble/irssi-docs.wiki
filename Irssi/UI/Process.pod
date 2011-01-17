@@ -12,6 +12,7 @@ X<begin header>
 =end html
 
 
+
 X<end header>
 
 Due to the way Irssi operations in an cooperative, aysnchornous matter, external
