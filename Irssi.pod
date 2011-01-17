@@ -879,12 +879,12 @@ than one flag is needed, they can be added/bitwise-OR'd together.
 =head3 Expandos
 
 Expandos are special variables which can be used in format and abstract
-L<templates|Irssi::UI::Theme/TEMPLATES>.
+[[templates|theme#templates]].
 
 They behave similarly to Perl "Magic" variables, and their value is set behind
 the scenes depending on calling context.
 
-See also L<Formats/Expandos|General::Formats/EXPANDOS (SPECIAL VARIABLES)> for
+See also [[Formats/Expandos|formats#EXPANDOS_(SPECIAL_VARIABLES)]] for
 a list of builtin expandos.
 
 Scripts can fetch the value of expandos using the L<parse_special|/parse_special
@@ -902,11 +902,10 @@ should be updated.
 A simple handler function would look something like:
 ```perl
     sub handle_my_expando {
-        my ($server, $win_item, $arg) = @_;
+        my ($server, $win_item) = @_;
         return "some string";
     }
 ```
-B<TODO: What is passed in $arg?>
 
 C<$update_flags> is a hashref containing one or more C<SIGNAL =E<gt> BEHAVIOUR> pairs.
 
@@ -945,7 +944,8 @@ Never update the value of this expando. It is calculated once and never altered.
 
 For example:
 ```perl
-    Irssi::expando_create 'my_expando', \&handle_my_expando, { 'message part' => 'none' };
+    Irssi::expando_create 'my_expando', \&handle_my_expando,
+                        { 'message part' => 'none' };
 ```
 
 This expando will be refreshed (via a call to C<handle_my_expando()>) every time
@@ -1053,9 +1053,14 @@ Find chat network with C<$name>.
 
 =head3 Status Bars
 
-See also [[Irssi::TextUI::Statusbaritem|statusbaritem]]
+See also [[Irssi::TextUI::Statusbaritem|statusbaritem]], and
+[[Guide/Status Bars|guide#Creating_a_new_Statusbar_Item]]
 
 =head4 C<statusbar_item_register $name, $value, $func>
+
+Registers a new statusbar item with Irssi.  C<$name> is the name
+of the item, which is used to refer to it when adding it to a statusbar,
+or as a key for some of the other functions below.
 
 =head4 C<statusbar_item_unregister $name>
 
@@ -1064,34 +1069,33 @@ See also [[Irssi::TextUI::Statusbaritem|statusbaritem]]
 =head4 C<statusbars_recreate_items>
 
 
+=head2 TODO:
 
-=head2 Move me.
+=head4 C<window_find_closest $name, $level>
 
+=head4 C<window_find_item $name>
 
-=head2 C<window_find_name $name>
+=head4 C<window_find_level $level>
 
+=head4 C<window_find_name $name>
 
-Find window with name.L<Irssi::UI::Window>
+=head4 C<window_find_refnum $refnum>
 
-=head2 C<window_find_refnum $refnum>
+=head4 C<window_item_find $name>
 
-Find window with reference number.
+=head4 C<window_refnum_next $refnum, $wrap>
 
-Window
-window_find_level(level)
+=head4 C<window_refnum_prev $refnum, $wrap>
 
-Server::window_find_level(level)
-  Find window with level.
+=head4 C<windows_refnum_last>
 
-Window
-window_find_closest(name, level)
+=head4 C<server_find_tag $tag>
 
-Server::window_find_closest(name, level)
-  Find window that matches best to given arguments. `name' can be either
-  window name or name of one of the window items.
+Find server with the tag C<$tag>.
+Returns an [[Irssi::Server|server]] instance.
 
-Window
-find_item(name)
+=head4 C<server_find_chatnet $chatnet>
 
-Server::window_find_item(name)
-  Find window which contains window item with specified name/server.
+Find the first server that is in C<$chatnet>
+returns a [[Irssi::Server|server]] instance.
+
