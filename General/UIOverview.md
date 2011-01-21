@@ -30,8 +30,8 @@ translate into other languages.
 ## Templates
 
 Templates are the main workhorse of Irssi the display customisations.
-In use, they take the form '{template_name arg1 arg2 ...}`, or are used
-in the \='[[printformat $msg_level, $format, @params`|Irssi#Printing]]'
+In use, they take the form `{template_name arg1 arg2 ...}`, or are used
+in the `[[printformat $msg_level, $format, @params`|Irssi#Printing]]
 
 In construction, they are typically written as
 
