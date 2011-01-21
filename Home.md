@@ -3,6 +3,7 @@
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page.
 
+* [[Overview|Home#Overview]]
 * [[Where to Start|Home#Where_to_start]]
 * [[Theme Writing|Home#Theme_Writing]]
 * [[Internals|Home#Internals]]
@@ -17,7 +18,7 @@ available elsewhere.  In theory, it should be editable by anyone with a github
 account, and I encourage users to add further details where possible.  Please
 read the [[Contributions]] page for details on how to add additional info.
 
-<a name="Where to Start">## Where to Start</a>
+<a name="Where_to_Start">## Where to Start</a>
 
 ### Diving In
 
@@ -39,7 +40,7 @@ Another useful starting point is the [[Class Index|classindex]], or
 * [[User Interface Overview|UIOverview]] - A more in-depth look at how themes
   are built and rendered.
 
-## Internals
+<a name="Internals">## Internals</a>
 
 For those who are looking for documentation on [[Signals]], an annotated list is
 available, or the full [[automatically extracted list|all_signals]] if you're
