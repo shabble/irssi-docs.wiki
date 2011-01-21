@@ -3,11 +3,11 @@
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page.
 
-* [[Overview|#Overview]]
-* [[Where to Start|#Where_to_Start]]
-* [[Theme Writing|#Theme_Writing]]
-* [[Internals|#Internals]]
-* [[Other Resources|#Other_Useful_Resources]]
+* [[Overview|Home#Overview]]
+* [[Where to Start|Home#Where_to_Start]]
+* [[Theme Writing|Home#Theme_Writing]]
+* [[Internals|Home#Internals]]
+* [[Other Resources|Home#Other_Useful_Resources]]
 
 <a name="Overview">
 ## Overview
