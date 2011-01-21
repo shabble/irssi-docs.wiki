@@ -35,7 +35,7 @@ C<Channel-E<gt>{}>
   type - "CHANNEL" text
   chat_type - String ID of chat protocol, for example "IRC"
 
-  (..contains all the same data as Windowitem above..)
+  (..contains all the same data as [[Windowitem]] above..)
 
   topic - Channel topic
   topic_by - Nick who set the topic
