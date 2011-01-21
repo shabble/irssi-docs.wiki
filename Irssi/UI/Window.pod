@@ -83,7 +83,8 @@ C<UI::Window-E<gt>{}>
 
 =head4 C<print $str, [$level]>
 
-Print C<$str> to this window, optionally specifying a messagelevel.
+Print C<$str> to this window, optionally specifying a messagelevel constant
+in C<$level>.
 
 =head4 C<format_get_text $module, $server, $target, $format_num, @rest>
 
@@ -125,9 +126,9 @@ for printing. See the [[Guide|guide#Use_Existing_Formats_for_Consistency]] for d
 
 =head3 Window Management
 
-=head4 C<command $cmd>
+=head4 C<command $str>
 
-Execute the string C<$cmd> in the context of this window.
+Execute the string C<$str> in the context of this window.
 
 =head4 C<destroy>
 
@@ -180,7 +181,17 @@ elements. Once the maximum length is reached, items are dropped from the beginni
 Change the specified server context for this window.  C<$server> should be
 an [[Irssi::Server|server]] reference.
 
-B<Note:> This can be looked up via B<TODO....>
+An appropriate Server instance can be retrieved using:
+
+=over 4
+
+=item [[C<Irssi::active_server>|Irssi#active_server]]
+
+=item [[C<Irssi::server_find_tag>|Irssi#server_find_tag_$tag]]
+
+=item [[C<Irssi::server_find_chatnet>|Irssi#server_find_chatnet_$chatnet]]
+
+=back
 
 =head4 C<set_refnum $refnum>
 
@@ -233,20 +244,20 @@ The C<$automatic> flag indicates B<TODO:> what?
 
 =head4 C<item_remove $item>
 
-Removes the specified Windowitem from this window.
+Removes the specified [[Windowitem]] from this window.
 
 =head4 C<item_destroy $item>
 
-Destroys the specified windowitem
+Destroys the specified [[windowitem]]
 
 =head4 C<item_prev>
 
-Cycles through the windowitems contained within this window, selecting
+Cycles through the [[windowitems|windowitem]] contained within this window, selecting
 the one prior to the active item.
 
 =head4 C<item_next>
 
-Cycles through the windowitems contained within this window, selecting
+Cycles through the [[windowitems|windowitem]] contained within this window, selecting
 the one subsequent to teh active item.
 
 =head4 C<get_active_name>
