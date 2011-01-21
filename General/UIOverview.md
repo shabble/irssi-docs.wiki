@@ -104,7 +104,7 @@ significant role in the renderng of window items, such as status bars.
 
 Abstracts are difficult to work with in a running Irssi instance.  The functions
 that operate on them [[theme#get_format_$theme_$module_$tag]] explicitly
-prohibit scripts from ca
+prevent scripts from 
 
 ## Formats
 

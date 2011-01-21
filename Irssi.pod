@@ -467,6 +467,7 @@ passing it on:
          Irssi::signal_continue($server, $msg, @rest);
      };
 ```
+
 Note that if you want to do this sort of rewriting, it is important to add your
 handler using L<signal_add_first|/signal_add_first $sig_name, $func> to it is
 called before the internal Irssi handlers which would usually consume it.
@@ -475,7 +476,8 @@ B<Note: It should only be called from within a signal handler>
 
 =head4 C<signal_stop>
 
-Stop the signal that is currently being emitted, preventing any subsequent handlers for it from running.
+Stop the signal that is currently being emitted, preventing any subsequent
+handlers for it from running.
 
 =head4 C<signal_stop_by_name $sig_name>
 
@@ -510,6 +512,7 @@ For example:
     my $signal_config_hash = { "new signal" => [ qw/string string integer/ ] };
     Irssi::signal_register($signal_config_hash);
 ```
+
 Any signals that were already registered are unaffected.
 
 B<Note:> Signals registered in this way do not persist over Irssi restarts.
