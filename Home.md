@@ -9,7 +9,9 @@ learn how to use Irssi, try the [[Usage|usage]] page.
 * [[Internals|Home#Internals]]
 * [[Other Resources|Home#Other_Resources]]
 
-<a name="Overview">## Overview</a>
+<a name="Overview">
+## Overview
+</a>
 
 It is intended to provide a more comprehensive listing and description of the
 scripting capabilities of the
@@ -18,7 +20,9 @@ available elsewhere.  In theory, it should be editable by anyone with a github
 account, and I encourage users to add further details where possible.  Please
 read the [[Contributions]] page for details on how to add additional info.
 
-<a name="Where_to_Start">## Where to Start</a>
+<a name="Where_to_Start">
+## Where to Start
+</a>
 
 ### Diving In
 
@@ -40,7 +44,9 @@ Another useful starting point is the [[Class Index|classindex]], or
 * [[User Interface Overview|UIOverview]] - A more in-depth look at how themes
   are built and rendered.
 
-<a name="Internals">## Internals</a>
+<a name="Internals">
+## Internals
+</a>
 
 For those who are looking for documentation on [[Signals]], an annotated list is
 available, or the full [[automatically extracted list|all_signals]] if you're
@@ -62,8 +68,9 @@ Anyone interested in hacking on the Irssi internals themselves, or looking to
 write a loadable [[Module]] rather than just a script, should have a look at the
 [[Internals]] page.
 
+<a name="Other_Useful_Resources">
 ## Other Useful Resources
-
+</a>
 * [[http://scripts.irssi.org/]][[img/external_link.png]] - A huge collection of
 pre-written scripts that may already do what you need.
 * [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
