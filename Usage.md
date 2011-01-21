@@ -8,8 +8,10 @@ Try checking through the following list:
 * [[Using Irssi Efficiently with GNU Screen|http://quadpoint.org/articles/irssi]][[img/external_link.png]]
 * [[Understanding Split Windows in Irssi|http://quadpoint.org/articles/irssisplit]][[img/external_link.png]]
 * [[Irssi Settings and their Meaning|http://irssi.org/documentation/settings]][[img/external_link.png]]
-  
+
+<a name="Finding_Scripts">  
 ## Finding Scripts
+</a>
 
 The most obvious location is [[http://scripts.irssi.org]][[img/external_link.png]], but there are some useful scripts that are not currently in the repository.
 

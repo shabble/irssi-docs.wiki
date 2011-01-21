@@ -5,5 +5,5 @@
 * [[Signals]]
 * [[Internals]]
 * [[Irssi Website|http://irssi.org]][[img/external_link.png]]
-* [[Irssi Scripts|http://scripts.irssi.org]][[img/external_link.png]]
+* [[Irssi Scripts|Usage#Finding_Scripts]]
 
