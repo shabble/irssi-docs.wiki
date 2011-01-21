@@ -60,13 +60,6 @@ C<Channel-E<gt>{}>
 =head2 METHODS
 
 
-=head2 C<channels_join(channels, automatic)>
-
-Join to channels in server. `channels' may also contain keys for
-channels just like with /JOIN command. `automatic' specifies if this
-channel was joined "automatically" or if it was joined because join
-was requested by user. If channel join is "automatic", irssi doesn't
-jump to the window where the channel was joined.
 
 =head2 C<destroy>
 
