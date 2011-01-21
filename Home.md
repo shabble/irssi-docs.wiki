@@ -3,11 +3,11 @@
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page.
 
-* [[Overview|Home#Overview]]
-* [[Where to Start|Home#Where_to_start]]
-* [[Theme Writing|Home#Theme_Writing]]
-* [[Internals|Home#Internals]]
-* [[Other Resources|Home#Other_Resources]]
+* [[Overview|#Overview]]
+* [[Where to Start|#Where_to_Start]]
+* [[Theme Writing|#Theme_Writing]]
+* [[Internals|#Internals]]
+* [[Other Resources|#Other_Useful_Resources]]
 
 <a name="Overview">
 ## Overview
@@ -38,7 +38,9 @@ of the other objects it refers to.
 Another useful starting point is the [[Class Index|classindex]], or
 [[Main Index|index]].
 
-### Theme Writing
+<a name="Theme_Writing">
+## Theme Writing
+</a>
 
 * [[Irssi::UI::Theme|theme]] - The class documentation for theme-related functions
 * [[User Interface Overview|UIOverview]] - A more in-depth look at how themes
