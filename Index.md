@@ -378,17 +378,6 @@
 &nbsp;&nbsp;&nbsp;[[Loading and Testing|Theme#Loading_and_Testing]]<br />
 &nbsp;&nbsp;&nbsp;[[TEMPLATES|Theme#TEMPLATES]]<br />
 &nbsp;&nbsp;&nbsp;[[COLOURS|Theme#COLOURS]]<br />
-## [[ThemeWriting|ThemeWriting]]
-&nbsp;&nbsp;&nbsp;[[Misc|ThemeWriting#Misc]]<br />
-&nbsp;&nbsp;&nbsp;[[Replacements|ThemeWriting#Replacements]]<br />
-&nbsp;&nbsp;&nbsp;[[Abstracts|ThemeWriting#Abstracts]]<br />
-&nbsp;&nbsp;&nbsp;[[Formats|ThemeWriting#Formats]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/irc/dcc|ThemeWriting#fe-common/irc/dcc]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/irc/notifylist|ThemeWriting#fe-common/irc/notifylist]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/core|ThemeWriting#fe-common/core]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-text|ThemeWriting#fe-text]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/perl|ThemeWriting#fe-common/perl]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/irc|ThemeWriting#fe-common/irc]]<br />
 ## [[UI|UI]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|UI#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|UI#METHODS]]<br />
@@ -450,5 +439,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/perl|complete_themes#fe-common/perl]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common/irc|complete_themes#fe-common/irc]]<br />
 
-
-# END OF INDEX
