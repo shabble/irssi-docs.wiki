@@ -8,7 +8,7 @@ learn how to use Irssi, try the [[Usage|usage]] page.
 * [[Internals|Home#Internals]]
 * [[Other Resources|Home#Other_Resources]]
 
-## Overview
+<a name="Overview">## Overview</a>
 
 It is intended to provide a more comprehensive listing and description of the
 scripting capabilities of the
@@ -17,7 +17,7 @@ available elsewhere.  In theory, it should be editable by anyone with a github
 account, and I encourage users to add further details where possible.  Please
 read the [[Contributions]] page for details on how to add additional info.
 
-## Where to Start
+<a name="Where to Start">## Where to Start</a>
 
 ### Diving In
 
