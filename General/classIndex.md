@@ -1,5 +1,7 @@
 # Irssi Class Index
 
+**See Also [[Main Index|Index]]**
+
 * [[Irssi]]
    * [[Irssi::Channel|Channel]]
    * [[Irssi::Ignore|Ignore]]
