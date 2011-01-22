@@ -31,7 +31,7 @@ translate into other languages.
 
 Templates are the main workhorse of Irssi the display customisations.
 In use, they take the form `{template_name arg1 arg2 ...}`, or are used
-in the [[`printformat $msg_level, $format, @params`|Irssi#Printing]]
+in the `[[printformat $msg_level, $format, @params|Irssi#Printing]]`
 
 In construction, they are typically written as
 
@@ -73,13 +73,13 @@ shown by the line in [[Format List#Replacements|complete_themes#Replacements]].
 
 Replaces are generally applied, but there are some special cases, such as being
 evaluated using the
-[[format_expand()|theme#format_expand_$theme,_$format,$_flags]] using
+[[format_expand()|theme#format_expand_$theme,_$format,_$flags]] using
 the `EXPAND_FLAG_IGNORE_REPLACES` flag, they are not.
 
 `format_expand()` also has a few other interesting flags.
 
 * `EXPAND_FLAG_IGNORE_EMPTY`  -- If the root template expands to the empty
- string, it is not returned.  Useful for places where varables may be optional,
+ string, it is not returned.  Useful for places where variables may be optional,
  and a half-filled template would look out of places.
  
 * `EXPAND_FLAG_RECURSIVE_MASK` -- The template processor only runs a single pass
