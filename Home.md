@@ -1,4 +1,4 @@
-# (Unofficial) Irssi Scripting Documentation Wiki
+# The (Unofficial) Irssi Scripting Documentation Wiki
 
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page.
