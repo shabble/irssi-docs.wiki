@@ -23,15 +23,15 @@ See also [[Theme Editing|themeediting]] for practical details on writing
 or modifying a theme file.
 
 
-One of hte prime benefits of this approach is the ability to modify abstracts
-and formats to produce completely different themed instanes, or even to
+One of the prime benefits of this approach is the ability to modify abstracts
+and formats to produce completely different themed instances, or even to
 translate into other languages.
 
 ## Templates
 
 Templates are the main workhorse of Irssi the display customisations.
 In use, they take the form `{template_name arg1 arg2 ...}`, or are used
-in the `[[printformat $msg_level, $format, @params`|Irssi#Printing]]
+in the `[[printformat $msg_level, $format, @params|Irssi#Printing]]`
 
 In construction, they are typically written as
 
@@ -40,7 +40,7 @@ In construction, they are typically written as
 some_format = "%_$0%_ $1-";
 ```
 
-Named arguments are not possible, they exand only based on positional arguments,
+Named arguments are not possible, they expand only based on positional arguments,
 so it is often necessary to read the code or comments surrounding them
 to determine the positional value of each argument.
 
@@ -66,20 +66,20 @@ expanded pattern `{hilight}`.
 ## Replaces
 
 Replaces are a special case of "not-quite-templates", but rather global mappings
-which are applied to rendered templace once everything else is complete.
+which are applied to rendered templates once everything else is complete.
 
 By default, their only function is to darken the `[]` brace characters, as
 shown by the line in [[Format List#Replacements|complete_themes#Replacements]].
 
 Replaces are generally applied, but there are some special cases, such as being
 evaluated using the
-[[format_expand()|theme#format_expand_$theme,_$format,$_flags]] using
+[[format_expand()|theme#format_expand_$theme,_$format,_$flags]] using
 the `EXPAND_FLAG_IGNORE_REPLACES` flag, they are not.
 
 `format_expand()` also has a few other interesting flags.
 
 * `EXPAND_FLAG_IGNORE_EMPTY`  -- If the root template expands to the empty
- string, it is not returned.  Useful for places where varables may be optional,
+ string, it is not returned.  Useful for places where variables may be optional,
  and a half-filled template would look out of places.
  
 * `EXPAND_FLAG_RECURSIVE_MASK` -- The template processor only runs a single pass
@@ -99,19 +99,19 @@ hilight = "%_$*%_";
 ```
 
 Abstracts are used not only in the construction of formats, but also play a
-significant role in the renderng of window items, such as status bars.
+significant role in the rendering of window items, such as status bars.
 
 
 Abstracts are difficult to work with in a running Irssi instance.  The functions
-that operate on them [[theme#get_format_$theme_$module_$tag]] explicitly
-prevent scripts from 
+that operate on them like [[get_format()|theme#get_format_$theme_$module_$tag]] explicitly
+prevent scripts from *TODO: use things outside package*.
 
 ## Formats
 
-Formats are special, top-leve flavours of templates, in that they are exposed
+Formats are special, top-level flavours of templates, in that they are exposed
 to the use via the `/FORMAT <module> <key> <value>` command.
 
-Generally, modifying these formats directly is a bad iedea, since they are
+Generally, modifying these formats directly is a bad idea, since they are
 easy to break, especially if you place the arguments in the wrong order, and
 a `/SAVE` command will save them to the theme file where they will persist.
 
