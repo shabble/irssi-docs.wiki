@@ -42,6 +42,7 @@ Another useful starting point is the [[Class Index|classindex]], or
 ## Theme Writing
 </a>
 
+* [[Theme Howto|theme_howto]]
 * [[Irssi::UI::Theme|theme]] - The class documentation for theme-related functions
 * [[User Interface Overview|UIOverview]] - A more in-depth look at how themes
   are built and rendered.
