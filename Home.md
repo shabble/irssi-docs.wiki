@@ -44,6 +44,7 @@ Another useful starting point is the [[Class Index|classindex]], or
 
 * [[Theme Howto|theme_howto]]
 * [[Irssi::UI::Theme|theme]] - The class documentation for theme-related functions
+* [[Formats|formats]]
 * [[User Interface Overview|UIOverview]] - A more in-depth look at how themes
   are built and rendered.
 
