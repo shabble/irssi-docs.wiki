@@ -27,7 +27,9 @@ will not be elaborated on in the following descriptions.
 
 =head3 Event Redirection
 
-=head4 C<redirect_event $server, $cmd, $count, $arg, $remote, $failure_sig, $signals>
+=over 4
+
+=item C<redirect_event $server, $cmd, $count, $arg, $remote, $failure_sig, $signals>
 
 This method sets up an event redirection for a given server and event.
 C<$cmd> is the command in question. C<$count> is the number of times to execute
@@ -45,12 +47,12 @@ signal(s) cannot be called, for whatever reason.  Most likely, this will be due
 to a timeout occuring.
 
 C<$signals> is a hashref containing C<"event E<lt>numE<gt>" =E<gt> "redir
-E<lt>signal-nameE<gt>"Xo> pairs.
+E<lt>signal-nameE<gt>"> pairs.
 
 For a more complete example, see the
 [[Guide/Redirection|Guide#Getting_the_Response_Value_of_a_Remote_Command]]
 
-=head4 C<redirect_register $cmd, $remote, $timeout, $start, $stop, $optional>
+=item C<redirect_register $cmd, $remote, $timeout, $start_sigs, $stop_sigs, $opt_sigs>
 
 This method registers a new command specified in C<$cmd> and makes it available
 for redirecting with C<redirect_event>.
@@ -62,16 +64,16 @@ C<$remote> value passed in C<redirect_event>.
 C<$timeout> specifies the default number of seconds to wait before assuming the
 command failed.  The timeout is only valid if the C<$remote> flag is true.
 
-C<$start> is a hashref, the keys of which are the signals which cause the
-redirection to begin.  C<$end> is another hashref, this time containing signals
+C<$start_sigs> is a hashref, the keys of which are the signals which cause the
+redirection to begin.  C<$end_sigs> is another hashref, this time containing signals
 which indicate the redirection is complete.
 
-C<$optional> is another hashref containing optional signals, which will be redirected
+C<$opt_sigs> is another hashref containing optional signals, which will be redirected
 if they are received immediately after one of the stop events.
 
 For each of the above 3 hashes, the signal name is used as a key, and the
 corresponding value is an integer which specifies the "argument position."
-Argument position selects the n'th word of the response for matching against the
+Argument position selects the I<n>th word of the response for matching against the
 C<$arg> value passed into C<redirect_event>.
 
 The following list shows the redirects which are registered by default on
@@ -114,10 +116,11 @@ Invite list
 B<TODO: Untested, info gathered from F<src/irc/core/servers-redirect.c> and
 F<src/irc/core/servers-redirect.h>.>
 
-=head4 C<redirect_get_signal $server, $prefix, $event, $args>
+=item C<redirect_get_signal $server, $prefix, $event, $args>
 
-=head4 C<redirect_peek_signal $server, $prefix, $event, $args>
+=item C<redirect_peek_signal $server, $prefix, $event, $args>
 
+=back
 
 =head3 Netsplits
 
