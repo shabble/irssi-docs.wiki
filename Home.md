@@ -7,6 +7,7 @@ learn how to use Irssi, try the [[Usage|usage]] page.
 * [[Where to Start|Home#Where_to_Start]]
 * [[Theme Writing|Home#Theme_Writing]]
 * [[Internals|Home#Internals]]
+* [[Random Other Notes|notes]]
 * [[Other Resources|Home#Other_Useful_Resources]]
 
 <a name="Overview">
