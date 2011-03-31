@@ -300,11 +300,11 @@ sub redir_init {
     # set up event to handler mappings
     Irssi::signal_add
         ({
-          'redir test_redir_whois_user'       => \&event_whois_user,
-          'redir test_redir_whois_channels'   => \&event_whois_channels,
-          'redir test_redir_whois_end'        => \&event_whois_end,
-          'redir test_redir_whois_nosuchnick' => \&event_whois_nosuchnick,
-          'redir test_redir_whois_timeout'    => \&event_whois_timeout,
+          'redir test_redir_whois_user'       => 'event_whois_user',
+          'redir test_redir_whois_channels'   => 'event_whois_channels',
+          'redir test_redir_whois_end'        => 'event_whois_end',
+          'redir test_redir_whois_nosuchnick' => 'event_whois_nosuchnick',
+          'redir test_redir_whois_timeout'    => 'event_whois_timeout',
          });
 }
 
