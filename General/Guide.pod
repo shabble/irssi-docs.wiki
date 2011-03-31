@@ -288,6 +288,7 @@ See [[Irssi::Irc::Server::redirect_event|server#Event_Redirection]].
 ```perl
 
 # mangled from cmpusers.pl (unpublished, afaik) by Bazerka <bazerka@quakenet.org>.
+# He is not to blame for any problems, contact <shabble+irssi@metavore.org> instead.
 
 use strict;
 use warnings;
@@ -385,6 +386,8 @@ Irssi::command_bind("test_redir", \&cmd_test_redir);
 
 ```
 
+I<This snippet was mutilated from an original script provided by C<Bazerka> on
+#Freenode/#irssi>.
 
 =head2 Getting the Response Value of a Local Command
 
