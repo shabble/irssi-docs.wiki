@@ -4,7 +4,7 @@ These have been extracted automatically from the Irssi source via [a script](htt
 and may not be 100% accurate or useful.  In most cases, useful ones have been
 documented elsewhere on this wiki, try starting at [[here|Irssi]].
 
-Functions marked with a C<*> (secifically the `*::(de)init()` funcions) prefix
+Functions marked with a C<*> (specifically the `*::(de)init()` funcions) prefix
 are unlikely to be of any use in normal scripting, and will probably remain
 undocumented.
 
