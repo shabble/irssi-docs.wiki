@@ -426,6 +426,13 @@ scripting API, such as C<terminal resized>.  In this case, you will not be
 able to access any arguments passed with the function, and Bad Things may occur
 if you try.
 
+Multiple signal handlers can be added at once by passing a hashref of
+C<$signal =E<gt> $function> pairs. For example:
+
+```perl
+    Irssi::signal_add( { 'sig a' => \&do_a, 'sig b' => \&do_b, ... } );
+```
+
 =item C<signal_add_first $sig_name, $func>
 
 Bind C<$sig_name> to function C<$func>. Call C<$func> as soon as possible when
