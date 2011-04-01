@@ -287,7 +287,7 @@ Irssi supports I<event redirections>, which are a powerful mechanism for
 capturing specific server output for use in scripts.
 
 The specific functions are documented in
- [[Irssi::Irc::Server::redirect_event|server#Event_Redirection]].
+ [[Irssi::Irc::Server::redirect_event|iircserver#Event_Redirection]].
 
 A fairly long example demonstrates how you can capture data from the I<whois>
 command:
@@ -398,7 +398,7 @@ I<This snippet was mutilated from an original script provided by C<Bazerka> on
 
 B<Note:> In order to use the redirection features, the specific command must be
 registered with Irssi.  A number of common functions (listed at the bottom of
-[[Irssi::Irc::Server::redirect_register|server#Event_Redirection]]) are
+[[Irssi::Irc::Server::redirect_register|iircserver#Event_Redirection]]) are
 pre-registered by Irssi at startup, but otherwise you may need to use the
 C<redirect_register> method yourself.
 
@@ -649,7 +649,7 @@ The following example demonstrates how to use subcommands from within a script:
 =head3 Use Existing Formats for Consistency
 
 Unfortunately, the C<printformat()> functions provided in the
-[Irssi|irssi]], [[Irssi::Server|server]], [[Irssi::UI::Window]], and
+[Irssi|irssi]], [[Irssi::Server|iserver]], [[Irssi::UI::Window]], and
 [[Irssi::Windowitem|windowitem]] objects are written in such a way that
 they can only access formats created by the scripts that contain them.
 

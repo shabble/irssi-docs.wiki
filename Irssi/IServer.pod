@@ -92,7 +92,7 @@ Run the specified command on this server in the context of this server.
 
 B<TODO: What is C<Connect::> package?>
 
-Connect to server. returns [[Irssi::Server|server]] object.
+Connect to server. returns [[Irssi::Server|iserver]] object.
 
 =head3 C<disconnect>
 

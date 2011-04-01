@@ -245,6 +245,15 @@ Some of these things are:
 
 =over 4
 
+=item hilights
+
+For a standard message, such as a PUBLIC:
+
+"message public" handled by fe-common/core/fe-messages.c
+
+
+
+
 =item Message Levels
 
 =item Abstract Replacements
