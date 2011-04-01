@@ -283,7 +283,14 @@ from some other source, such as a network socket.
 
 =head2 Getting the Response Value of a Remote Command
 
-See [[Irssi::Irc::Server::redirect_event|server#Event_Redirection]].
+Irssi supports I<event redirections>, which are a powerful mechanism for
+capturing specific server output for use in scripts.
+
+The specific functions are documented in
+ [[Irssi::Irc::Server::redirect_event|server#Event_Redirection]].
+
+A fairly long example demonstrates how you can capture data from the I<whois>
+command:
 
 ```perl
 
@@ -348,7 +355,7 @@ sub event_whois_end {
     my ($nick) = ( split / +/, $data, 3 )[1];
     Irssi::print("test_redir whois_end: $nick", MSGLEVEL_CLIENTCRAP);
 
-    return if $running == 0; # catch 318 -> 401 (nosuchnick followed by endofwhois)
+    return unless $running; # catch 318 -> 401 (nosuchnick followed by endofwhois)
     $running = 0;
 }
 
@@ -388,6 +395,13 @@ Irssi::command_bind("test_redir", \&cmd_test_redir);
 
 I<This snippet was mutilated from an original script provided by C<Bazerka> on
 #Freenode/#irssi>.
+
+B<Note:> In order to use the redirection features, the specific command must be
+registered with Irssi.  A number of common functions (listed at the bottom of
+[[Irssi::Irc::Server::redirect_register|server#Event_Redirection]]) are
+pre-registered by Irssi at startup, but otherwise you may need to use the
+C<redirect_register> method yourself.
+
 
 =head2 Getting the Response Value of a Local Command
 
