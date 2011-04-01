@@ -22,7 +22,7 @@ X<end header>
 =head2 METHODS
 
 Many of these methods take C<$server> as a first argument.  These are intended to
-be called as C<$server->method(other, args)>.  Therefore, the C<$server> argument
+be called as C<$server-E<gt>method(@args)>.  Therefore, the C<$server> argument
 will not be elaborated on in the following descriptions.
 
 =head3 Event Redirection
@@ -114,40 +114,95 @@ Invite list
 =back
 
 B<TODO: Untested, info gathered from F<src/irc/core/servers-redirect.c> and
-F<src/irc/core/servers-redirect.h>.>
+F<src/irc/core/servers-redirect.h>.> See
+[[servers-redirect.c|http://svn.irssi.org/cgi-bin/viewvc.cgi/irssi/trunk/src/irc/core/servers-redirect.c?view=markup&root=irssi]]
+for an online version.
 
 =item C<redirect_get_signal $server, $prefix, $event, $args>
 
+B<TODO>
+
+It appears C<$prefix> is typically the server (maybe network sometimes) name.
+Event is the name of the event being listened for(?) e.g. 'event 311'.
+
 =item C<redirect_peek_signal $server, $prefix, $event, $args>
+
+B<TODO> Probably quite similar to C<redirect_get_signal()>
 
 =back
 
 =head3 Netsplits
 
-=head4 netsplit_find
+=over
 
-=head4 netsplit_find_channel
+=item netsplit_find
 
-=head4 ctcp_send_reply
+=item netsplit_find_channel
 
-=head4 C<get_channels $server>
+=back
+
+=head3 Misc
+
+=item ctcp_send_reply
+
+B<TODO>
+
+=item C<get_channels $server>
 
 Returns a list of channels you are joined to on this server.
 
 =head4 C<isupport $server, $name>
 
-=head4 C<notifylist_ison_server $server, $nick>
+This method allows you to query the server to determine what features it
+supports (assuming it at least supports isupport).  C<$name> is the name of the
+parameter you wish to query.  Details on the isupport parameters can be found
+[[in the original draft
+proposal|http://www.irc.org/tech_docs/draft-brocklesby-irc-isupport-03.txt]] or
+[[a slightly easier to read version|http://www.irc.org/tech_docs/005.html]]
 
-Returns an integer result of calling 
-=head4 C<query_create>
+=item C<notifylist_ison_server $server, $nick>
 
-=head3 Raw Data
+B<TODO>
 
-=head4 C<send_raw $server, $cmd>
+=item C<query_create>
 
-=head4 C<send_raw_first $server, $cmd>
+B<TODO>
 
-=head4 C<send_raw_now $server, $cmd>
+=back
 
-=head4 C<send_raw_split $server, $cmd, $nick_arg, $max_nicks>
+=head3 Sending Raw Data
 
+=over 4
+
+=item C<send_raw $server, $cmd>
+
+Sends the command specified in C<$cmd> to C<$server>. Despite the name, it does
+not send a "raw" string, but instead truncates it to 510 bytes, and appends
+a I<CRLF> line-ending to it.  The command is not necessarily sent immediately.
+If the current time is less than one  C<cmd_queue_speed> duration since the last
+command, or if there are more than C<cmds_max_at_once> in the queue, it is queued
+for later sending.
+
+B<TODO:> What's the difference between the queue orderings in irc/core/irc.c:90?
+
+=item C<send_raw_now $server, $cmd>
+
+Sends the command C<$cmd> to C<$server>, bypassing the send queue in order to
+send it immediately.
+
+=item C<send_raw_first $server, $cmd>
+
+Sends C<$cmd> to C<$server> as fast as possible whilst maintaining flood
+protection.  It does this by inserting it at the head of the send queue, so it
+will be dispatched first.
+
+=item C<send_raw_split $server, $cmd, $nick_arg, $max_nicks>
+
+Sends C<$cmd> to C<$server>. C<$nick_arg> is an integer, as is C<$max_nicks>.
+It appears to be used for breaking long commands, or commands that may only
+act on a certain number of nicks into smaller chunks, and sending them
+individually.
+
+B<TODO:> clarify what the last 2 arguments actually do.
+
+=back
