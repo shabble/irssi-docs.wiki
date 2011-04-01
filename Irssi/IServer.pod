@@ -119,7 +119,7 @@ Sends a message to nick/channel. Values for C<$target_type> are
 
 =head3 C<netsplit_find $nick, $address>
 
-Check if nick!address is on the other side of netsplit. Netsplit records
+Check if C<nick!address> is on the other side of netsplit. Netsplit records
 are automatically removed after 30 minutes (current default).
 
 returns [[Irssi::Irc::Netsplit|netsplit]]
