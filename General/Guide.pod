@@ -585,6 +585,7 @@ available.
 
 ```perl
   my $str_cache;
+
   Irssi::settings_add_str("myscript", "my_str_var", "some default");
 
   Irssi::signal_add('setup changed', \\&reload_settings);
@@ -698,13 +699,13 @@ things will break horribly if you do. So don't.
 The bottom border of the active window, containing information about that window
 and its windowitems, as well as perhaps a clock, and activity notification bar.
 
-=item <window_inact>
+=item C<window_inact>
 
 The equivalent to C<window>, but for the inactive window if splits are being used.
 It contains less information, and is usually dulled or de-hilighted in some way
 to indicate that it is inactive.
 
-=item <topic>
+=item C<topic>
 
 The top bar of each window contains the channel topic if the window has an active
 channel windowitem, the userhost if a query, or the Irssi version string if the
