@@ -687,11 +687,11 @@ A default irssi instance contains 4 statusbars:
 
 =item C<prompt>
 
- The bottom-most line of the terminal, which contains the prompt, and the user
- input widget.
+The bottom-most line of the terminal, which contains the prompt, and the user
+input widget.
 
- B<Note:> Whilst it is possible to create multiple C<input> statusbar-items,
- things will break horribly if you do. So don't.
+B<Note:> Whilst it is possible to create multiple C<input> statusbar-items,
+things will break horribly if you do. So don't.
 
 =item C<window>
 
