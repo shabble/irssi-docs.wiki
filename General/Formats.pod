@@ -24,7 +24,7 @@ X<end header>
 
 In the following table, C<C1> indicates the bright or bold version of a character,
 dependng on your terminal configuration.  C<C2> produces the standard (dull/dark)
-characters of the specified colour, whilst C<3> manipulates the background colour.
+characters of the specified colour, whilst C<C3> manipulates the background colour.
 
 After the initial table, there are a list of special formatting codes
 such as C<%_> and C<%*>.  These behave in exactly the same way as the other colour

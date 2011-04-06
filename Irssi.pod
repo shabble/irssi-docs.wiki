@@ -454,11 +454,13 @@ $func>.
 
 =head3 Controlling Signal Propagation
 
-=head4 C<signal_emit $sig_name, @params>
+=over 4
+
+=item C<signal_emit $sig_name, @params>
 
 Send a signal of type C<$sig_name>. Up to 6 parameters can be passed in C<@params>.
 
-=head4 C<signal_continue @params>
+=item C<signal_continue @params>
 
 Propagate a currently emitted signal, but with different parameters.  This only
 needs to be called if you wish to change them, otherwise just returning from
@@ -482,21 +484,25 @@ called before the internal Irssi handlers which would usually consume it.
 
 B<Note: It should only be called from within a signal handler>
 
-=head4 C<signal_stop>
+=item C<signal_stop>
 
 Stop the signal that is currently being emitted, preventing any subsequent
 handlers for it from running.
 
-=head4 C<signal_stop_by_name $sig_name>
+=item C<signal_stop_by_name $sig_name>
 
 Stop the signal with name C<$sig_name> that is currently being emitted.  This
 may be different from the I<currently emitted signal> because one signal may
 generate another, and this function can be used to stop the parent from within a
 child handler.
 
+=back
+
 =head3 Registering New Signals
 
-=head4 C<signal_register $hashref>
+=over 4
+
+=item C<signal_register $hashref>
 
 Register parameter types for one or more signals.  C<$hashref> must map one or
 more signal names to references to arrays containing 0 to 6 type names. Some
@@ -534,6 +540,8 @@ Registration is required to access any parameters passed with the signals from
 within Perl. It is also necessary to emit signals with parameters.
 
 B<TODO: What are the complete list of recognised types?>
+
+=back
 
 =head2 Commands
 
@@ -1013,8 +1021,11 @@ or
 ```perl
     $window->printformat(MSGLEVEL_CRAP, 'format_blah', @format_data);
 ```
+=over 4
 
-=head4 C<parse_special $str, $data, $flags>
+=item C<parse_special $str, $data, $flags>
+
+=back
 
 This function takes a string in C<$str> containing [[colour
 codes|Formats#COLOURS]] and [[expandos|Formats#EXPANDOS_(SPECIAL_VARIABLES)]]
@@ -1066,7 +1077,7 @@ Scripts can fetch the value of expandos using the L<parse_special|/parse_special
 $str, $data, $flags> function, and can also register and handle rendering of
 additional ones.
 
-=head4 C<expando_create $name, $func, $update_flags>
+=over 4 C<expando_create $name, $func, $update_flags>
 
 This function creates a new expando with name C<$name>.  The expando is
 accessible from templates via C<I<$expando_name>>.
@@ -1134,26 +1145,32 @@ Expandos used in statusbars can be forced to refresh using
 L<statusbar_items_redraw|/statusbar_items_redraw $name>, even if they have no
 autorefresh signals set.
 
-=head4 C<expando_destroy $name>
+=item C<expando_destroy $name>
 
 This function removes the expando specified by C<$name>. Its handler function
 will no longer be called, and all update signal listeners are also removed.
 
 B<TODO: What is the value of a destroyed expando if used in a template/sbar?>
 
+=back
+
 =head3 Text GUI
 
-=head4 C<gui_input_get_pos>
+=over 4
+
+=item C<gui_input_get_pos>
 
 Returns the position of the cursor in the input field.
 
-=head4 C<gui_input_set $str>
+=item C<gui_input_set $str>
 
 Replaces the contents of the input field with C<$str>
 
-=head4 C<gui_input_set_pos $pos>
+=item C<gui_input_set_pos $pos>
 
 Sets the position of the cursor in the input field.
+
+=back
 
 =head4 Getting the Input Field Contents
 
@@ -1167,7 +1184,9 @@ For example:
 ```
 See L<parse_special|/parse_special $str, $data, $flags> for more detail.
 
-=head4 C<gui_printtext $x, $y, $str>
+=over 4
+
+=item C<gui_printtext $x, $y, $str>
 
 Prints C<$str> starting at the C<$x, $y> position on the current screen.
 
@@ -1177,13 +1196,17 @@ B<NB: The contents of the string will overwrite whatever is currently located at
 that screen position, but is transient, and will be replaced by the original
 content if the screen is redrawn (C</REDRAW> or C<Ctrl-L>).>
 
+=back
 
 =head3 Channels
 
-=head4 C<channel_find $channel>
+=over 4
+
+=item C<channel_find $channel>
 
 Find channel from any server. Returns an [[Irssi::Channel|channel]] object.
 
+=back
 
 =head3 Ignores
 

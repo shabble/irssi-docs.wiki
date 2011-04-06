@@ -151,7 +151,7 @@ B<TODO>
 
 Returns a list of channels you are joined to on this server.
 
-=head4 C<isupport $server, $name>
+=item C<isupport $server, $name>
 
 This method allows you to query the server to determine what features it
 supports (assuming it at least supports isupport).  C<$name> is the name of the
