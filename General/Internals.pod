@@ -233,14 +233,6 @@ Internals of parsing/colours/layering of formats/theme abstracts, defaults.
 =back
 
 
-
-
-
-
-
-
-
-
 Some of these things are:
 
 =over 4
@@ -287,4 +279,46 @@ long as they are unambigious.
 
 =item C<int combine_level(int dest, str src)>
 
+
+=back
+
+=head2 Hacking on the Perl API
+
+B<Notes:>
+
+=over 4
+
+=item create a new F<blah.xs> file in F<src/perl/blah>.
+
+Ensure that you have the following entry:
+
+```perl
+
+MODULE = Irssi::blah::YourPackage PACKAGE = Irssi::Some::Namespace
+PROTOTYPES: ENABLE
+
+```
+
+in your F<.xs> file
+
+=item Add the appropriate entry to F<src/perl/Makefile.am>
+
+Probably under C<blah_sources>.
+
+=item Edit the base F<.xs> file for your package
+
+Find the C<BOOT:> entry, and add
+
+```perl
+irssi_boot(BLAH__YourPackage);
+```
+
+=item recompile
+
+Running C<./autogen.sh> probably doesn't hurt. The configure script might
+regen all the makefiles, but it's hard to be sure.
+
+=back
+
+See an example at [[https://github.com/shabble/irssi-scripts/blob/patches/patches/binding-api.patch]]
 
