@@ -199,15 +199,16 @@ For example:
 
 Global accessors for properties of the Irssi instance as a whole.
 
+=over 4
 
-=head4 C<active_win>
+=item C<active_win>
 
 ```perl
 my $win = Irssi::active_win();
 ```
 returns the currently active [[Irssi::UI::Window|Window]]
 
-=head4 C<windows>
+=item C<windows>
 
 ```perl
 my @windows = Irssi::windows();
@@ -222,96 +223,96 @@ my $win = Irssi::windows();
 only the first (which may or may not be the one with the lowest C<refnum>)
 window is returned.
 
-=head4 C<window_find_closest $name, $level>
+=item C<window_find_closest $name, $level>
 
 Returns the [[Irssi::UI::Window|window]]
 B<TODO>
 
-=head4 C<window_find_item $name>
+=item C<window_find_item $name>
 
 Returns the [[Irssi::UI::Window|window]] containing the
 Windowitem named C<$name>.
 
-=head4 C<window_item_find $name>
+=item C<window_item_find $name>
 
 Returns the [[Irssi::Windowitem|windowitem]] named C<$name>.
 
-=head4 C<window_find_level $level>
+=item C<window_find_level $level>
 
 Returns a [[Irssi::UI::Window|window]] which has the same base level
 as C<$level>.  Empty windows (containing no windowitems) are preferred,
 followed by the active window if possible.
 
-=head4 C<window_find_name $name>
+=item C<window_find_name $name>
 
 Returns the [[Irssi::UI::Window|window]] specified by C<$name>.
 
-=head4 C<window_find_refnum $refnum>
+=item C<window_find_refnum $refnum>
 
 Returns the [[Irssi::UI::Window|window]] specified by C<$refnum>.
 
 
-=head4 C<window_refnum_next $refnum, $wrap>
+=item C<window_refnum_next $refnum, $wrap>
 
 Returns the numeric refnum for the window following
 the one specified in C<$refnum>. C<$wrap> is a boolean flag
 indicating whether to wrap at the last refnum and return the first.
 
-=head4 C<window_refnum_prev $refnum, $wrap>
+=item C<window_refnum_prev $refnum, $wrap>
 
 Returns the numeric refnum for the window directly preceeding
 the one specified in C<$refnum>. C<$wrap> acts as a flag as above.
 
-=head4 C<windows_refnum_last>
+=item C<windows_refnum_last>
 
 Returns the highest refnum in use.
 
-=head4 C<active_server>
+=item C<active_server>
 
 ```perl
 my $server = Irssi::active_server();
 ```
 returns the currently active [[Irssi::Server|Server]].
 
-=head4 C<servers>
+=item C<servers>
 
 returns a list of all [[servers|Server]].
 
-=head4 C<server_find_tag $tag>
+=item C<server_find_tag $tag>
 
 Find server with the tag C<$tag>.
 Returns an [[Irssi::Server|server]] instance.
 
-=head4 C<server_find_chatnet $chatnet>
+=item C<server_find_chatnet $chatnet>
 
 Find the first server that is in C<$chatnet>
 returns a [[Irssi::Server|server]] instance.
 
-=head4 C<reconnects>
+=item C<reconnects>
 
 returns a list of all [[server reconnections|Reconnect]].
 
-=head4 C<channels>
+=item C<channels>
 
 returns a list of all [[channels|Channel]].
 
-=head4 C<queries>
+=item C<queries>
 
 returns a list of all [[queries|Query]].
 
-=head4 C<commands>
+=item C<commands>
 
 returns a list of all [[commands|Command]].
 
-=head4 C<logs>
+=item C<logs>
 
 returns a list of all [[log files|Log]].
 
-=head4 C<ignores>
+=item C<ignores>
 
 returns a list of all [[ignores|Ignore]].
 
-=head4 C<get_gui>
+=item C<get_gui>
 
 Indicates if Irssi has been started with a GUI frontend.
 
@@ -330,24 +331,30 @@ The symbolic constants listed above can be accessed from scripts as follows:
  my $is_text = Irssi::get_gui == Irssi::IRSSI_GUI_TEXT;
 ```
 
+=back
+
 =head3 File-associated Accessors
 
-=head4 C<get_irssi_binary>
+=over 4
+
+=item C<get_irssi_binary>
 
 Returns a string containing the absolute location of the binary that this
 instance of Irssi was invoked from.
 
-=head4 C<get_irssi_config>
+=item C<get_irssi_config>
 
 Returns a string containing the absolute location of the config file that was
 specified or defaulted to when Irssi started up.  Can be modified at startup
 using the C<--config=> commandline option, or defaults to F<~/.irssi/config>.
 
-=head4 C<get_irssi_dir>
+=item C<get_irssi_dir>
 
 Returns a string containing the absolute location of the base directory that was
 specified or defaulted to when Irssi started up.  Can be modified at startup
 using the C<--home=...> commandline option, or defaults to F<~/.irssi/>.
+
+=back
 
 =head3 Signals
 
@@ -549,9 +556,9 @@ See also [[Irssi::Command|command]]
 
 =head3 Registering Commands
 
+=over 4
 
-
-=head4 C<command_bind $cmd, $func, $category>
+=item C<command_bind $cmd, $func, $category>
 
 Bind a command string C<$cmd> to call function C<$func>. C<$func> can be
 either a string or coderef. C<$category> is an optional string specifying
@@ -571,7 +578,7 @@ The L<command_parse_options|/command_parse_options $cmd, $data> function can be
 used to process options (beginning with a single dash), and will also return the
 remainder of the string to be processed as desired.
 
-=head4 C<command_runsub $cmd, $data, $server, $item>
+=item C<command_runsub $cmd, $data, $server, $item>
 
 Run subcommands for C<$cmd>. First word in C<$data> is parsed as a
 subcommand. C<$server> is the [[Irssi::Server|server]] record for the current
@@ -595,13 +602,17 @@ with:
 See the [[Guide example|Guide#Use_Subcommands_to_Group_Script_Functionality]]
 for further details.
 
-=head4 C<command_unbind $cmd, $func>
+=item C<command_unbind $cmd, $func>
 
 Unbind command C<$cmd> from function C<$func>.
 
+=back
+
 =head3 Invoking Commands
 
-=head4 C<command $string>
+=over 4
+
+=item C<command $string>
 
 Run the command specified in C<$string> in the currently active context.
 Context refers to the currently active window and server.
@@ -612,6 +623,8 @@ C<[[$server->command $string|server#command_$string]]>,
 C<[[$window->command $string|window#command_$string]]>, or
 C<[[$win_item->command $string|windowitem#command_$string]]>
 for alternative contexts.
+
+=back
 
 =head3 Parsing Command Arguments
 
@@ -1043,6 +1056,7 @@ or
 ```perl
     $window->printformat(MSGLEVEL_CRAP, 'format_blah', @format_data);
 ```
+
 =over 4
 
 =item C<parse_special $str, $data, $flags>
