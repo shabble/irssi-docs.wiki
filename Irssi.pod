@@ -615,7 +615,9 @@ for alternative contexts.
 
 =head3 Parsing Command Arguments
 
-=head4 C<command_set_options $cmd, $data>
+=over 4
+
+=item C<command_set_options $cmd, $data>
 
 Set options for command C<$cmd> to C<$data>. C<$data> is a string of
 space separated words which specify the options. Each word can be
@@ -640,7 +642,7 @@ Thus, the command may be run as C</mycmd -something value -other value rest of a
 An argument specifier with no prefix is treated as an optional boolean value,
 that is, if present, it will have a key set in the resulting parsed argument hash.
 
-=head4 C<command_parse_options $cmd, $data>
+=item C<command_parse_options $cmd, $data>
 
 Parse out options as specified by L<command_set_options|/command_set_options
 $cmd, $data> for command C<$cmd>. A string containing the input received by the
@@ -671,6 +673,9 @@ For example:
         }
     }
 ```
+
+=back
+
 =head2 Settings
 
 Settings are a way to permanently store values that your script may wish to use.
@@ -764,17 +769,21 @@ pick a smaller specifier, and use more of it.
 If a setting does not currently exist, it must first be registered with Irssi
 using one of the C<settings_add_*> functions.
 
-=head4 C<settings_add_str $section, $key, $def>
+=over 4
 
-=head4 C<settings_add_int $section, $key, $def>
+=item C<settings_add_str $section, $key, $def>
 
-=head4 C<settings_add_bool $section, $key, $def>
+=item C<settings_add_int $section, $key, $def>
 
-=head4 C<settings_add_time $section, $key, $def>
+=item C<settings_add_bool $section, $key, $def>
 
-=head4 C<settings_add_level $section, $key, $def>
+=item C<settings_add_time $section, $key, $def>
 
-=head4 C<settings_add_size $section, $key, $def>
+=item C<settings_add_level $section, $key, $def>
+
+=item C<settings_add_size $section, $key, $def>
+
+=back
 
 Each of the above functions operates in the same way, but creates a different
 data type.  For each function, C<$section> is a string describing the
@@ -790,33 +799,39 @@ the config or in-memory value if the setting has already been registered.
 
 =head3 Retrieving Settings
 
-=head4 C<settings_get_str $key>
+=over 4
 
-=head4 C<settings_get_int $key>
+=item C<settings_get_str $key>
 
-=head4 C<settings_get_bool $key>
+=item C<settings_get_int $key>
 
-=head4 C<settings_get_time $key>
+=item C<settings_get_bool $key>
 
-=head4 C<settings_get_level $key>
+=item C<settings_get_time $key>
 
-=head4 C<settings_get_size $key>
+=item C<settings_get_level $key>
+
+=item C<settings_get_size $key>
 
 These functions all return their value corresponding to C<$key>.
 
+=back
+
 =head3 Modifying Settings
 
-=head4 C<settings_set_str $key, $value>
+=over 4
 
-=head4 C<settings_set_int $key, $value>
+=item C<settings_set_str $key, $value>
 
-=head4 C<settings_set_bool $key, $value>
+=item C<settings_set_int $key, $value>
 
-=head4 C<settings_set_time $key, $value>
+=item C<settings_set_bool $key, $value>
 
-=head4 C<settings_set_level $key, $value>
+=item C<settings_set_time $key, $value>
 
-=head4 C<settings_set_size $key, $value>
+=item C<settings_set_level $key, $value>
+
+=item C<settings_set_size $key, $value>
 
 Changes the value of the setting with key C<$key> to C<$value>.
 
@@ -828,54 +843,59 @@ This can be done with:
    Irssi::signal_emit("setup changed");
 ```
 
-=head4 C<settings_remove $key>
+=item C<settings_remove $key>
 
 Remove a setting specified with C<$key>.
 
+=back
+
 =head3 IO and Process Management
 
-=head4 C<timeout_add $msecs, $func, $data>
+=over 4
+
+=item C<timeout_add $msecs, $func, $data>
 
 Call C<$func> every C<$msecs> milliseconds (1/1000th of a second) with parameter
 C<$data>. C<$msecs> must be at least 10 or an error is signaled via C<croak>.
 
 Returns a tag which can be used to stop the timeout via L</timeout_remove $tag>.
 
-=head4 C<timeout_add_once $msecs, $func, $data>
+=item C<timeout_add_once $msecs, $func, $data>
 
 Call C<$func> once after C<$msecs> milliseconds (1000 = 1 second) with parameter
 C<$data>. C<$msecs> must be at least 10 or an error is signaled via C<croak>.
 
 Returns tag which can be used to stop the timeout via L</timeout_remove $tag>.
 
-=head4 C<timeout_remove $tag>
+=item C<timeout_remove $tag>
 
 Remove timeout specified with tag C<$tag>.
 
-=head4 C<input_add $source, $condition, $func, $data>
+=item C<input_add $source, $condition, $func, $data>
 
 Call C<$func> with parameter C<$data> when specified IO happens.  C<$source> is
 the file handle that is being listened. C<$condition> can be
 C<Irssi::INPUT_READ>, C<Irssi::INPUT_WRITE> or both.  Returns tag which can be
 used to remove the listener with L</input_remove $tag>.
 
-=head4 C<input_remove $tag>
+=item C<input_remove $tag>
 
 Remove listener with C<$tag>.
 
-=head4 C<pidwait_add $pid>
+=item C<pidwait_add $pid>
 
 Adds C<$pid> to the list of processes to wait for. The pid must identify
 a child process of the irssi process. When the process terminates, a
 "pidwait" signal will be sent with the pid and the status from
 waitpid(). This is useful to avoid zombies if your script forks.
 
-=head4 C<pidwait_remove $pid>
+=item C<pidwait_remove $pid>
 
 Removes C<$pid> from the list of processes to wait for. Terminated
 processes are removed automatically, so it is usually not necessary
 to call this function.
 
+=back
 
 =head3 Message Levels
 
@@ -938,37 +958,39 @@ within scripts with the following zero-arguments functions:
 
 =item C<MSGLEVEL_LASTLOG>
 
-=back
 
-=head4 C<level2bits $level>
+=item C<level2bits $level>
 
 Level string -> number
 
-=head4 C<bits2level $bits>
+=item C<bits2level $bits>
 
 Level number -> string
 
-=head4 C<combine_level $level, $str>
+=item C<combine_level $level, $str>
 
 Combine level number to level string (C<"+level -level">).
 Return new level number.
 
+=back
 
 =head3 Themes
 
 See also [[Irssi::UI::Theme|theme]]
 
-=head4 C<themes_reload>
+=over 4
+
+=item C<themes_reload>
 
 Reloads the current theme (set with C</SET THEME>) from file.
 
 See also [[Irssi::UI::Theme|Theme#Loading_and_Testing]]
 
-=head4 C<current_theme>
+=item C<current_theme>
 
 Returns the current [[theme|theme]] object.
 
-=head4 C<theme_register $format_list_ref>
+=item C<theme_register $format_list_ref>
 
 You can have user configurable texts in scripts that work just like
 irssi's internal texts that can be changed in themes.
@@ -985,7 +1007,7 @@ details on the structure of these templates.
 B<NB: Format variable placeholders should be single-quoted or escaped to prevent
 Perl from trying to expand the C<$> variables prematurely.>
 
-=head4 Printing
+=item Printing
 
 Printing happens with one of the following functions:
 
@@ -993,15 +1015,15 @@ Printing happens with one of the following functions:
 
 =item C<printformat $level, $format, @rest>
 
-=item C<$window->printformat $level, $format, @rest>
+=item C<$window-E<gt>printformat $level, $format, @rest>
 
 See [[Irssi::UI::Window|window#printformat_$level,_$format,_@rest]]
 
-=item C<$server->printformat $target, $level, $format, @rest>
+=item C<$server-E<gt>printformat $target, $level, $format, @rest>
 
 See [[Irssi::Server|server#printformat_$level,_$format,_@rest]]
 
-=item C<$window_item->printformat $level, $format, @rest>
+=item C<$window_item-E<gt>printformat $level, $format, @rest>
 
 See [[Irssi::Windowitem|windowitem#printformat_$level,_$format,_@rest]]
 
@@ -1062,6 +1084,8 @@ B<Note:> The symbolic names of these flags are not exposed via the perl API, so
 any desired flags should be specified by the equivalent values above.  If more
 than one flag is needed, they can be added/bitwise-OR'd together.
 
+=back
+
 =head3 Expandos
 
 Expandos are special variables which can be used in format and abstract
@@ -1077,7 +1101,9 @@ Scripts can fetch the value of expandos using the L<parse_special|/parse_special
 $str, $data, $flags> function, and can also register and handle rendering of
 additional ones.
 
-=over 4 C<expando_create $name, $func, $update_flags>
+=over 4
+
+=item  C<expando_create $name, $func, $update_flags>
 
 This function creates a new expando with name C<$name>.  The expando is
 accessible from templates via C<I<$expando_name>>.
@@ -1210,67 +1236,86 @@ Find channel from any server. Returns an [[Irssi::Channel|channel]] object.
 
 =head3 Ignores
 
-=head4 C<ignore_add_rec $ignore>
+=over 4
+
+=item C<ignore_add_rec $ignore>
 
 Add ignore record.
 
-=head4 C<ignore_update_rec $ignore>
+=item C<ignore_update_rec $ignore>
 
 Update ignore record in configuration
 
-=head4 C<ignore_check $nick, $host, $channel, $text, $level>
+=item C<ignore_check $nick, $host, $channel, $text, $level>
 
 B<TODO: Document what this does>
 
+=back
 
 =head3 Logging
 
-=head4 C<log_create_rec $fname, $level>
+=over 4
+
+=item C<log_create_rec $fname, $level>
 
 Create log file. Returns [[Irssi::Log|log]]]
 
-=head4 C<log_find $fname>
+=item C<log_find $fname>
+
+=back
 
 Find log with file name. Returns [[Irssi::Log|log]]
 
 =head3 Raw Logging
 
-=head4 C<rawlog_create>
+=over 4
+
+=item C<rawlog_create>
 
 Create a new rawlog. Returns an [[Irssi::Rawlog|rawlog]] object.
 
-=head4 C<rawlog_set_size $lines>
+=item C<rawlog_set_size $lines>
+
+=back
 
 Set the default rawlog size for new rawlogs.
 
 =head3 Chat-Nets
 
-=head4 C<chatnet_find $name>
+=over 4
+
+=item C<chatnet_find $name>
 
 Find chat network with C<$name>.
+
+=back
 
 =head3 Status Bars
 
 See also [[Irssi::TextUI::Statusbaritem|statusbaritem]], and
 [[Guide/Status Bars|guide#Creating_a_new_Statusbar_Item]]
 
-=head4 C<statusbar_item_register $name, $value, $func>
+=over 4
+
+=item C<statusbar_item_register $name, $value, $func>
 
 Registers a new statusbar item with Irssi.  C<$name> is the name
 of the item, which is used to refer to it when adding it to a statusbar,
 or as a key for some of the other functions below.
 
-=head4 C<statusbar_item_unregister $name>
+=item C<statusbar_item_unregister $name>
 
 B<TODO>
 
-=head4 C<statusbar_items_redraw $name>
+=item C<statusbar_items_redraw $name>
 
 B<TODO>
 
-=head4 C<statusbars_recreate_items>
+=item C<statusbars_recreate_items>
 
 B<TODO>
+
+=back
 
 
 

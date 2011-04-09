@@ -81,30 +81,32 @@ C<UI::Window-E<gt>{}>
 
 =head3 Printing and Formatting
 
-=head4 C<print $str, [$level]>
+=over 4
+
+=item C<print $str, [$level]>
 
 Print C<$str> to this window, optionally specifying a messagelevel constant
 in C<$level>.
 
-=head4 C<format_get_text $module, $server, $target, $format_num, @rest>
+=item C<format_get_text $module, $server, $target, $format_num, @rest>
 
 B<TODO>
 
-=head4 C<gui_printtext_after $prev, $level, $str>
-
-B<TODO>
-C<$line> is [[Irssi::TextUI::Line|line]]
-
-=head4 C<last_line_insert>
-
-B<TODO>
-
-=head4 C<print_after $prev, $level, $str>
+=item C<gui_printtext_after $prev, $level, $str>
 
 B<TODO>
 C<$line> is [[Irssi::TextUI::Line|line]]
 
-=head4 C<printformat $level, $format, @rest>
+=item C<last_line_insert>
+
+B<TODO>
+
+=item C<print_after $prev, $level, $str>
+
+B<TODO>
+C<$line> is [[Irssi::TextUI::Line|line]]
+
+=item C<printformat $level, $format, @rest>
 
 Prints the format specified in C<$format> to the window at the level
 indicated by C<$level>.  The format should be a plain name, not
@@ -124,13 +126,17 @@ $win->printformat(Irssi::MSGLEVEL_CLIENTCRAP, 'test', qw/cakes are delicious/ );
 There is a (somewhat hacky) workaround if you wish to use a built-in format
 for printing. See the [[Guide|guide#Use_Existing_Formats_for_Consistency]] for details.
 
+=back
+
 =head3 Window Management
 
-=head4 C<command $str>
+=over 4
+
+=item C<command $str>
 
 Execute the string C<$str> in the context of this window.
 
-=head4 C<destroy>
+=item C<destroy>
 
 Destroys the window.
 
@@ -141,7 +147,7 @@ issue a command such as
 Irssi::command("/WINDOW $n CLOSE");
 ```
 
-=head4 C<set_active>
+=item C<set_active>
 
 Set this window active. For example:
 
@@ -152,11 +158,11 @@ my $win = Irssi::window_find_by_refnum(10);
 $win->set_active();
 ```
 
-=head4 C<set_history $name>
+=item C<set_history $name>
 
 B<TODO:> What?
 
-=head4 C<get_history_lines>
+=item C<get_history_lines>
 
 Returns an list of strings corresponding to the previously entered commands and
 text in the input widget.  If the setting C</SET window_history> is enabled,
@@ -176,7 +182,7 @@ The length of the list can be anywhere from 0 to C</SET max_command_history>
 elements. Once the maximum length is reached, items are dropped from the beginning
 (the oldest) to make way for new entries.
 
-=head4 C<change_server $server>
+=item C<change_server $server>
 
 Change the specified server context for this window.  C<$server> should be
 an [[Irssi::Server|server]] reference.
@@ -193,7 +199,7 @@ An appropriate Server instance can be retrieved using:
 
 =back
 
-=head4 C<set_refnum $refnum>
+=item C<set_refnum $refnum>
 
 Change the refnum of this window.  Note that specifying a refnum which is already
 in use will swap the current and targeted window refnums.
@@ -210,7 +216,7 @@ Creating new windows (with C</WINDOW NEW> or whatever), will always attempt
 to use the lowest free refnum.  In the example above, new windows allocated would
 be numbered I<{3, 4, 6, 7, ...}>.
 
-=head4 C<set_name $name>
+=item C<set_name $name>
 
 Set the name of the window to the string in C<$name>
 
@@ -218,54 +224,59 @@ B<Note:> The name of the window is not usually used if it has active
 windowitems.  It can be accessed via the C<$winname> expando though. See
 [[Formats#EXPANDOS_(SPECIAL_VARIABLES)]]
 
-=head4 C<set_level $level>
+=item C<set_level $level>
 
 Change server/refnum/name/history/level in window.
 
-=head4 C<activity $data_level, $hilight_color>
+=item C<activity $data_level, $hilight_color>
 
 B<TODO>
 
-=head4 C<view>
+=item C<view>
 
 Returns the [[Irssi::TextUI::TextBufferView|textbufferview]] object
 associated with this window.
 
+=back
+
 =head3 Window Item Management
 
-=head4 C<items>
+=over 4
+
+=item C<items>
 
 Returns a list of the [[Irssi::Windowitems|windowitem]] in the window.
 
-=head4 C<item_add $item, $automatic>
+=item C<item_add $item, $automatic>
 
 Adds the specified [[Irssi::Windowitem|windowitem]] to this window.
 The C<$automatic> flag indicates B<TODO:> what?
 
-=head4 C<item_remove $item>
+=item C<item_remove $item>
 
 Removes the specified [[Windowitem]] from this window.
 
-=head4 C<item_destroy $item>
+=item C<item_destroy $item>
 
 Destroys the specified [[windowitem]]
 
-=head4 C<item_prev>
+=item C<item_prev>
 
 Cycles through the [[windowitems|windowitem]] contained within this window, selecting
 the one prior to the active item.
 
-=head4 C<item_next>
+=item C<item_next>
 
 Cycles through the [[windowitems|windowitem]] contained within this window, selecting
 the one subsequent to teh active item.
 
-=head4 C<get_active_name>
+=item C<get_active_name>
 
 Return active item's name, or if none is active, the window's name
 
-=head4 C<item_find $server, $name>
+=item C<item_find $server, $name>
 
 Find window item that matches best to given arguments.
 B<Note:> C<$server>is an [[Irssi::Server|server]] object.
 
+=back
