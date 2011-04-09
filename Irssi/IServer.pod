@@ -84,7 +84,7 @@ window where the channel was joined.
 
 Returns a list of open [[queries|query]] on this server
 
-=head3 C<print $channel, $str, [$level]>
+=head3 C<print $channel, $str, $level>
 
 
 =head3 C<command $string>
