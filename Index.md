@@ -89,6 +89,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|IServer#channels]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels_join $channels, $automatic|IServer#channels_join_$channels,_$automatic]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|IServer#queries]]<br />
+<<<<<<< HEAD
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, $level|IServer#print_$channel,_$str,_$level]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|IServer#command_$string]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|IServer#Connect::connect]]<br />
