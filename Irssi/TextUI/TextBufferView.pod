@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|TextBufferView#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|TextBufferView#METHODS]]<br />
 

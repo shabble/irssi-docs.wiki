@@ -6,7 +6,6 @@
 ## [[Channel|Channel]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Channel#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Channel#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[channels_join(channels, automatic)|Channel#channels_join(channels,_automatic)]]<br />
 &nbsp;&nbsp;&nbsp;[[destroy|Channel#destroy]]<br />
 &nbsp;&nbsp;&nbsp;[[bans|Channel#bans]]<br />
 &nbsp;&nbsp;&nbsp;[[ban_get_mask $nick|Channel#ban_get_mask_$nick]]<br />
@@ -75,7 +74,36 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Subcommands to Group Script Functionality|Guide#Use_Subcommands_to_Group_Script_Functionality]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Existing Formats for Consistency|Guide#Use_Existing_Formats_for_Consistency]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Statusbar Item|Guide#Creating_a_new_Statusbar_Item]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Expando|Guide#Creating_a_new_Expando]]<br />
 &nbsp;&nbsp;&nbsp;[[THANKS|Guide#THANKS]]<br />
+## [[IIrcServer|IIrcServer]]
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IIrcServer#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|IIrcServer#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Event Redirection|IIrcServer#Event_Redirection]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Netsplits|IIrcServer#Netsplits]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Misc|IIrcServer#Misc]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sending Raw Data|IIrcServer#Sending_Raw_Data]]<br />
+## [[IServer|IServer]]
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IServer#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|IServer#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|IServer#channels]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels_join $channels, $automatic|IServer#channels_join_$channels,_$automatic]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|IServer#queries]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, [$level]|IServer#print_$channel,_$str,_[$level]]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|IServer#command_$string]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|IServer#Connect::connect]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[disconnect|IServer#disconnect]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[isnickflag $flag|IServer#isnickflag_$flag]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ischannel $data|IServer#ischannel_$data]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_nick_flags|IServer#get_nick_flags]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[send_message $target, $msg, $target_type|IServer#send_message_$target,_$msg,_$target_type]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find $nick, $address|IServer#netsplit_find_$nick,_$address]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find_channel $nick, $address, $channel|IServer#netsplit_find_channel_$nick,_$address,_$channel]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc_ctcp_message $target, $notice, $msg|IServer#dcc_ctcp_message_$target,_$notice,_$msg]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|IServer#channel_find_$channel]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|IServer#ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicks_get_same $nick|IServer#nicks_get_same_$nick]]<br />
+&nbsp;&nbsp;&nbsp;[[TODO:|IServer#TODO:]]<br />
 ## [[Ignore|Ignore]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ignore#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Ignore#METHODS]]<br />
@@ -95,6 +123,7 @@
 &nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]<br />
 &nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#Perl_Scripting_Support]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Internals#Message_Levels]]<br />
+&nbsp;&nbsp;&nbsp;[[Hacking on the Perl API|Internals#Hacking_on_the_Perl_API]]<br />
 ## [[Irc|Irc]]
 &nbsp;&nbsp;&nbsp;[[TODO|Irc#TODO]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Irc#METHODS]]<br />
@@ -105,119 +134,31 @@
 &nbsp;&nbsp;&nbsp;[[EXPORTS|Irssi#EXPORTS]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Irssi#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Accessors|Irssi#Accessors]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[active_win|Irssi#active_win]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[windows|Irssi#windows]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_find_closest $name, $level|Irssi#window_find_closest_$name,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_find_item $name|Irssi#window_find_item_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_item_find $name|Irssi#window_item_find_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_find_level $level|Irssi#window_find_level_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_find_name $name|Irssi#window_find_name_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_find_refnum $refnum|Irssi#window_find_refnum_$refnum]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_refnum_next $refnum, $wrap|Irssi#window_refnum_next_$refnum,_$wrap]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_refnum_prev $refnum, $wrap|Irssi#window_refnum_prev_$refnum,_$wrap]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[windows_refnum_last|Irssi#windows_refnum_last]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[active_server|Irssi#active_server]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[servers|Irssi#servers]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[server_find_tag $tag|Irssi#server_find_tag_$tag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[server_find_chatnet $chatnet|Irssi#server_find_chatnet_$chatnet]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[reconnects|Irssi#reconnects]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|Irssi#channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|Irssi#queries]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[commands|Irssi#commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[logs|Irssi#logs]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignores|Irssi#ignores]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_gui|Irssi#get_gui]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[File-associated Accessors|Irssi#File-associated_Accessors]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_irssi_binary|Irssi#get_irssi_binary]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_irssi_config|Irssi#get_irssi_config]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_irssi_dir|Irssi#get_irssi_dir]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Signals|Irssi#Signals]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Signals|Irssi#Handling_Signals]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Controlling Signal Propagation|Irssi#Controlling_Signal_Propagation]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[signal_emit $sig_name, @params|Irssi#signal_emit_$sig_name,_@params]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[signal_continue @params|Irssi#signal_continue_@params]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[signal_stop|Irssi#signal_stop]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[signal_stop_by_name $sig_name|Irssi#signal_stop_by_name_$sig_name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering New Signals|Irssi#Registering_New_Signals]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[signal_register $hashref|Irssi#signal_register_$hashref]]<br />
 &nbsp;&nbsp;&nbsp;[[Commands|Irssi#Commands]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering Commands|Irssi#Registering_Commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command_bind $cmd, $func, $category|Irssi#command_bind_$cmd,_$func,_$category]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command_runsub $cmd, $data, $server, $item|Irssi#command_runsub_$cmd,_$data,_$server,_$item]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command_unbind $cmd, $func|Irssi#command_unbind_$cmd,_$func]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Invoking Commands|Irssi#Invoking_Commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|Irssi#command_$string]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Parsing Command Arguments|Irssi#Parsing_Command_Arguments]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command_set_options $cmd, $data|Irssi#command_set_options_$cmd,_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command_parse_options $cmd, $data|Irssi#command_parse_options_$cmd,_$data]]<br />
+&nbsp;&nbsp;&nbsp;[[Settings|Irssi#Settings]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating New Settings|Irssi#Creating_New_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_str $section, $key, $def|Irssi#settings_add_str_$section,_$key,_$def]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_int $section, $key, $def|Irssi#settings_add_int_$section,_$key,_$def]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_bool $section, $key, $def|Irssi#settings_add_bool_$section,_$key,_$def]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_time $section, $key, $def|Irssi#settings_add_time_$section,_$key,_$def]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_level $section, $key, $def|Irssi#settings_add_level_$section,_$key,_$def]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_add_size $section, $key, $def|Irssi#settings_add_size_$section,_$key,_$def]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Retrieving Settings|Irssi#Retrieving_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_str $key|Irssi#settings_get_str_$key]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_int $key|Irssi#settings_get_int_$key]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_bool $key|Irssi#settings_get_bool_$key]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_time $key|Irssi#settings_get_time_$key]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_level $key|Irssi#settings_get_level_$key]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_get_size $key|Irssi#settings_get_size_$key]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Modifying Settings|Irssi#Modifying_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_str $key, $value|Irssi#settings_set_str_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_int $key, $value|Irssi#settings_set_int_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_bool $key, $value|Irssi#settings_set_bool_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_time $key, $value|Irssi#settings_set_time_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_level $key, $value|Irssi#settings_set_level_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_set_size $key, $value|Irssi#settings_set_size_$key,_$value]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings_remove $key|Irssi#settings_remove_$key]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[IO and Process Management|Irssi#IO_and_Process_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[timeout_add $msecs, $func, $data|Irssi#timeout_add_$msecs,_$func,_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[timeout_add_once $msecs, $func, $data|Irssi#timeout_add_once_$msecs,_$func,_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[timeout_remove $tag|Irssi#timeout_remove_$tag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[input_add $source, $condition, $func, $data|Irssi#input_add_$source,_$condition,_$func,_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[input_remove $tag|Irssi#input_remove_$tag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[pidwait_add $pid|Irssi#pidwait_add_$pid]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[pidwait_remove $pid|Irssi#pidwait_remove_$pid]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Irssi#Message_Levels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[level2bits $level|Irssi#level2bits_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[bits2level $bits|Irssi#bits2level_$bits]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[combine_level $level, $str|Irssi#combine_level_$level,_$str]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Themes|Irssi#Themes]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[themes_reload|Irssi#themes_reload]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[current_theme|Irssi#current_theme]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[theme_register $format_list_ref|Irssi#theme_register_$format_list_ref]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Printing|Irssi#Printing]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[parse_special $str, $data, $flags|Irssi#parse_special_$str,_$data,_$flags]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Expandos|Irssi#Expandos]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[expando_create $name, $func, $update_flags|Irssi#expando_create_$name,_$func,_$update_flags]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[expando_destroy $name|Irssi#expando_destroy_$name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Text GUI|Irssi#Text_GUI]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui_input_get_pos|Irssi#gui_input_get_pos]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui_input_set $str|Irssi#gui_input_set_$str]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui_input_set_pos $pos|Irssi#gui_input_set_pos_$pos]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Input Field Contents|Irssi#Getting_the_Input_Field_Contents]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui_printtext $x, $y, $str|Irssi#gui_printtext_$x,_$y,_$str]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Channels|Irssi#Channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|Irssi#channel_find_$channel]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Ignores|Irssi#Ignores]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_add_rec $ignore|Irssi#ignore_add_rec_$ignore]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_update_rec $ignore|Irssi#ignore_update_rec_$ignore]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|Irssi#ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Logging|Irssi#Logging]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[log_create_rec $fname, $level|Irssi#log_create_rec_$fname,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[log_find $fname|Irssi#log_find_$fname]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Raw Logging|Irssi#Raw_Logging]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[rawlog_create|Irssi#rawlog_create]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[rawlog_set_size $lines|Irssi#rawlog_set_size_$lines]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Chat-Nets|Irssi#Chat-Nets]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chatnet_find $name|Irssi#chatnet_find_$name]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Status Bars|Irssi#Status_Bars]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbar_item_register $name, $value, $func|Irssi#statusbar_item_register_$name,_$value,_$func]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbar_item_unregister $name|Irssi#statusbar_item_unregister_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbar_items_redraw $name|Irssi#statusbar_items_redraw_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[statusbars_recreate_items|Irssi#statusbars_recreate_items]]<br />
 ## [[Line|Line]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Line#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Line#METHODS]]<br />
@@ -276,29 +217,6 @@
 ## [[Reconnect|Reconnect]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Reconnect#ATTRIBUTES]]<br />
 ## [[Script|Script]]
-## [[Server|Server]]
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Server#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Server#METHODS]]<br />
-## [[Server|Server]]
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Server#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Server#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|Server#channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|Server#queries]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, [$level]|Server#print_$channel,_$str,_[$level]]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|Server#command_$string]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|Server#Connect::connect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[disconnect|Server#disconnect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[isnickflag $flag|Server#isnickflag_$flag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ischannel $data|Server#ischannel_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_nick_flags|Server#get_nick_flags]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[send_message $target, $msg, $target_type|Server#send_message_$target,_$msg,_$target_type]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find $nick, $address|Server#netsplit_find_$nick,_$address]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find_channel $nick, $address, $channel|Server#netsplit_find_channel_$nick,_$address,_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc_ctcp_message $target, $notice, $msg|Server#dcc_ctcp_message_$target,_$notice,_$msg]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|Server#channel_find_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|Server#ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicks_get_same $nick|Server#nicks_get_same_$nick]]<br />
-&nbsp;&nbsp;&nbsp;[[TODO:|Server#TODO:]]<br />
 ## [[Server|Server]]
 ## [[Signals|Signals]]
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
@@ -385,33 +303,8 @@
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Window#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Window#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Printing and Formatting|Window#Printing_and_Formatting]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $str, [$level]|Window#print_$str,_[$level]]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[format_get_text $module, $server, $target, $format_num, @rest|Window#format_get_text_$module,_$server,_$target,_$format_num,_@rest]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui_printtext_after $prev, $level, $str|Window#gui_printtext_after_$prev,_$level,_$str]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[last_line_insert|Window#last_line_insert]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print_after $prev, $level, $str|Window#print_after_$prev,_$level,_$str]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[printformat $level, $format, @rest|Window#printformat_$level,_$format,_@rest]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Management|Window#Window_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $cmd|Window#command_$cmd]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[destroy|Window#destroy]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_active|Window#set_active]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_history $name|Window#set_history_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_history_lines|Window#get_history_lines]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[change_server $server|Window#change_server_$server]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_refnum $refnum|Window#set_refnum_$refnum]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_name $name|Window#set_name_$name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_level $level|Window#set_level_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[activity $data_level, $hilight_color|Window#activity_$data_level,_$hilight_color]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[view|Window#view]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Item Management|Window#Window_Item_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[items|Window#items]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_add $item, $automatic|Window#item_add_$item,_$automatic]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_remove $item|Window#item_remove_$item]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_destroy $item|Window#item_destroy_$item]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_prev|Window#item_prev]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_next|Window#item_next]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_active_name|Window#get_active_name]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[item_find $server, $name|Window#item_find_$server,_$name]]<br />
 ## [[Windowitem|Windowitem]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Windowitem#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Windowitem#METHODS]]<br />

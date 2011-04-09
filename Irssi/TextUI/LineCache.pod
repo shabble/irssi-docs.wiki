@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineCache#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|LineCache#METHODS]]<br />
 

@@ -8,8 +8,14 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Server#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Server#METHODS]]<br />
+<hr />
+
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IIrcServer#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|IIrcServer#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Event Redirection|IIrcServer#Event_Redirection]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Netsplits|IIrcServer#Netsplits]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Misc|IIrcServer#Misc]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sending Raw Data|IIrcServer#Sending_Raw_Data]]<br />
 
 
 =end html

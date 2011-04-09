@@ -4,9 +4,9 @@ X<begin header>
 
 =begin html
 
-<big>
+ <small>[[home]] | </small>
 
-<div>
+<hr />
 
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Guide#DESCRIPTION]]<br />
 &nbsp;&nbsp;&nbsp;[[LOADING AND UNLOADING SCRIPTS|Guide#LOADING_AND_UNLOADING_SCRIPTS]]<br />
@@ -36,9 +36,8 @@ X<begin header>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Subcommands to Group Script Functionality|Guide#Use_Subcommands_to_Group_Script_Functionality]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Existing Formats for Consistency|Guide#Use_Existing_Formats_for_Consistency]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Statusbar Item|Guide#Creating_a_new_Statusbar_Item]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Expando|Guide#Creating_a_new_Expando]]<br />
 &nbsp;&nbsp;&nbsp;[[THANKS|Guide#THANKS]]<br />
-
-</big>
 
 
 =end html

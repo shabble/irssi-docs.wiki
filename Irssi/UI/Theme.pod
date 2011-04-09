@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[format_expand $theme, $format, $flags|Theme#format_expand_$theme,_$format,_$flags]]<br />
 &nbsp;&nbsp;&nbsp;[[get_format $theme, $module, $tag|Theme#get_format_$theme,_$module,_$tag]]<br />
 &nbsp;&nbsp;&nbsp;[[Loading and Testing|Theme#Loading_and_Testing]]<br />

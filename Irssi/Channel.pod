@@ -8,9 +8,10 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Channel#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Channel#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[channels_join(channels, automatic)|Channel#channels_join(channels,_automatic)]]<br />
 &nbsp;&nbsp;&nbsp;[[destroy|Channel#destroy]]<br />
 &nbsp;&nbsp;&nbsp;[[bans|Channel#bans]]<br />
 &nbsp;&nbsp;&nbsp;[[ban_get_mask $nick|Channel#ban_get_mask_$nick]]<br />

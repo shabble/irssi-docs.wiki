@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | </small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
 &nbsp;&nbsp;&nbsp;[[USING SIGNALS|Signals#USING_SIGNALS]]<br />
 &nbsp;&nbsp;&nbsp;[[SIGNAL DEFINITIONS|Signals#SIGNAL_DEFINITIONS]]<br />

@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Windowitem#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Windowitem#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $str, $level|Windowitem#print_$str,_$level]]<br />

@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#ATTRIBUTES]]<br />
 
 

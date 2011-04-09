@@ -8,6 +8,8 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
+<hr />
+
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ban#ATTRIBUTES]]<br />
 &nbsp;&nbsp;&nbsp;[[METHODS|Ban#METHODS]]<br />
 

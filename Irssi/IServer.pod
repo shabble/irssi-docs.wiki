@@ -8,25 +8,28 @@ X<begin header>
 
  <small>[[home]] | [[Irssi]]</small>
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Server#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Server#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|Server#channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|Server#queries]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, [$level]|Server#print_$channel,_$str,_[$level]]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|Server#command_$string]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|Server#Connect::connect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[disconnect|Server#disconnect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[isnickflag $flag|Server#isnickflag_$flag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ischannel $data|Server#ischannel_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_nick_flags|Server#get_nick_flags]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[send_message $target, $msg, $target_type|Server#send_message_$target,_$msg,_$target_type]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find $nick, $address|Server#netsplit_find_$nick,_$address]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find_channel $nick, $address, $channel|Server#netsplit_find_channel_$nick,_$address,_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc_ctcp_message $target, $notice, $msg|Server#dcc_ctcp_message_$target,_$notice,_$msg]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|Server#channel_find_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|Server#ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicks_get_same $nick|Server#nicks_get_same_$nick]]<br />
-&nbsp;&nbsp;&nbsp;[[TODO:|Server#TODO:]]<br />
+<hr />
+
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IServer#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|IServer#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|IServer#channels]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels_join $channels, $automatic|IServer#channels_join_$channels,_$automatic]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|IServer#queries]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, [$level]|IServer#print_$channel,_$str,_[$level]]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|IServer#command_$string]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|IServer#Connect::connect]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[disconnect|IServer#disconnect]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[isnickflag $flag|IServer#isnickflag_$flag]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ischannel $data|IServer#ischannel_$data]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_nick_flags|IServer#get_nick_flags]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[send_message $target, $msg, $target_type|IServer#send_message_$target,_$msg,_$target_type]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find $nick, $address|IServer#netsplit_find_$nick,_$address]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find_channel $nick, $address, $channel|IServer#netsplit_find_channel_$nick,_$address,_$channel]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc_ctcp_message $target, $notice, $msg|IServer#dcc_ctcp_message_$target,_$notice,_$msg]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|IServer#channel_find_$channel]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|IServer#ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicks_get_same $nick|IServer#nicks_get_same_$nick]]<br />
+&nbsp;&nbsp;&nbsp;[[TODO:|IServer#TODO:]]<br />
 
 
 =end html
