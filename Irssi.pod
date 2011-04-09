@@ -780,7 +780,7 @@ pick a smaller specifier, and use more of it.
 =head3 Creating New Settings
 
 If a setting does not currently exist, it must first be registered with Irssi
-using one of the C<settings_add_*> functions.
+using one of the following C<settings_add_*> functions.
 
 =over 4
 
@@ -806,9 +806,10 @@ be a single string, and typically multiple words are separated by underscores.
 The final parameter, C<$def>, is the default value of this setting.  It should
 correspond to the type of the setting being created.
 
-In theory, a setting only needs to be added once and C</save>d to the config
-file.  In practice, calling C<settings_add_*> multiple times will not override
-the config or in-memory value if the setting has already been registered.
+The first ever time a setting is added, it is stored in the configuration file
+(at least, following a C</SAVE> or autosave.  Thereafter, additional calls to
+these functions will not alter the saved or user-set values, so they can
+be placed in initialisation code without worry.
 
 =head3 Retrieving Settings
 
@@ -848,13 +849,19 @@ These functions all return their value corresponding to C<$key>.
 
 Changes the value of the setting with key C<$key> to C<$value>.
 
-B<If you change the settings of another module/script with one of these, you
-must emit a C<"setup changed"> signal afterwards.>
+B<NOTE:> If you change the settings of another module/script with one of these, you
+must emit a C<"setup changed"> signal afterwards.
 
 This can be done with:
+
 ```perl
    Irssi::signal_emit("setup changed");
 ```
+
+Unfortunately, the C<"setup changed"> signal takes something of a shotgun approach
+to notification.  Every script that manages its own settings, as well as a large
+number of internal functions will be run whenever the signal is emitted.  It
+is therefore wise to try to keep calls to it to a minimum.
 
 =item C<settings_remove $key>
 
@@ -1048,11 +1055,14 @@ arguments, starting at C<$0>.
 B<TODO: What does plain old printformat use as a destination?>
 
 For example:
+
 ```perl
     $channel->printformat(MSGLEVEL_CRAP, 'format2',
                           'nick', $channel->{name});
 ```
+
 or
+
 ```perl
     $window->printformat(MSGLEVEL_CRAP, 'format_blah', @format_data);
 ```
@@ -1072,6 +1082,7 @@ C<$data> is a space-separated string which is used to expand any positional
 variables in the C<$str> string.
 
 For example:
+
 ```perl
 my $str = '$0: commandchars are: $K. The rest of your arguments are %_$1-%_';
 print Irssi::parse_special($str, "first second third dotdotdot", 0);
@@ -1126,6 +1137,7 @@ C<$func> is a CODEREF which is called by Irssi internally when the expando
 should be updated.
 
 A simple handler function would look something like:
+
 ```perl
     sub handle_my_expando {
         my ($server, $win_item) = @_;
@@ -1169,6 +1181,7 @@ Never update the value of this expando. It is calculated once and never altered.
 =back
 
 For example:
+
 ```perl
     Irssi::expando_create 'my_expando', \&handle_my_expando,
                         { 'message part' => 'none' };
@@ -1219,9 +1232,11 @@ are for the others above, but it can be determined using the C<$L> expando
 documented in [[Formats|formats]].
 
 For example:
+
 ```perl
     my $gui_input_contents = Irssi::parse_special '$L', undef, 0;
 ```
+
 See L<parse_special|/parse_special $str, $data, $flags> for more detail.
 
 =over 4
