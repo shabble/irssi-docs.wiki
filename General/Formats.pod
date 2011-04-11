@@ -71,7 +71,7 @@ Irssi's colors that you can use in text formats, hilights, etc:
 
 
 Some terminals do no support all of these attributes, and it may necessary to
-troubleshooter your terminal for those kinds of problems before blaming irssi.
+troubleshoot your terminal for those kinds of problems before blaming irssi.
 
 =head2 VARIABLE SYNTAX
 
