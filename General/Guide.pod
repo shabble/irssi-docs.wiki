@@ -78,6 +78,11 @@ I<This tip was provided by C<Rhonda> on Freenode/#irssi>.
 Of course, you could just rename your symlinks to ensure your scripts load in
 lexicographical order.  But some might consider that cheating.
 
+B<Note:> The F<~/.irssi/startup> file runs I<before> any scripts in the
+F<scripts/autorun/> directory are loaded.  So if you want to run commands
+provided by a script in your startup file, you need to load them from there,
+before the actual command.
+
 =head3 Testing
 
 The C<SCRIPT EXEC> command allows you to test various simple ideas straight from
@@ -98,7 +103,7 @@ One useful trick is to define an alias such as:
 
 and
 
-    /Alias SEPp SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
+    /ALIAS SEP SCRIPT EXEC -permanent use Irssi (@Irssi::EXPORT_OK)\; $0-
 
 These allow you to quickly prototype ideas, such as:
 
