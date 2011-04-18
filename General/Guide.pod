@@ -419,6 +419,45 @@ what you're expecting?
 
 Can this be generalised at all?
 
+```perl
+
+use strict;
+use warnings;
+
+use Irssi;
+
+my $buffer = '';
+
+Irssi::command_bind 'showbuf', \&cmd_showbuf;
+
+sub do_capture {
+    my $cmd = shift;
+    Irssi::signal_add_first 'print text', 'sig_print_text';
+    Irssi::command $cmd;
+    Irssi::signal_remove 'print text', 'sig_print_text';
+}
+
+sub cmd_showbuf {
+    my ($args, $server, $win_item) = @_;
+    my $win = $win_item ? $win_item->window : Irssi::active_win;
+
+
+    do_capture();
+
+    $win->print("buffer is: $buffer");
+    $buffer = '';
+}
+
+sub sig_print_text {
+    my ($text_dest, $str, $stripped_str) = @_;
+
+    $buffer .= $stripped_str;
+    Irssi::signal_stop;
+}
+```
+
+I<This snippet was condensed from [[[F<grep.pl>|http://scripts.irssi.org/scripts/grep.pl]]]>
+
 =head2 Sharing Code Between Scripts
 
 There are 2 main ways for scripts to communicate, either via emitting and
