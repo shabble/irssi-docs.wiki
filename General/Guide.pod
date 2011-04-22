@@ -409,15 +409,14 @@ C<redirect_register> method yourself.
 
 =head2 Getting the Response Value of a Local Command
 
-B<TODO: Arggggggh>
+There is no simple way to achieve this.  The actual data backing most common
+commands may be extractable through standard API calls, but there are still
+quite a large number of exceptions.
 
-There is no simple way to achieve this.  The data backing most common activities
-can be extracted through other API calls, but there are some exceptions.
-
-Maybe, look up the format, intercept gui print text, try to match it against
-what you're expecting?
-
-Can this be generalised at all?
+The following snippet demonstrates one way to call a command, and capture the
+printed output into a variable.  This may suffice for some purposes, but
+due to the configurability of themes and formats, parsing it consistently
+across clients may prove tricky.
 
 ```perl
 
@@ -457,6 +456,10 @@ sub sig_print_text {
 ```
 
 I<This snippet was condensed from [[[F<grep.pl>|http://scripts.irssi.org/scripts/grep.pl]]]>
+
+In theory, it might be possible to look up the expected formats for the data
+in question, and use those as a more reliable template for parsing, but this
+is significantly nontrivial.
 
 =head2 Sharing Code Between Scripts
 
