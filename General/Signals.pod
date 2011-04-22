@@ -82,7 +82,7 @@ Irssi.
 
 See L<Irssi/"Signals">
 
-=begin irssi_signal_types
+    =begin irssi_signal_types
 
 =head2 SIGNAL TYPES
 
@@ -159,9 +159,9 @@ See L<Irssi/"Signals">
 
 =back
 
-END OF SIGNAL TYPES
+   END OF SIGNAL TYPES
 
-=end irssi_signal_types
+   =end irssi_signal_types
 
 =head2 SIGNAL DEFINITIONS
 
