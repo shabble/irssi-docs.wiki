@@ -86,76 +86,76 @@ See L<Irssi/"Signals">
 
 =head2 SIGNAL TYPES
 
-=over
+=over 4
 
-=item C<GList \* of ([^,]*)> C<glistptr_$1>
+=item * C<GList \* of ([^,]*)> C<glistptr_$1>
 
-=item C<GSList \* of (\w+)s> C<gslist_$1>
+=item * C<GSList \* of (\w+)s> C<gslist_$1>
 
-=item C<char \*> C<string>
+=item * C<char \*> C<string>
 
-=item C<ulong \*> C<ulongptr>
+=item * C<ulong \*> C<ulongptr>
 
-=item C<int \*> C<intptr>
+=item * C<int \*> C<intptr>
 
-=item C<int> C<int>
-
-
-
-=item C<CHATNET_REC> C<iobject>
-
-=item C<SERVER_REC> C<iobject>
-
-=item C<RECONNECT_REC> C<iobject>
-
-=item C<CHANNEL_REC> C<iobject>
-
-=item C<QUERY_REC> C<iobject>
-
-=item C<COMMAND_REC> C<iobject>
-
-=item C<NICK_REC> C<iobject>
-
-=item C<LOG_REC> C<Irssi::Log>
-
-=item C<RAWLOG_REC> C<Irssi::Rawlog>
-
-=item C<IGNORE_REC> C<Irssi::Ignore>
-
-=item C<MODULE_REC> C<Irssi::Module>
+=item * C<int> C<int>
 
 
-=item C<BAN_REC> C<Irssi::Irc::Ban>
 
-=item C<NETSPLIT_REC> C<Irssi::Irc::Netsplit>
+=item * C<CHATNET_REC> C<iobject>
 
-=item C<NETSPLIT_SERVER__REC> C<Irssi::Irc::Netsplitserver>
+=item * C<SERVER_REC> C<iobject>
+
+=item * C<RECONNECT_REC> C<iobject>
+
+=item * C<CHANNEL_REC> C<iobject>
+
+=item * C<QUERY_REC> C<iobject>
+
+=item * C<COMMAND_REC> C<iobject>
+
+=item * C<NICK_REC> C<iobject>
+
+=item * C<LOG_REC> C<Irssi::Log>
+
+=item * C<RAWLOG_REC> C<Irssi::Rawlog>
+
+=item * C<IGNORE_REC> C<Irssi::Ignore>
+
+=item * C<MODULE_REC> C<Irssi::Module>
 
 
-=item C<DCC_REC> C<siobject>
+=item * C<BAN_REC> C<Irssi::Irc::Ban>
 
-=item C<AUTOIGNORE_REC> C<Irssi::Irc::Autoignore>
+=item * C<NETSPLIT_REC> C<Irssi::Irc::Netsplit>
 
-=item C<AUTOIGNORE_REC> C<Irssi::Irc::Autoignore>
-
-=item C<NOTIFYLIST_REC> C<Irssi::Irc::Notifylist>
-
-=item C<CLIENT_REC> C<Irssi::Irc::Client>
+=item * C<NETSPLIT_SERVER__REC> C<Irssi::Irc::Netsplitserver>
 
 
-=item C<THEME_REC> C<Irssi::UI::Theme>
+=item * C<DCC_REC> C<siobject>
 
-=item C<KEYINFO_REC> C<Irssi::UI::Keyinfo>
+=item * C<AUTOIGNORE_REC> C<Irssi::Irc::Autoignore>
 
-=item C<PROCESS_REC> C<Irssi::UI::Process>
+=item * C<AUTOIGNORE_REC> C<Irssi::Irc::Autoignore>
 
-=item C<TEXT_DEST_REC> C<Irssi::UI::TextDest>
+=item * C<NOTIFYLIST_REC> C<Irssi::Irc::Notifylist>
 
-=item C<WINDOW_REC> C<Irssi::UI::Window>
+=item * C<CLIENT_REC> C<Irssi::Irc::Client>
 
-=item C<WI_ITEM_REC> C<iobject>
 
-=item C<PERL_SCRIPT_REC> C<Irssi::Script>
+=item * C<THEME_REC> C<Irssi::UI::Theme>
+
+=item * C<KEYINFO_REC> C<Irssi::UI::Keyinfo>
+
+=item * C<PROCESS_REC> C<Irssi::UI::Process>
+
+=item * C<TEXT_DEST_REC> C<Irssi::UI::TextDest>
+
+=item * C<WINDOW_REC> C<Irssi::UI::Window>
+
+=item * C<WI_ITEM_REC> C<iobject>
+
+=item * C<PERL_SCRIPT_REC> C<Irssi::Script>
 
 =back
 
