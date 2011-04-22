@@ -1,4 +1,4 @@
-__END__
+=pod
 
 =head1 Irssi::Channel
 
@@ -68,9 +68,23 @@ Destroy the channel object.
 
 Return a list of bans in channel.
 
-=head2 C<ban_get_mask $nick>
+=head2 C<ban_get_mask $nick, $ban_type>
 
 Get ban mask for C<$nick>.
+
+C<$ban_type> is an integer bitmask, taking one of the following values:
+
+=over 4
+
+=item * C<Irssi::Irc::MASK_NICK   0x01>
+
+=item * C<Irssi::Irc::MASK_USER   0x02>
+
+=item * C<Irssi::Irc::MASK_HOST   0x04>
+
+=item * C<Irssi::Irc::MASK_DOMAIN 0x08>
+
+=back
 
 =head2 C<banlist_add $ban, $nick, $time>
 
@@ -99,4 +113,6 @@ Find nick matching C<$mask> from nicklist, wildcards allowed. Returns
 
 =head2 C<nicks>
 
-Return a list of all nicks in channel.
+Return a list of all [[nicks|nick]] in the specified channel.
+
+=cut
