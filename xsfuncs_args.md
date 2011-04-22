@@ -4,9 +4,11 @@ These have been extracted automatically from the Irssi source via [a script](htt
 and may not be 100% accurate or useful.  In most cases, useful ones have been
 documented elsewhere on this wiki, try starting at [[here|Irssi]].
 
-Functions marked with a C<*> (specifically the `*::(de)init()` funcions) prefix
+Functions marked with a `*` prefix, especially the `*::(de)?init` funcions,
 are unlikely to be of any use in normal scripting, and will probably remain
-undocumented.
+undocumented.  Calling the from within in a script is likely to lead to at
+best undefined behaviour, and at worst, segfaults and potential data corruption.
+
 
 ```perl
     Irssi::Channel::destroy(Irssi::Channel $channel)
@@ -42,6 +44,7 @@ undocumented.
     Irssi::Irc::Channel::banlist_add(Irssi::Irc::Channel $channel, string $ban,
     string $nick, time_t $time)
     
+
     Irssi::Irc::Channel::banlist_remove(Irssi::Irc::Channel $channel, string
     $ban, string $nick)
     
