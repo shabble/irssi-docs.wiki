@@ -513,33 +513,62 @@ Because scripts exist in a well-defined namespace of C<Irssi::Script::SOMEPACKAG
 it is possible to manipulate the perl symbol table to call functions directly on them,
 assuming they are loaded.
 
-Because the following code depends on I<symbolic references>, it is necessary to
-tell Perl to allow them, despite normally being prohibited by C<use strict>.
-The C<no strict 'refs';> line takes care of this, and reenables them at the end
-of the snippet.
-
-B<TODO:> Change this to use the newer symbol table lookup, rather than C<defined()>.
+Assuming the script C<Irssi::Script::NAME> is loaded, and does indeed possess a
+C<func> function, the following code can be used to call it.
 
 ```perl
-    no strict 'refs';
-    if (defined %{ 'Irssi::Script::SOMEPACKAGE::' }) {
-        if (defined &{'Irssi::Script::SOMEPACKAGE::SOME_FUNC'} ) {
-            (&{'Irssi::Script::SOMEPAKAGE::SOME_FUNC'}(@args));
-        } else {
-            print("Err: can't find Irssi::Script::SOMEPACKAGE::SOME_FUNC");
-        }
-      }
-    use strict 'refs';
+
+use Symbol qw/qualify_to_ref/;
+
+my $script_package = "Irssi::Script::NAME";
+my $function_name = "func";
+my @args = ('a' .. 'z');
+*{qualify_to_ref($function_name, $script_package)}{CODE}->(@args);
+
 ```
 
-Here, C<SOMEPACKAGE> is the name of the script package which contains the
-function you want to call, and C<SOME_FUNC> is the name of the function within
-it you wish to call.  The first 2 C<defined(..)> lines take care of ensuring
-that the package and function exist, and generate an error otherwise. Other
-error handling is possible, including executing a C</SCRIPT LOAD> to load the
-necessary script and retry, but is not shown here.
+See L<Symbol> for further details.
 
-I<This snippet was provided by C<Bazerka> on Freenode/#irssi>.
+An alternative, and most likely better approach, is to use the C<can>
+method provided by the C<UNIVERSAL> base class, in the following manner:
+
+``perl
+
+sub call_other_script {
+    my ($script_package, $function_name, @args) = @_;
+    $script_package->can($function_name)->(@args);
+
+   # Additional safety can be achieved checking the reference is valid
+
+   my $coderef = $script_package->can($function_name);
+   if (defined $coderef and ref $coderef eq 'CODE') {
+       $coderef->(@args);
+   } else {
+      # The function does not exist
+   }
+
+```
+
+I<C<UNIVERSAL-E<gt>can()-E<g>()> was sugested by LeoNerd on Freenode/#perl>.
+
+Additional documentation is available at L<http://perldoc.perl.org/UNIVERSAL.html>.
+
+In both cases, there may be some situations under which the function call could
+fail (for example, the target script being unloaded at exactly the same time the
+call is made.  For that reason, it would be sensible to guard each call like:
+
+```perl
+my $result =
+eval {
+    call_other_script($pkg, $func, @args);
+};
+
+if ($@) {
+    # some error has occurred, and $result will be unreliable.
+    ....
+}
+
+``
 
 =head2 If In Doubt, Dump!
 
