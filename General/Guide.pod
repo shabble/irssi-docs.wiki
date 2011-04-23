@@ -532,7 +532,7 @@ See L<Symbol> for further details.
 An alternative, and most likely better approach, is to use the C<can>
 method provided by the C<UNIVERSAL> base class, in the following manner:
 
-``perl
+```perl
 
 sub call_other_script {
     my ($script_package, $function_name, @args) = @_;
@@ -568,7 +568,7 @@ if ($@) {
     ....
 }
 
-``
+```
 
 =head2 If In Doubt, Dump!
 
