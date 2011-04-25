@@ -351,7 +351,7 @@ Multiple signal handlers can be added at once by passing a hashref of
 C<$signal =E<gt> $function> pairs. For example:
 
 ```perl
-    Irssi::signal_add( { 'sig a' => \&do_a, 'sig b' => \&do_b, ... } );
+    Irssi::signal_add( { 'sig a' => \\&do_a, 'sig b' => \\&do_b, ... } );
 ```
 
 =item C<signal_add_first $sig_name, $func>
@@ -1097,7 +1097,7 @@ Never update the value of this expando. It is calculated once and never altered.
 For example:
 
 ```perl
-    Irssi::expando_create 'my_expando', \&handle_my_expando,
+    Irssi::expando_create 'my_expando', \\&handle_my_expando,
                         { 'message part' => 'none' };
 ```
 
