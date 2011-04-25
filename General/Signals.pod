@@ -2654,6 +2654,10 @@ Arrow keys send usual meta-stuff (C<\e[I<ABCD>>).
 B<Note:> Under some conditions (App-keyboard mode), arrow keys can send
 C<\e[OA .. D> instead.
 
+A script for testing key code output interactively can be found at
+
+=for html [[key_test.pl|https://github.com/shabble/irssi-scripts/raw/master/feature-tests/key_test.pl]]<img src="/shabble/irssi-docs/wiki/img/code.png" />
+
 =back
 
 =for html <br />
