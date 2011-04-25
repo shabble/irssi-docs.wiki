@@ -178,11 +178,20 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 =item * C<gui exit>
 
+Arguments:
+
+=for html <br />
+
 =over
 
 =item * I<None>
 
 =back
+
+Emitted as the last operation of the C</QUIT> command, and also by the
+C</UPGRADE> command.
+
+=for html <br />
 
 =item * C<gui dialog>
 
@@ -198,6 +207,8 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 Arguments:
 
+=for html <br />
+
 =over
 
 =item * string C<$command>,
@@ -210,11 +221,13 @@ Arguments:
 
 Emitted when a command is entered via the GUI, or by scripts via L<Irssi::command>.
 
+=for html <br />
+
 =back
 
 =head3 F<chat-protocols.c>
 
-B<TODO: What are CHAT_PROTOCOL_REC types?>
+B<TODO: What are CHAT_PROTOCOL_REC types?> -- defined in F<core/chat-protocols.c>
 
 =over 4
 
@@ -324,7 +337,7 @@ Arguments:
 
 I<Notes:> Emitted by C<default command> at the end of the signal chain.
 
-C<$err is an enum stored in F<core/commands.h>. Reproduced here:
+C<$err> is an enum stored in F<core/commands.h>. Reproduced here:
 
     CMDERR_OPTION_UNKNOWN     = -3, /* unknown -option */
     CMDERR_OPTION_AMBIGUOUS   = -2, /* ambiguous -option */
@@ -346,9 +359,12 @@ C<$err is an enum stored in F<core/commands.h>. Reproduced here:
     CMDERR_EVAL_MAX_RECURSE,  = 12  /* eval hit recursion limit */
     CMDERR_PROGRAM_NOT_FOUND  = 13  /* program not found */
 
+
 =item * C<"send command">
 
 Arguments:
+
+=for html <br />
 
 =over
 
@@ -364,7 +380,9 @@ Emitted when a line is submitted from the input field which begins with one
 of the characters in C</SET cmdchars>.
 
 It is emitted first in the command handling chain, before any subsequent
-C<command E<lt>cmd<gt>> signals.  The C<$args> parameter contains the full input string.
+C<command E<lt>cmdE<gt>> signals.  The C<$args> parameter contains the full input string.
+
+=for html <br />
 
 =item * C<"send text">
 
