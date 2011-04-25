@@ -2,7 +2,10 @@
 
 This list contains all the signals found within the Irssi source code.
 Many of them are not exposed to the Perl scripting API, and must be
-registered with [[Irssi::signal_register()|Irssi#signal_register_$hashref]] first.
+registered with C<[[Irssi::signal_register()|Irssi#Registering_New_Signals]]>
+first.
+
+For more detailed documentation on the "official" signals, see [[signals]].
 
 **TODO:** Find a way to extract the arguments passed to these undocumented
 signals.

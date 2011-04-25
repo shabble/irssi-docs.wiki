@@ -101,9 +101,9 @@ See L<Irssi/"Signals">
 
 =over 4
 
-=item * C<GList* of ([^,]*)> C<glistptr_$1>
+=item * C<GList* of ([^,]*)E<gt> C<glistptr_$1>
 
-=item * C<GSList* of (\w+)s> C<gslist_$1>
+=item * C<GSList* of (\w+)sE<gt> C<gslist_$1>
 
 =item * C<char*> C<string>
 
@@ -2619,7 +2619,7 @@ Arguments:
 
 =back
 
-Emitted by the C</BEEP> command, when an ASCII C<BEL> (C<\007> / C<\a>)
+Emitted by the C</BEEP> command, when an ASCII C<BEL> (C<\007>, C<\a>)
 character is printed, or via one of the settings shown with C</SET beep>.
 
 B<Note:> The setting C<bell_beeps> only determines whether the C<BEL> character

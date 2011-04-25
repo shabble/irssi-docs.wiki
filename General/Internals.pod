@@ -139,6 +139,7 @@ unique signal ID (mapped via a hash table in the C<signals.h:signal_get_uniq_id(
 macro which in turn calls C<modules.c:module_get_uniq_id_str()>).
 
 ```c
+
 typedef struct _SignalHook {
     struct _SignalHook *next; /* linked-list sibling */
     int priority;             /* typically -100 (HIGH) -- 100 (LOW) */
@@ -146,9 +147,11 @@ typedef struct _SignalHook {
     SIGNAL_FUNC func;         /* callback function pointer */
     void *user_data;          /* unused? */
 } SignalHook;
+
 ```
 
 ```c
+
 typedef struct {
     int id; /* signal id */
     int refcount;
@@ -222,6 +225,21 @@ Highlights / Activity
 =head2 Formats, Abstracts, and Themes
 
 Internals of parsing/colours/layering of formats/theme abstracts, defaults.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 =head2 Perl Scripting Support
 
