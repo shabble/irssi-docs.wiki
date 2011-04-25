@@ -61,11 +61,11 @@ A complete [[index]] is also available, although it must be generated off-site,
 and may not be 100% up to date.
 
 ### Going Deeper
-=======
+
 ## Overview
 
 It is intended to provide a more comprehensive listing and description of the
-scripting capabilities of the [Irssi](http://irssi.org)[[external_link.png]] IRC
+scripting capabilities of the [Irssi](http://irssi.org)[[img/external_link.png]] IRC
 Client than is currently available elsewhere.  In theory, it should be editable
 by anyone with a github account, and I encourage users to add further details
 where possible.  Please read the [[Contributions]] page for details on how to
@@ -115,9 +115,3 @@ a lot of useful information about getting started with scripting.
   * [[Settings|http://irssi.org/documentation/settings]][[img/external_link.png]]
 * [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[img/external_link.png]]
 * [[http://wouter.coekaerts.be/site/irssi/irssi]][[img/external_link.png]]
-
-* [[http://scripts.irssi.org/]][[external_link.png]] - A huge collection of pre-written scripts that may already do what you need.
-* [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]][[external_link.png]]
-* [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]][[external_link.png]]
-* [[Official Irssi Documentation|http://irssi.org/documentation]][[external_link.png]]
-* [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[external_link.png]]
