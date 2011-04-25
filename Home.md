@@ -3,7 +3,6 @@
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page.
 
-<<<<<<< HEAD
 * [[Overview|Home#Overview]]
 * [[Where to Start|Home#Where_to_Start]]
 * [[Theme Writing|Home#Theme_Writing]]
@@ -85,7 +84,6 @@ feeling brave.
 Anyone interested in hacking on the Irssi internals themselves, or looking to
 write a loadable [[Module]] rather than just a script, should have a look at the
 [[Internals]] page.
->>>>>>> fa0f19f... adding external link icons to some places as a test
 
 For the impatient, there are full lists of:
 
@@ -102,7 +100,6 @@ write a loadable [[Module]] rather than just a script, should have a look at the
 ## Other Useful Resources
 </a>
 
-<<<<<<< HEAD
 * [[http://scripts.irssi.org/]][[img/external_link.png]] - A huge collection of
 pre-written scripts that may already do what you need.
 * [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]]
@@ -118,10 +115,9 @@ a lot of useful information about getting started with scripting.
   * [[Settings|http://irssi.org/documentation/settings]][[img/external_link.png]]
 * [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[img/external_link.png]]
 * [[http://wouter.coekaerts.be/site/irssi/irssi]][[img/external_link.png]]
-=======
+
 * [[http://scripts.irssi.org/]][[external_link.png]] - A huge collection of pre-written scripts that may already do what you need.
 * [[Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut]][[external_link.png]]
 * [[List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html]][[external_link.png]]
 * [[Official Irssi Documentation|http://irssi.org/documentation]][[external_link.png]]
 * [[Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/]][[external_link.png]]
->>>>>>> fa0f19f... adding external link icons to some places as a test
