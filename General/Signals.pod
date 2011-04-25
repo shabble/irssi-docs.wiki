@@ -196,6 +196,8 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 =item * C<"send command">
 
+Arguments:
+
 =over
 
 =item * string C<$command>,
@@ -206,7 +208,7 @@ Arguments are passed to signal handlers in the usual way, via C<@_>.
 
 =back
 
-This is sent when a command is entered via the GUI, or by scripts via L<Irssi::command>.
+Emitted when a command is entered via the GUI, or by scripts via L<Irssi::command>.
 
 =back
 
@@ -310,6 +312,8 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =item * C<"error command">
 
+Arguments:
+
 =over
 
 =item * int C<$err>
@@ -318,7 +322,33 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
+I<Notes:> Emitted by C<default command> at the end of the signal chain.
+
+C<$err is an enum stored in F<core/commands.h>. Reproduced here:
+
+    CMDERR_OPTION_UNKNOWN     = -3, /* unknown -option */
+    CMDERR_OPTION_AMBIGUOUS   = -2, /* ambiguous -option */
+    CMDERR_OPTION_ARG_MISSING = -1, /* argument missing for -option */
+
+    CMDERR_UNKNOWN,           = 0   /* unknown command */
+    CMDERR_AMBIGUOUS,         = 1   /* ambiguous command */
+
+    CMDERR_ERRNO,             = 2   /* get the error from errno */
+    CMDERR_NOT_ENOUGH_PARAMS, = 3   /* not enough parameters given */
+    CMDERR_NOT_CONNECTED,     = 4   /* not connected to server */
+    CMDERR_NOT_JOINED,        = 5   /* not joined to any channels in this window */
+    CMDERR_CHAN_NOT_FOUND,    = 6   /* channel not found */
+    CMDERR_CHAN_NOT_SYNCED,   = 7   /* channel not fully synchronized yet */
+    CMDERR_ILLEGAL_PROTO,     = 8   /* requires different chat protocol than the active server */
+    CMDERR_NOT_GOOD_IDEA,     = 9   /* not good idea to do, -yes overrides this */
+    CMDERR_INVALID_TIME,      = 10  /* invalid time specification */
+    CMDERR_INVALID_CHARSET,   = 11  /* invalid charset specification */
+    CMDERR_EVAL_MAX_RECURSE,  = 12  /* eval hit recursion limit */
+    CMDERR_PROGRAM_NOT_FOUND  = 13  /* program not found */
+
 =item * C<"send command">
+
+Arguments:
 
 =over
 
@@ -330,7 +360,15 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
+Emitted when a line is submitted from the input field which begins with one
+of the characters in C</SET cmdchars>.
+
+It is emitted first in the command handling chain, before any subsequent
+C<command E<lt>cmd<gt>> signals.  The C<$args> parameter contains the full input string.
+
 =item * C<"send text">
+
+Arguments:
 
 =over
 
@@ -342,7 +380,12 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
-=item * C<"command "<cmd>>
+Emitted when a line is submitted from the input field which does not begin with one
+of the characters in C</SET cmdchars>.  The C<$line> parameter contains the full input line.
+
+=item * C<"command E<lt>cmdE<gt>">
+
+Arguments:
 
 =over
 
@@ -354,10 +397,13 @@ B<TODO: What are CHAT_PROTOCOL_REC types?>
 
 =back
 
-B<TODO: check this "cmd" out?>
+Emitted when a command matching C<E<lt>cmdE<gt>> is entered.  C<$args> contains only
+the arguments to the command, having stripped the C<$cmdchar . $cmd>.
 
 =item * C<"default command">
 
+Arguments:
+
 =over
 
 =item * string C<$args>
@@ -367,6 +413,9 @@ B<TODO: check this "cmd" out?>
 =item * L<Irssi::Windowitem> C<$witem>
 
 =back
+
+Emitted when a line is submitted from the input field which begins with a
+C<$cmdchar>, but is not a recognised command.
 
 =back
 
@@ -2162,9 +2211,6 @@ B<TODO: Check ordering of arguments from/to here>
 
 =back
 
-B<TODO: does this fire if you don't change windows? (eg: send a switch command
-for the window you're already on)>
-
 =item * C<"window changed automatic">
 
 =over
@@ -2464,6 +2510,8 @@ for the window you're already on)>
 =over 4
 
 =item * C<"gui key pressed">
+
+Arguments:
 
 =over
 
