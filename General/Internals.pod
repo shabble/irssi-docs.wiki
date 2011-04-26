@@ -61,10 +61,9 @@ X<end header>
 
     (IRC, ICQ, xxx and yyy are chat protocols ..)
     (sub1 and sub2 are submodules of IRC module, like DCC and flood protect)
-    [[design.txt|http://irssi.org/documentation/design]]
 
+[[design.txt|http://irssi.org/documentation/design]]
 =for html <img src="img/external_link.png" />
-
 
 =head3 Filesystem Layout
 
@@ -111,15 +110,12 @@ calling C<*_init()> on just about every other module, parsing some commandline
 options, and then starting up the mainloop.
 
 Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]]
-
 =for html <img src="img/external_link.png" />
-
 , and runs in an event-driven sort of way, using the GLib loop to handle IO
 Polling and timers.
 
 [[MainLoop
 Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]
-
 =for html <img src="img/external_link.png" />
 
 The main-loop locks the terminal with a simple semaphore-like construct,
