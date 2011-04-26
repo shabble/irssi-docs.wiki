@@ -61,9 +61,7 @@ X<end header>
 
     (IRC, ICQ, xxx and yyy are chat protocols ..)
     (sub1 and sub2 are submodules of IRC module, like DCC and flood protect)
-
-[[design.txt|http://irssi.org/documentation/design]]
-=for html <img src="img/external_link.png" />
+    [[design.txt|http://irssi.org/documentation/design]]
 
 =head3 Filesystem Layout
 
@@ -105,39 +103,87 @@ because it's the most useful, and most widely used.
 
 =head2 Mainloop
 
-The F<fe-text/irssi.c> contains the program entry-point, which consists of
+The F<[[fe-text/irssi.c|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L1]]> contains the program entry-point, which consists of
 calling C<*_init()> on just about every other module, parsing some commandline
 options, and then starting up the mainloop.
 
-Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]]
-=for html <img src="img/external_link.png" />
-, and runs in an event-driven sort of way, using the GLib loop to handle IO
-Polling and timers.
+Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]], and
+runs in an event-driven sort of way, using the GLib loop to handle IO Polling
+and timers.
 
 [[MainLoop
 Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]
-=for html <img src="img/external_link.png" />
-
 The main-loop locks the terminal with a simple semaphore-like construct,
 executes one iteration of the GLib event loop, and then unlocks the terminal.
 
 A C<SIGHUP> handler is installed to re-read the config file, which is checked next.
 
-Finally, C<dirty_check()> determines if the terminal has been resized, or if a
-full screen update is needed.
+Finally,
+C<[[dirty_check()|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L112]]> determines if the terminal has been resized, or if a full screen update is
+needed.
 
 =head2 Signals, And Their Handling
 
 Signals are at the core of Irssi's design.  They are how modules, both internal
 and external, can communicate with one another, how scripts can change the
 behaviour of various functionality, and a whole lot more.
-
 Signals can be thought of as a type of the
-[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]]
+[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]] pattern.
 
-=for html <img src="img/external_link.png" />
+=head3 A Simplified Description
 
-pattern.
+Because Irssi is single-threaded, only a single signal can be truly "active" at any given time.  However, since a handler for a given signal can cause the emission of another, a "call-stack" of signals is maintained.
+
+When a signal is emitted, A list of subscribers to that signal is fetched, and
+the callback function for each subscriber is called, in order of a priority value.
+
+The following pseudocode demonstrates how the stack-like nature of signals works.
+We have 3 signals, I<A>, I<B>, and I<C>.
+
+
+    Register A, handler A1, priority 1;
+    Register A, handler A2, priority 2;
+    Register A, handler A3, priority 3;
+
+    Register B, handler B1, priority 1;
+
+    Register C, handler C1, priority 1;
+    Register C, handler C2, priority 2;
+
+    Example 1:
+
+    Emit A:
+      Call A1;
+      Call A2;
+        A2 Emits B:
+          Call B1;
+      Call A3;
+        A3 Emits C:
+          Call C1;
+          Call C2;
+
+    Example 2:
+
+    Emit A(args_1):
+      Call A1(args_1);
+        A1 modifies args_1 -> args_2, calls Continue;
+      Call A2(args_2);
+        A2 Emits C:
+          Call C1;
+            C1 calls Signal_Stop
+          <C2 not called>
+      Call A3;
+
+B<TODO:> Someone please clarify this.
+
+The ability for signal handlers to both modify the arguments during the handler
+chain, as well as terminate the chain at a given point, provides great
+flexibility in data handling.  The use of signals rather than subroutine calls
+also decouples the different modules, allowing additional handlers to be inserted
+into the chain and other modifications to be made without any recompilation.
+
+=head3 The Gory Details
+
 
 F<[[core/signals.c|https://github.com/shabble/irssi/blob/links/src/core/signals.c#L1]]>
 handles the bulk of the signal implementation.  Adapters are implemented in
@@ -145,23 +191,14 @@ F<[[perl/perl-signals.c|https://github.com/shabble/irssi/blob/links/src/perl/per
 to allow scripts to produce and consume signals.
 
 At their heart, signals are just a bundle of up to 6 parameters wrapped around a
-unique signal ID (mapped via a hash table in the C<signals.h:signal_get_uniq_id()>
-macro which in turn calls C<modules.c:module_get_uniq_id_str()>).
+unique signal ID (mapped via a hash table in the
+C<[[signals.h:signal_get_uniq_id()|https://github.com/shabble/irssi/blob/links/src/core/signals.h#L67]]> macro which in turn calls
+C<[[modules.c:module_get_uniq_id_str()|https://github.com/shabble/irssi/blob/links/src/core/modules.c#L81]]>).
+
+
+The following structures are the primary signal data-structures.
 
 ```c
-
-typedef struct _SignalHook {
-    struct _SignalHook *next; /* linked-list sibling */
-    int priority;             /* typically -100 (HIGH) -- 100 (LOW) */
-    const char *module;       /* where it came from */
-    SIGNAL_FUNC func;         /* callback function pointer */
-    void *user_data;          /* unused? */
-} SignalHook;
-
-```
-
-```c
-
 typedef struct {
     int id; /* signal id */
     int refcount;
@@ -175,6 +212,22 @@ typedef struct {
 } Signal;
 ```
 
+The C<SignalHook>s are the structures containing the actual callback functions.
+They are stored in the C<*hooks> member of the C<Signal> struct as a linked
+list, and are iterated over and their callback functions executed.
+
+```c
+typedef struct _SignalHook {
+    struct _SignalHook *next; /* linked-list sibling */
+    int priority;             /* typically -100 (HIGH) -- 100 (LOW) */
+    const char *module;       /* where it came from */
+    SIGNAL_FUNC func;         /* callback function pointer */
+    void *user_data;          /* unused? */
+} SignalHook;
+
+```
+
+
 The C<signals.c:signals> hashtable stores C<Signal> structures which implement
 a reference-counting system, flags to indicate continue or stop, and
 C<SignalHook *hooks>, a singly-linked list of callback functions.
@@ -182,7 +235,7 @@ C<SignalHook *hooks>, a singly-linked list of callback functions.
 C<signals.c:signal_emit_real()> is where most of the work happens.  It marshalls
 the varargs, and then travels over the list of callback hooks.  It stops when
 it hits the end of the list, or when the signal record's C<continue_emit> differs
-from the 
+from the
 
 stop_emit_count comes from the signal record (from the ID hash), as does
 continue_count.
