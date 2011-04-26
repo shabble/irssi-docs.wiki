@@ -184,7 +184,6 @@ into the chain and other modifications to be made without any recompilation.
 
 =head3 The Gory Details
 
-
 F<[[core/signals.c|https://github.com/shabble/irssi/blob/links/src/core/signals.c#L1]]>
 handles the bulk of the signal implementation.  Adapters are implemented in
 F<[[perl/perl-signals.c|https://github.com/shabble/irssi/blob/links/src/perl/perl-signals.c#L1]]>
@@ -242,6 +241,12 @@ continue_count.
 
 B<TODO: FIgure out the termination - emit_counts>
 
+As I understand it, the Signal structure knows how many handlers it expects to call,
+and increments a counter each time. C<signal_stop()> works by setting that counter
+to the expected total, thus aborting the handler call loop.
+
+B<TODO: Confirm>
+
 C<signal_stop()> works by making the signal record->stop_emit count greater than the number
 it's already done, (rec->emitting)
 
@@ -258,22 +263,50 @@ signal emission, allowing for some grouped garbage collection.
 
 Signals can be nested - that's why we need C<stop_by_name()>
 
-Any way to figure out what other signals are around?
-
+Any way to determine the current "signal stack"?
 
 =head2 Curses and Terminals
 
 =over 4
 
-=item mainwindow
+=item * mainwindow
 
-=item drawing stuff
+=item * drawing stuff
 
 =back
 
 =head2 Input Processing (keybindings, etc)
 
-History (inc. window level history)
+=head3 Reading Keystrokes
+
+F<[[fe-text/gui-readline|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L1]]> is responsible for listening for keypresses, via a GLib input listener
+attached to STDIN.
+
+When a keystroke is received, it calls the C<[[sig_input|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L637]]> function, which checks for a few things
+(e.g.: if it is likely part of a clipboard paste, due to the delay between characters), and then emits a C<"gui key pressed"> signal.
+
+The only default handler for C<"gui key pressed"> also resides within
+F<gui-readline.c>, and performs the following tasks:
+
+=over 4
+
+=item * Checks if a C<ENTRY_REDIRECT> is in place, and if so, handles it.
+
+=item * Converts the numeric keystroke value into a string.
+
+=item * Passes the key-string to either C<[[keyboard.c:key_pressed()|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c#L556]]> or C<[[gui-entry.c:gui_entry_insert_char()|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-entry.c#L488]]> depending on the value of C<escape_next_key>
+
+B<Note:> C<gui_entry_insert_char()> gets called anyway, if  C<key_pressed()> returns E<gt> 0
+
+=back
+
+=head3 Handling Key-Bindings.
+
+Bindings are mostly handled by
+F<[[fe-common/core/keyboard.c|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c]]>.
+
+
+=head2 History (inc. window level history)
 
 =head2 Window Management
 
