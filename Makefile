@@ -3,9 +3,29 @@
 MK_HEADERS="$(PWD)/tools/make_headers.pl"
 MK_INDEX="$(PWD)/tools/make_index.pl"
 
+DIE=$(error Repository is not clean)
+GDIFF=$(shell git diff --no-ext-diff --quiet --exit-code || echo 1)
+GREV=$(shell git rev-parse --quiet --verify HEAD >/dev/null || echo 1)
+GIDX=$(shell git diff-index --cached --quiet HEAD -- || echo 1)
+
+# CLEAN=1
 .PHONY: all clean index classindex commit
 
-all: | index headers commit
+moo:
+	echo "GDIFF: $(GDIFF), GREV: $(GREV), GIDX: $(GIDX)"
+	ifeq ($(GDIFF), 1)
+		$(call $(DIE))
+	else
+		ifeq ($(GREV), 1)
+			ifeq ($(GIDX), 1)
+				$(call $(DIE))
+			endif
+		else
+			$(call $(DIE))
+		endif
+	endif
+
+all: | index headers #commit
 
 clean: clean-index clean-headers
 
