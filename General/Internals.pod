@@ -126,13 +126,17 @@ full screen update is needed.
 
 =head2 Signals, And Their Handling
 
-Signals are used to implement a
-[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]]
- [[img/external_link.png]] pattern.
+Signals are at the core of Irssi's design.  They are how modules, both internal
+and external, can communicate with one another, how scripts can change the
+behaviour of various functionality, and a whole lot more.
 
-F<core/signals.c> handles the bulk of the signal implementation.  Adapters are
-implemented in F<perl/perl-signals.c> to allow scripts to produce and consume
-signals.
+Signals can be thought of as a type of the
+[[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]]
+[[img/external_link.png]] pattern.
+
+F<[[core/signals.c|https://github.com/shabble/irssi/blob/links/src/core/signals.c]]>
+handles the bulk of the signal implementation.  Adapters are implemented in
+F<[[perl/perl-signals.c|https://github.com/shabble/irssi/blob/links/src/perl/perl-signals.c]]> to allow scripts to produce and consume signals.
 
 At their heart, signals are just a bundle of up to 6 parameters wrapped around a
 unique signal ID (mapped via a hash table in the C<signals.h:signal_get_uniq_id()>
