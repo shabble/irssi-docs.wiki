@@ -439,3 +439,389 @@ regen all the makefiles, but it's hard to be sure.
 
 See an example at [[https://github.com/shabble/irssi-scripts/blob/patches/patches/binding-api.patch]]
 
+=head1 FILES
+
+Full listing of all source files. (Minus some spurious makefiles and other cruft.)
+    .
+    |-- common.h
+    |-- core
+    |   |-- args.c
+    |   |-- args.h
+    |   |-- channel-rec.h
+    |   |-- channel-setup-rec.h
+    |   |-- channels-setup.c
+    |   |-- channels-setup.h
+    |   |-- channels.c
+    |   |-- channels.h
+    |   |-- chat-commands.c
+    |   |-- chat-protocols.c
+    |   |-- chat-protocols.h
+    |   |-- chatnet-rec.h
+    |   |-- chatnets.c
+    |   |-- chatnets.h
+    |   |-- commands.c
+    |   |-- commands.h
+    |   |-- core.c
+    |   |-- core.h
+    |   |-- expandos.c
+    |   |-- expandos.h
+    |   |-- ignore.c
+    |   |-- ignore.h
+    |   |-- levels.c
+    |   |-- levels.h
+    |   |-- line-split.c
+    |   |-- line-split.h
+    |   |-- log-away.c
+    |   |-- log.c
+    |   |-- log.h
+    |   |-- masks.c
+    |   |-- masks.h
+    |   |-- misc.c
+    |   |-- misc.h
+    |   |-- module.h
+    |   |-- modules-load.c
+    |   |-- modules-load.h
+    |   |-- modules.c
+    |   |-- modules.h
+    |   |-- net-disconnect.c
+    |   |-- net-disconnect.h
+    |   |-- net-nonblock.c
+    |   |-- net-nonblock.h
+    |   |-- net-sendbuffer.c
+    |   |-- net-sendbuffer.h
+    |   |-- network-openssl.c
+    |   |-- network.c
+    |   |-- network.h
+    |   |-- nick-rec.h
+    |   |-- nicklist.c
+    |   |-- nicklist.h
+    |   |-- nickmatch-cache.c
+    |   |-- nickmatch-cache.h
+    |   |-- pidwait.c
+    |   |-- pidwait.h
+    |   |-- queries.c
+    |   |-- queries.h
+    |   |-- query-rec.h
+    |   |-- rawlog.c
+    |   |-- rawlog.h
+    |   |-- recode.c
+    |   |-- recode.h
+    |   |-- server-connect-rec.h
+    |   |-- server-rec.h
+    |   |-- server-setup-rec.h
+    |   |-- servers-reconnect.c
+    |   |-- servers-reconnect.h
+    |   |-- servers-setup.c
+    |   |-- servers-setup.h
+    |   |-- servers.c
+    |   |-- servers.h
+    |   |-- session.c
+    |   |-- session.h
+    |   |-- settings.c
+    |   |-- settings.h
+    |   |-- signals.c
+    |   |-- signals.h
+    |   |-- special-vars.c
+    |   |-- special-vars.h
+    |   |-- window-item-def.h
+    |   |-- window-item-rec.h
+    |   |-- write-buffer.c
+    |   `-- write-buffer.h
+    |-- fe-common
+    |   |-- core
+    |   |   |-- chat-completion.c
+    |   |   |-- chat-completion.h
+    |   |   |-- command-history.c
+    |   |   |-- command-history.h
+    |   |   |-- completion.c
+    |   |   |-- completion.h
+    |   |   |-- fe-channels.c
+    |   |   |-- fe-channels.h
+    |   |   |-- fe-common-core.c
+    |   |   |-- fe-common-core.h
+    |   |   |-- fe-core-commands.c
+    |   |   |-- fe-core-commands.h
+    |   |   |-- fe-exec.c
+    |   |   |-- fe-exec.h
+    |   |   |-- fe-expandos.c
+    |   |   |-- fe-help.c
+    |   |   |-- fe-ignore-messages.c
+    |   |   |-- fe-ignore.c
+    |   |   |-- fe-log.c
+    |   |   |-- fe-messages.c
+    |   |   |-- fe-messages.h
+    |   |   |-- fe-modules.c
+    |   |   |-- fe-queries.c
+    |   |   |-- fe-queries.h
+    |   |   |-- fe-recode.c
+    |   |   |-- fe-recode.h
+    |   |   |-- fe-server.c
+    |   |   |-- fe-settings.c
+    |   |   |-- fe-windows.c
+    |   |   |-- fe-windows.h
+    |   |   |-- formats.c
+    |   |   |-- formats.h
+    |   |   |-- hilight-text.c
+    |   |   |-- hilight-text.h
+    |   |   |-- keyboard.c
+    |   |   |-- keyboard.h
+    |   |   |-- module-formats.c
+    |   |   |-- module-formats.h
+    |   |   |-- module.h
+    |   |   |-- printtext.c
+    |   |   |-- printtext.h
+    |   |   |-- themes.c
+    |   |   |-- themes.h
+    |   |   |-- utf8.c
+    |   |   |-- utf8.h
+    |   |   |-- wcwidth.c
+    |   |   |-- window-activity.c
+    |   |   |-- window-activity.h
+    |   |   |-- window-commands.c
+    |   |   |-- window-items.c
+    |   |   |-- window-items.h
+    |   |   |-- windows-layout.c
+    |   |   `-- windows-layout.h
+    |   `-- irc
+    |       |-- dcc
+    |       |   |-- fe-dcc-chat-messages.c
+    |       |   |-- fe-dcc-chat.c
+    |       |   |-- fe-dcc-get.c
+    |       |   |-- fe-dcc-send.c
+    |       |   |-- fe-dcc-server.c
+    |       |   |-- fe-dcc.c
+    |       |   |-- fe-dcc.h
+    |       |   |-- module-formats.c
+    |       |   |-- module-formats.h
+    |       |   `-- module.h
+    |       |-- fe-common-irc.c
+    |       |-- fe-ctcp.c
+    |       |-- fe-events-numeric.c
+    |       |-- fe-events.c
+    |       |-- fe-irc-channels.c
+    |       |-- fe-irc-commands.c
+    |       |-- fe-irc-messages.c
+    |       |-- fe-irc-queries.c
+    |       |-- fe-irc-server.c
+    |       |-- fe-irc-server.h
+    |       |-- fe-ircnet.c
+    |       |-- fe-modes.c
+    |       |-- fe-netjoin.c
+    |       |-- fe-netsplit.c
+    |       |-- fe-whois.c
+    |       |-- irc-completion.c
+    |       |-- module-formats.c
+    |       |-- module-formats.h
+    |       |-- module.h
+    |       `-- notifylist
+    |           |-- fe-notifylist.c
+    |           |-- module-formats.c
+    |           |-- module-formats.h
+    |           `-- module.h
+    |-- fe-none
+    |   |-- irssi.c
+    |   `-- module.h
+    |-- fe-text
+    |   |-- gui-entry.c
+    |   |-- gui-entry.h
+    |   |-- gui-expandos.c
+    |   |-- gui-printtext.c
+    |   |-- gui-printtext.h
+    |   |-- gui-readline.c
+    |   |-- gui-readline.h
+    |   |-- gui-windows.c
+    |   |-- gui-windows.h
+    |   |-- irssi.c
+    |   |-- lastlog.c
+    |   |-- mainwindow-activity.c
+    |   |-- mainwindows-layout.c
+    |   |-- mainwindows.c
+    |   |-- mainwindows.h
+    |   |-- module-formats.c
+    |   |-- module-formats.h
+    |   |-- module.h
+    |   |-- statusbar-config.c
+    |   |-- statusbar-config.h
+    |   |-- statusbar-item.h
+    |   |-- statusbar-items.c
+    |   |-- statusbar.c
+    |   |-- statusbar.h
+    |   |-- term-curses.c
+    |   |-- term-dummy.c
+    |   |-- term-terminfo.c
+    |   |-- term.c
+    |   |-- term.h
+    |   |-- terminfo-core.c
+    |   |-- terminfo-core.h
+    |   |-- textbuffer-commands.c
+    |   |-- textbuffer-view.c
+    |   |-- textbuffer-view.h
+    |   |-- textbuffer.c
+    |   |-- textbuffer.h
+    |   `-- tparm.c
+    |-- filelist.txt
+    |-- irc
+    |   |-- core
+    |   |   |-- bans.c
+    |   |   |-- bans.h
+    |   |   |-- channel-events.c
+    |   |   |-- channel-rejoin.c
+    |   |   |-- channel-rejoin.h
+    |   |   |-- channels-query.c
+    |   |   |-- ctcp.c
+    |   |   |-- ctcp.h
+    |   |   |-- irc-channels-setup.c
+    |   |   |-- irc-channels.c
+    |   |   |-- irc-channels.h
+    |   |   |-- irc-chatnets.c
+    |   |   |-- irc-chatnets.h
+    |   |   |-- irc-commands.c
+    |   |   |-- irc-commands.h
+    |   |   |-- irc-core.c
+    |   |   |-- irc-expandos.c
+    |   |   |-- irc-masks.c
+    |   |   |-- irc-masks.h
+    |   |   |-- irc-nicklist.c
+    |   |   |-- irc-nicklist.h
+    |   |   |-- irc-queries.c
+    |   |   |-- irc-queries.h
+    |   |   |-- irc-servers-reconnect.c
+    |   |   |-- irc-servers-setup.c
+    |   |   |-- irc-servers-setup.h
+    |   |   |-- irc-servers.c
+    |   |   |-- irc-servers.h
+    |   |   |-- irc-session.c
+    |   |   |-- irc.c
+    |   |   |-- irc.h
+    |   |   |-- lag.c
+    |   |   |-- massjoin.c
+    |   |   |-- mode-lists.c
+    |   |   |-- mode-lists.h
+    |   |   |-- modes.c
+    |   |   |-- modes.h
+    |   |   |-- module.h
+    |   |   |-- netsplit.c
+    |   |   |-- netsplit.h
+    |   |   |-- servers-idle.c
+    |   |   |-- servers-idle.h
+    |   |   |-- servers-redirect.c
+    |   |   `-- servers-redirect.h
+    |   |-- dcc
+    |   |   |-- dcc-autoget.c
+    |   |   |-- dcc-chat.c
+    |   |   |-- dcc-chat.h
+    |   |   |-- dcc-file-rec.h
+    |   |   |-- dcc-file.h
+    |   |   |-- dcc-get.c
+    |   |   |-- dcc-get.h
+    |   |   |-- dcc-queue.c
+    |   |   |-- dcc-queue.h
+    |   |   |-- dcc-rec.h
+    |   |   |-- dcc-resume.c
+    |   |   |-- dcc-send.c
+    |   |   |-- dcc-send.h
+    |   |   |-- dcc-server.c
+    |   |   |-- dcc-server.h
+    |   |   |-- dcc.c
+    |   |   |-- dcc.h
+    |   |   `-- module.h
+    |   |-- flood
+    |   |   |-- autoignore.c
+    |   |   |-- autoignore.h
+    |   |   |-- flood.c
+    |   |   |-- flood.h
+    |   |   `-- module.h
+    |   |-- notifylist
+    |   |   |-- module.h
+    |   |   |-- notify-commands.c
+    |   |   |-- notify-ison.c
+    |   |   |-- notify-setup.c
+    |   |   |-- notify-setup.h
+    |   |   |-- notify-whois.c
+    |   |   |-- notifylist.c
+    |   |   `-- notifylist.h
+    |   `-- proxy
+    |       |-- dump.c
+    |       |-- listen.c
+    |       |-- module.h
+    |       |-- proxy.c
+    |       `-- proxy.h
+    |-- lib-config
+    |   |-- get.c
+    |   |-- iconfig.h
+    |   |-- module.h
+    |   |-- parse.c
+    |   |-- set.c
+    |   `-- write.c
+    `-- perl
+        |-- common
+        |   |-- Channel.xs
+        |   |-- Core.xs
+        |   |-- Expando.xs
+        |   |-- Ignore.xs
+        |   |-- Irssi.bs
+        |   |-- Irssi.pm
+        |   |-- Irssi.xs
+        |   |-- Log.xs
+        |   |-- Makefile.PL.in
+        |   |-- Masks.xs
+        |   |-- Query.xs
+        |   |-- Rawlog.xs
+        |   |-- Server.xs
+        |   |-- Settings.xs
+        |   |-- module.h
+        |   `-- typemap
+        |-- get-signals.pl
+        |-- irc
+        |   |-- Channel.xs
+        |   |-- Client.xs
+        |   |-- Ctcp.xs
+        |   |-- Dcc.xs
+        |   |-- Irc.bs
+        |   |-- Irc.pm
+        |   |-- Irc.xs
+        |   |-- Makefile.PL.in
+        |   |-- Modes.xs
+        |   |-- Netsplit.xs
+        |   |-- Notifylist.xs
+        |   |-- Query.xs
+        |   |-- Server.xs
+        |   |-- module.h
+        |   `-- typemap
+        |-- irssi-core.pl
+        |-- irssi-core.pl.h
+        |-- module-fe.h
+        |-- module-formats.c
+        |-- module-formats.h
+        |-- module.h
+        |-- perl-common.c
+        |-- perl-common.h
+        |-- perl-core.c
+        |-- perl-core.h
+        |-- perl-fe.c
+        |-- perl-signals-list.h
+        |-- perl-signals.c
+        |-- perl-signals.h
+        |-- perl-sources.c
+        |-- perl-sources.h
+        |-- textui
+        |   |-- Makefile.PL.in
+        |   |-- Statusbar.xs
+        |   |-- TextBuffer.xs
+        |   |-- TextBufferView.xs
+        |   |-- TextUI.bs
+        |   |-- TextUI.pm
+        |   |-- TextUI.xs
+        |   |-- module.h
+        |   `-- typemap
+        `-- ui
+            |-- Formats.xs
+            |-- Makefile.PL.in
+            |-- Themes.xs
+            |-- UI.bs
+            |-- UI.pm
+            |-- UI.xs
+            |-- Window.xs
+            |-- module.h
+            `-- typemap
+
