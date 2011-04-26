@@ -8,7 +8,7 @@
 &nbsp;&nbsp;&nbsp;[[METHODS|Channel#METHODS]]<br />
 &nbsp;&nbsp;&nbsp;[[destroy|Channel#destroy]]<br />
 &nbsp;&nbsp;&nbsp;[[bans|Channel#bans]]<br />
-&nbsp;&nbsp;&nbsp;[[ban_get_mask $nick|Channel#ban_get_mask_$nick]]<br />
+&nbsp;&nbsp;&nbsp;[[ban_get_mask $nick, $ban_type|Channel#ban_get_mask_$nick,_$ban_type]]<br />
 &nbsp;&nbsp;&nbsp;[[banlist_add $ban, $nick, $time|Channel#banlist_add_$ban,_$nick,_$time]]<br />
 &nbsp;&nbsp;&nbsp;[[banlist_remove $ban|Channel#banlist_remove_$ban]]<br />
 &nbsp;&nbsp;&nbsp;[[nick_insert $nick, $op, $voice, $send_massjoin|Channel#nick_insert_$nick,_$op,_$voice,_$send_massjoin]]<br />
@@ -66,6 +66,8 @@
 &nbsp;&nbsp;&nbsp;[[Sharing Code Between Scripts|Guide#Sharing_Code_Between_Scripts]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Signals|Guide#Using_Signals]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Functions|Guide#Using_Functions]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Checking if a script is loaded|Guide#Checking_if_a_script_is_loaded]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Calling Functions in Other Scripts|Guide#Calling_Functions_in_Other_Scripts]]<br />
 &nbsp;&nbsp;&nbsp;[[If In Doubt, Dump!|Guide#If_In_Doubt,_Dump!]]<br />
 &nbsp;&nbsp;&nbsp;[[Making Scripts Look Native|Guide#Making_Scripts_Look_Native]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Provide Help|Guide#Provide_Help]]<br />
@@ -115,10 +117,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Filesystem Layout|Internals#Filesystem_Layout]]<br />
 &nbsp;&nbsp;&nbsp;[[Mainloop|Internals#Mainloop]]<br />
 &nbsp;&nbsp;&nbsp;[[Signals, And Their Handling|Internals#Signals,_And_Their_Handling]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[A Simplified Description|Internals#A_Simplified_Description]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[The Gory Details|Internals#The_Gory_Details]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Adding Signals|Internals#Adding_Signals]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notes|Internals#notes]]<br />
 &nbsp;&nbsp;&nbsp;[[Curses and Terminals|Internals#Curses_and_Terminals]]<br />
 &nbsp;&nbsp;&nbsp;[[Input Processing (keybindings, etc)|Internals#Input_Processing_(keybindings,_etc)]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Reading Keystrokes|Internals#Reading_Keystrokes]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Key-Bindings.|Internals#Handling_Key-Bindings.]]<br />
+&nbsp;&nbsp;&nbsp;[[History (inc. window level history)|Internals#History_(inc._window_level_history)]]<br />
 &nbsp;&nbsp;&nbsp;[[Window Management|Internals#Window_Management]]<br />
 &nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]<br />
 &nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#Perl_Scripting_Support]]<br />
@@ -220,7 +227,9 @@
 ## [[Server|Server]]
 ## [[Signals|Signals]]
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
+&nbsp;&nbsp;&nbsp;[[GOALS|Signals#GOALS]]<br />
 &nbsp;&nbsp;&nbsp;[[USING SIGNALS|Signals#USING_SIGNALS]]<br />
+&nbsp;&nbsp;&nbsp;[[SIGNAL TYPES|Signals#SIGNAL_TYPES]]<br />
 &nbsp;&nbsp;&nbsp;[[SIGNAL DEFINITIONS|Signals#SIGNAL_DEFINITIONS]]<br />
 &nbsp;&nbsp;&nbsp;[[Core|Signals#Core]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chat-protocols.c|Signals#chat-protocols.c]]<br />

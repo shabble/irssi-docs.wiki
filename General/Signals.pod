@@ -10,62 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
-&nbsp;&nbsp;&nbsp;[[USING SIGNALS|Signals#USING_SIGNALS]]<br />
-&nbsp;&nbsp;&nbsp;[[SIGNAL DEFINITIONS|Signals#SIGNAL_DEFINITIONS]]<br />
-&nbsp;&nbsp;&nbsp;[[Core|Signals#Core]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chat-protocols.c|Signals#chat-protocols.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels.c|Signals#channels.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chatnets.c|Signals#chatnets.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[commands.c|Signals#commands.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore.c|Signals#ignore.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[log.c|Signals#log.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[modules.c|Signals#modules.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicklist.c|Signals#nicklist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[pidwait.c|Signals#pidwait.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries.c|Signals#queries.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[rawlog.c|Signals#rawlog.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[server.c|Signals#server.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings.c|Signals#settings.c]]<br />
-&nbsp;&nbsp;&nbsp;[[IRC Core|Signals#IRC_Core]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[bans.c|Signals#bans.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|Signals#channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ctcp.c|Signals#ctcp.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-log.c|Signals#irc-log.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-nicklist.c|Signals#irc-nicklist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-servers.c|Signals#irc-servers.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc.c|Signals#irc.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[lag.c|Signals#lag.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[massjoin.c|Signals#massjoin.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[mode-lists.c|Signals#mode-lists.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[modes.c|Signals#modes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit.c|Signals#netsplit.c]]<br />
-&nbsp;&nbsp;&nbsp;[[IRC Modules|Signals#IRC_Modules]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc*.c|Signals#dcc*.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[autoignore.c|Signals#autoignore.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[flood.c|Signals#flood.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notifylist.c|Signals#notifylist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[proxy/listen.c|Signals#proxy/listen.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) Common|Signals#Display_(FE)_Common]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[completion.c|Signals#completion.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common-core.c|Signals#fe-common-core.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-exec.c|Signals#fe-exec.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-messages.c|Signals#fe-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.c|Signals#keyboard.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[printtext.c|Signals#printtext.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[themes.c|Signals#themes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window-activity.c|Signals#window-activity.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window-items.c|Signals#window-items.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[windows.c|Signals#windows.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) IRC|Signals#Display_(FE)_IRC]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-events.c|Signals#fe-events.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-irc-messages.c|Signals#fe-irc-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-modes.c|Signals#fe-modes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc/fe-dcc-chat-messages.c|Signals#dcc/fe-dcc-chat-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) Text|Signals#Display_(FE)_Text]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-readline.c|Signals#gui-readline.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-printtext.c|Signals#gui-printtext.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Perl Scripting|Signals#Perl_Scripting]]<br />
 
 
 =end html

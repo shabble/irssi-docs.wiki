@@ -10,8 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineInfo#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|LineInfo#METHODS]]<br />
 
 
 =end html

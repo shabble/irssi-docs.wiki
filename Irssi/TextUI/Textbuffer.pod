@@ -10,8 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Textbuffer#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Textbuffer#METHODS]]<br />
 
 
 =end html

@@ -10,8 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|MainWindow#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|MainWindow#METHODS]]<br />
 
 
 =end html

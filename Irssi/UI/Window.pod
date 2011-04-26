@@ -10,11 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Window#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Window#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Printing and Formatting|Window#Printing_and_Formatting]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Management|Window#Window_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Item Management|Window#Window_Item_Management]]<br />
 
 
 =end html

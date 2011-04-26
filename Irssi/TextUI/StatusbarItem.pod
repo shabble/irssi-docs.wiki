@@ -10,9 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|StatusbarItem#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|StatusbarItem#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[default_handler $item, $get_size_only, $str, $data, $escape_vars|StatusbarItem#default_handler_$item,_$get_size_only,_$str,_$data,_$escape_vars]]<br />
 
 
 =end html

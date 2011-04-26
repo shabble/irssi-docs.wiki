@@ -10,18 +10,6 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Dcc#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc-|Dcc#Dcc-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Chat-|Dcc#Dcc::Chat-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Get-|Dcc#Dcc::Get-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Send-|Dcc#Dcc::Send-]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Dcc#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[destroy|Dcc#destroy]]<br />
-&nbsp;&nbsp;&nbsp;[[chat_send $data|Dcc#chat_send_$data]]<br />
-&nbsp;&nbsp;&nbsp;[[ctcp_message $target, $notice, $msg|Dcc#ctcp_message_$target,_$notice,_$msg]]<br />
-&nbsp;&nbsp;&nbsp;[[close|Dcc#close]]<br />
-&nbsp;&nbsp;&nbsp;[[init_rec|Dcc#init_rec]]<br />
-&nbsp;&nbsp;&nbsp;[[reject|Dcc#reject]]<br />
 
 
 =end html
