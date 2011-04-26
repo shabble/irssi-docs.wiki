@@ -61,7 +61,9 @@ X<end header>
 
     (IRC, ICQ, xxx and yyy are chat protocols ..)
     (sub1 and sub2 are submodules of IRC module, like DCC and flood protect)
-    [[design.txt|http://irssi.org/documentation/design]] [[img/external_link.png]]
+    [[design.txt|http://irssi.org/documentation/design]]
+
+=for html <img src="img/external_link.png" />
 
 
 =head3 Filesystem Layout
@@ -109,12 +111,16 @@ calling C<*_init()> on just about every other module, parsing some commandline
 options, and then starting up the mainloop.
 
 Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]]
- [[img/external_link.png]], and runs in an event-driven sort of way, using the
-GLib loop to handle IO Polling and timers.
+
+=for html <img src="img/external_link.png" />
+
+, and runs in an event-driven sort of way, using the GLib loop to handle IO
+Polling and timers.
 
 [[MainLoop
 Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]
- [[img/external_link.png]]
+
+=for html <img src="img/external_link.png" />
 
 The main-loop locks the terminal with a simple semaphore-like construct,
 executes one iteration of the GLib event loop, and then unlocks the terminal.
@@ -132,11 +138,15 @@ behaviour of various functionality, and a whole lot more.
 
 Signals can be thought of as a type of the
 [[Publisher/Subscriber|http://en.wikipedia.org/wiki/Observer_pattern]]
-[[img/external_link.png]] pattern.
 
-F<[[core/signals.c|https://github.com/shabble/irssi/blob/links/src/core/signals.c]]>
+=for html <img src="img/external_link.png" />
+
+pattern.
+
+F<[[core/signals.c|https://github.com/shabble/irssi/blob/links/src/core/signals.c#L1]]>
 handles the bulk of the signal implementation.  Adapters are implemented in
-F<[[perl/perl-signals.c|https://github.com/shabble/irssi/blob/links/src/perl/perl-signals.c]]> to allow scripts to produce and consume signals.
+F<[[perl/perl-signals.c|https://github.com/shabble/irssi/blob/links/src/perl/perl-signals.c#L1]]>
+to allow scripts to produce and consume signals.
 
 At their heart, signals are just a bundle of up to 6 parameters wrapped around a
 unique signal ID (mapped via a hash table in the C<signals.h:signal_get_uniq_id()>
