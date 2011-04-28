@@ -1651,6 +1651,10 @@ B<TODO: Check this is actually a perl list (array)>
 
 =item * C<"notifylist away changed">
 
+Arguments:
+
+=for html <br />
+
 =over
 
 =item * L<Irssi::Server> C<$server>
@@ -1667,7 +1671,13 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
+=for html <br />
+
 =item * C<"notifylist left">
+
+Arguments:
+
+=for html <br />
 
 =over
 
@@ -1689,6 +1699,10 @@ B<TODO: Check this is actually a perl list (array)>
 
 =head3 F<proxy/listen.c>
 
+Arguments:
+
+=for html <br />
+
 =over
 
 =item * C<"proxy client connected">
@@ -1707,7 +1721,13 @@ B<TODO: Check this is actually a perl list (array)>
 
 =back
 
+=for html <br />
+
 =item * C<"proxy client command">
+
+Arguments:
+
+=for html <br />
 
 =over
 
@@ -1717,9 +1737,15 @@ B<TODO: Check this is actually a perl list (array)>
 
 =item * string C<$data>
 
+=for html <br />
+
 =back
 
 =item * C<"proxy client dump">
+
+Arguments:
+
+=for html <br />
 
 =over
 
@@ -1733,11 +1759,13 @@ B<TODO: Check this is actually a perl list (array)>
 
 =head2 Display (FE) Common
 
-B<Requires to work properly:>
-
 =over
 
 =item * C<"gui print text">
+
+arguments:
+
+=for html <br />
 
 =over
 
@@ -1760,8 +1788,14 @@ similar to run-length coding.  A single line of printed output which varies in
 colour may emit this signal multiple times, once for each colour change.  The
 C<$fg>, C<$bg>, and C<$flags> contain the formatting information for C<$text>.
 
+=for html <br />
+
 
 =item * C<"gui print text finished">
+
+Arguments:
+
+=for html <br />
 
 =over
 
@@ -1782,6 +1816,10 @@ B<Provides signals:>
 
 =item * C<"complete word">
 
+Arguments:
+
+=for html <br />
+
 =over
 
 =item * arrayref of strings C<$strings_ref>
@@ -1790,7 +1828,9 @@ An arrayref which can be modified to add additional completion candidates.
 
 For example:
 
-    push @$strings_ref, "another_candidate";
+```perl
+    push$@$strings_ref, "another_candidate";
+```
 
 =item * L<Irssi::Window> C<$window>
 
@@ -2558,6 +2598,9 @@ The value of C<$key> is generally the same as the ASCII code, but with a few
 exceptions.  The following table shows the values produced:
 
     # Control Keys
+
+    # Note: Control-shift-key cannot be distinguished from Control-key.
+
     C-SPC /C-@       0
     C-a              1
     C-b .. C-h       2 .. 8
