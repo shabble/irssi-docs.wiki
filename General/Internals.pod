@@ -385,6 +385,87 @@ long as they are unambigious.
 
 =back
 
+
+
+
+=head2 C<fe-text> Initialisation.
+
+C<core_preinit()> is where all the F<irssi_dir> and F<irssi_binary> stuff is
+set up, as well as locating the config file.  Commandline Arguments has already
+been parsed by then.
+
+Irssi considers you a 'first-timer' if you don't have a ~/.irssi directory,
+or equivalent in whever you specified your C<--home>.
+
+C<textui_init()> begins the init() process, calling C<core_init()>, and hten
+a bunch of C<irc_*> init functions.
+
+C<core_init()> calls init on just about every internal module not directly
+related to chatnets.
+
+Shortly after all that, C<term_init()> is called, which through various layers
+of indirection and abstraction, initialises the curses and terminfo structures.
+
+term_init()
+  try: { term_init_int()
+            init_curses()
+              initscr() actually starts Ncurses.
+              Then a bunch of other init functions.  Many wrapped in #defines
+               presumably determined at ./configure time.
+                 start_color() called if they're enabled.
+
+       } -- if init_curses fails, term_init returns false. Irssi then doesn't start.
+  term_common_init()
+
+B<TODO:> meaning of HAVE_NCURSES_USE_DEFAULT_COLORS
+[[http://linux.die.net/man/3/use_default_colors]] - primarily used for things
+that don't draw over the whole of the screen, but Irssi generally does. Hmm.
+
+after C<use_default_colors()>,
+it loops over i .. COLOR_PAIRS (a define somewhere in curses header?),
+ calling C<init_pair()>
+
+Actually:
+
+	char ansi_tab[8] = { 0, 4, 2, 6, 1, 5, 3, 7 };
+    init_pair(num, ansi_tab[num & 7], num <= 7 ? -1 : ansi_tab[num >> 3]);
+
+Where num is the pair ID, ansi_tab[ (num & 0b0111) ] is foreground, and
+the background is either -1, or ansi_tab[ num / 8 ].
+
+color pair 63 is special, being 0, -1
+
+Default curses definitions for colours are:
+
+    COLOR_BLACK   0  So ansi_tab becomes: black, blue,    green,  cyan,
+    COLOR_RED	  1                       red,   magenta, yellow, white
+    COLOR_GREEN	  2  For no apparent
+    COLOR_YELLOW  3  reason.
+    COLOR_BLUE	  4
+    COLOR_MAGENTA 5
+    COLOR_CYAN	  6
+    COLOR_WHITE	  7
+
+if HAVE_NCURSES_USE_DEFAULT_COLORS isn't defined,
+colours are initialised identically, except there's no -1 for background,
+and COLOR_PAIR(63) is (0,0) (black on black).
+
+Clearly, -1 has something to do with the 'default colouring'.
+
+
+
+
+
+
+
+
+
+C<term_refresh_freeze()> and <term_refresh_thaw()> are used as counting semaphores,
+to lock to system from performing updates whilst the initialistion is occouring,
+allowing it to happen all at once after the final thaw() is called.
+
+
+
 =head2 Hacking on the Perl API
 
 B<Notes:>
