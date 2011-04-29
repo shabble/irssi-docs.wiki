@@ -406,6 +406,8 @@ related to chatnets.
 Shortly after all that, C<term_init()> is called, which through various layers
 of indirection and abstraction, initialises the curses and terminfo structures.
 
+=head3 F<term-curses.c>
+
 term_init()
   try: { term_init_int()
             init_curses()
@@ -452,12 +454,215 @@ and COLOR_PAIR(63) is (0,0) (black on black).
 
 Clearly, -1 has something to do with the 'default colouring'.
 
+clear() clears the screen, then returns.
+
+Window dimensions are set.
+
+C<term_common_init()> is called:
+
+ This mostly handles the 'lookandfeel' settings regarding colours, some charset
+ config, and binds the /resize and redraw commands.  It also installs a
+ SIGWINCH (window size change) handler if available.
+
+ The handler marks irssi as 'dirty', and also resize-dirty. Oddly, the same way
+ as the /resize and /redraw commands work. (presumably as a nudge if SIGWINCH
+ isn't handled properly by your system)
+
+
+Oddly, term-curses.c doesn't even seem to get built (on my system).
+
+B<TODO:> checkout why - some configure/makefile jiggery?
+configure has a:
+
+  --without-terminfo      Use curses backend instead of terminfo
+
+clearly they have similar interfaces.
+
+=head3 F<term.h>
+
+Appears to act as an interface (which both term-curses and term-terminfo share.
+
+=head3 F<term-terminfo.c>
+
+C<term-init()>
+
+Initialises lots of global (well, file-scoped static) vars, then calls
+terminfo_core_init().
+
+=head3 F<terminfo-core.c>
+
+F<terminfo_core_init()>
+
+stores the current TERM_REC struct, and restores it on deinit().
+then allocates a new one, and connects it up to STDIN/OUT.
+
+Calls term_setup on the new term.  If it fails, it restores the original
+frees itself, and returns.
+
+C<term_setup()>
+
+appears to be a mish-mash of #defines regarding whether terminfo or termcap is to
+be used.
+
+first the environment TERM-type is fetched, then the TERM_REC is initialised
+using either setuperm (see man terminfo), or [[tgetent|http://linux.die.net/man/3/tgetent]] if using termcap.
+
+This does not appear to have significant effect on the TERM_REC struct, since that
+is subsequently dealt wth using the C<term_fill_capabilities()> function.
+
+C<term_fill_capabilities()>
+
+This iterates over tcaps, a huge static multi-dimensional struct array containing
+details of the various terminfo/termcap parameters, including their types, and
+their byte indices into the TERM_REC struct, using the
+[[G_STRUCT_OFFSET|http://www.gtk.org/api/2.6/glib/glib-Standard-Macros.html#G-STRUCT-OFFSET:CAPS]]
+macro.
+
+```c
+
+typedef struct {
+    const char *ti_name; /* terminfo name */
+	const char *tc_name; /* termcap name */
+	int type;
+	unsigned int offset;
+} TERMINFO_REC;
+
+```
+
+For each element, a pointer to the appropriate spot in the C<TERM_REC> is found, and 
+the value is retrieved (via macros to abstract the cap/info issue), cast appropriately,
+and saved into the struct.
+
+After returning from C<term_fill_capabilities>, a large number of function
+pointers are assigned into the TERM_REC struct, based on the results from the prior
+capability gathering.
+
+After the cursor motion and character deletion features, text properties such
+as bold, standout, underline, etc are set.
+term->set_normal, a string with no attributes is also produced.
+
+C<terminfo_setup_colors()>
+
+First, all existing/original colours are freed (C<terminfo_colors_deinit()>),
+then a similar arrangement is used here:
+
+	static const char ansitab[16] = {
+		0, 4, 2, 6, 1, 5, 3, 7,
+		8, 12, 10, 14, 9, 13, 11, 15
+	};
+
+The ansitab values are only used if colours are force enabled however.
+
+term->set_fg and term->set_bg are mapped to _set_fg and _set_bg
+respectively.
+
+These functions use:
+
+tput(tparm(term->TI_fg[color % term->TI_colors]))
+
+tput is defined as a macro:
+
+```c
+    #define tput(s) tputs(s, 0, term_putchar)
+    inline static int term_putchar(int c)
+    {
+            return fputc(c, current_term->out);
+    }
+```
+
+C<tparm()> may be a terminfo [[function|http://linux.die.net/man/3/tparm]], or
+it could relate to F<tparm.c:C<tparm()>>. GDB is needed. (It may well be
+an actual part of curses, wedged in here for necessity).
+
+Returning to the colour setup, if the term has TI_setaf capabilities, they are
+used to pack 16 colours into the term-TI_fg array using 16 item  ansi colour table.
+
+If term has TI_setf, then TI_fg is packed with TI_colors.
+
+Finally, if forced, TI_fg is packed wth 8 ansi escape-sequence mappings,
+of the form '\e[%dm', using  ansi_table[x] + 30
+
+(see http://rtfm.etla.org/xterm/ctlseq.html)
+
+The same thing is done iwth the background colours, first trying setab, then setb,
+then (optionally) forcing '\e[%dm', using ansi_table[x] + 40.
 
 
 
+=head3 F<terminfo-core.h>
 
+struct _TERM_REC is a huge struct:
 
+```c
 
+struct _TERM_REC {
+        /* Functions */
+	void (*move)(TERM_REC *term, int x, int y);
+	void (*move_relative)(TERM_REC *term, int oldx, int oldy, int x, int y);
+	void (*set_cursor_visible)(TERM_REC *term, int set);
+	void (*scroll)(TERM_REC *term, int y1, int y2, int count);
+
+        void (*clear)(TERM_REC *term);
+	void (*clrtoeol)(TERM_REC *term);
+	void (*repeat)(TERM_REC *term, char chr, int count);
+
+	void (*set_fg)(TERM_REC *term, int color);
+	void (*set_bg)(TERM_REC *term, int color);
+	void (*set_normal)(TERM_REC *term);
+	void (*set_blink)(TERM_REC *term);
+	void (*set_bold)(TERM_REC *term);
+	void (*set_uline)(TERM_REC *term, int set);
+	void (*set_standout)(TERM_REC *term, int set);
+
+        void (*beep)(TERM_REC *term);
+
+#ifndef HAVE_TERMINFO
+	char buffer1[1024], buffer2[1024];
+#endif
+	FILE *in, *out;
+	struct termios tio, old_tio;
+
+        /* Terminal size */
+        int width, height;
+
+        /* Cursor movement */
+	const char *TI_smcup, *TI_rmcup, *TI_cup;
+	const char *TI_hpa, *TI_vpa, *TI_cub1, *TI_cuf1;
+        const char *TI_civis, *TI_cnorm;
+
+	/* Scrolling */
+	const char *TI_csr, *TI_wind;
+	const char *TI_ri, *TI_rin, *TI_ind, *TI_indn;
+	const char *TI_il, *TI_il1, *TI_dl, *TI_dl1;
+
+	/* Clearing screen */
+	const char *TI_clear, *TI_ed; /* + *TI_dl, *TI_dl1; */
+
+        /* Clearing to end of line */
+	const char *TI_el;
+
+	/* Repeating character */
+	const char *TI_rep;
+
+	/* Colors */
+	int TI_colors; /* numbers of colors in TI_fg[] and TI_bg[] */
+	const char *TI_sgr0; /* turn off all attributes */
+	const char *TI_smul, *TI_rmul; /* underline on/off */
+        const char *TI_smso, *TI_rmso; /* standout on/off */
+        const char *TI_bold, *TI_blink;
+	const char *TI_setaf, *TI_setab, *TI_setf, *TI_setb;
+
+        /* Colors - generated and dynamically allocated */
+	char **TI_fg, **TI_bg, *TI_normal;
+
+	/* Beep */
+        char *TI_bel;
+};
+```
+
+B<NOTE:>
+TI_colors seems to be the major stumbling block here. If it can be correctly
+detected, things will allocate and hopefully render correctly.
 
 
 C<term_refresh_freeze()> and <term_refresh_thaw()> are used as counting semaphores,
