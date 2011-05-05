@@ -72,9 +72,9 @@ See L<Irssi/"Signals">
 
 =over 4
 
-=item * C<GList* of ([^,]*)E<gt> C<glistptr_$1>
+=item * C<GList* of ([^,]*)E<gt>> C<glistptr_$1>
 
-=item * C<GSList* of (\w+)sE<gt> C<gslist_$1>
+=item * C<GSList* of (\w+)sE<gt>> C<gslist_$1>
 
 =item * C<char*> C<string>
 
@@ -167,6 +167,9 @@ Arguments:
 =for html <br />
 
 =over
+
+Emitted by two Irssi commands, C</UPGRADE>, and C</QUIT>.  Internally, it is
+used to exit the GLib mainloop and shut down Irssi completely.
 
 =item * I<None>
 
@@ -1829,7 +1832,7 @@ An arrayref which can be modified to add additional completion candidates.
 For example:
 
 ```perl
-    push$@$strings_ref, "another_candidate";
+    push @$strings_ref, "another_candidate";
 ```
 
 =item * L<Irssi::Window> C<$window>
