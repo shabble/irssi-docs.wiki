@@ -306,7 +306,199 @@ Highlights / Activity
 
 =head2 Formats, Abstracts, and Themes
 
+=head3 Colors:
+
+Colors are currently packaged into a single int. Actually, a single byte, with
+the top 24 bits being attribute flags.
+
+foreground = x & 0x0f (low 4 bits)
+background = x & 0xf0 >> 4 (high 4 bits, shifted down).
+
+Both giving them a selection of 16 colours (0-15, 8 of each bright & dark ANSI
+standard ones).
+
+Attribute flags are in the F<fe-text/term.h> header.
+
+ /* text attributes */
+ #define ATTR_RESETFG	0x0100
+ #define ATTR_RESETBG	0x0200
+ #define ATTR_BOLD	    0x0400
+ #define ATTR_BLINK     0x0800
+ #define ATTR_UNDERLINE	0x1000
+ #define ATTR_REVERSE	0x2000
+
+
 Internals of parsing/colours/layering of formats/theme abstracts, defaults.
+
+=head3 F<Formats.c>
+
+C<format_send_to_gui()>
+ * emits 'gui print text', which is pretty far down the chain.
+  * which is processed by either F<fe-text/gui-printtext.c> or F<fe-common/core/printtext.c>. Probably teh former.
+
+=head3 F<gui-printtext.c>
+
+```c 
+static void sig_gui_print_text(WINDOW_REC *window, void *fgcolor,
+			       void *bgcolor, void *pflags,
+			       char *str, TEXT_DEST_REC *dest);
+```
+
+Yeah, looks like it.  Need to analyse what the colors, pflags are here.
+
+``c
+	int fg, bg, flags, attr;
+
+	flags = GPOINTER_TO_INT(pflags);
+	fg = GPOINTER_TO_INT(fgcolor);
+	bg = GPOINTER_TO_INT(bgcolor);
+	get_colors(flags, &fg, &bg, &attr);
+
+	attr |= fg >= 0 ? fg : ATTR_RESETFG;
+	attr |= bg >= 0 ? (bg << 4) : ATTR_RESETBG;
+	term_set_extended_color(root_window, fg, bg);
+
+```
+
+C<get_colors()> looks like an interesting function. It limits the colours
+from going out of range, applies the GUI_PRINT_FLAG_* flags to them. Also might
+be responsible (at least in part) for mIRC color decoding.
+
+C<sig_gui_print_text()> only prints if the window argument is null, otherwise it
+is handled by:
+
+C<textbuffer_line_add_colors(view->buffer, &insert_after, fg, bg, flags)>
+
+TODO: Why?
+
+F<fe-text/textbuffer.c>
+
+C<textbuffer_line_add_colors(view->buffer, &insert_after, fg, bg, flags)>
+
+adds a bunch of enums about attribute flags to a data buffer, then
+passes it off to C<textbuffer_insert()>
+
+C<set_color()>
+
+appends a string in teh format "\004%c%c" to the provided str argument.
+called from:
+
+C<textbuffer_line2text()>
+
+which also does a bunch of "\004%c" insertions, depending on attributes.
+line2text is only ever called from F<lastlog.c>, C<textbuffer_find_text()>, and
+exposed to the Perl API.
+
+The \004 sequences are parsed by F<formats.c> as part of
+C<format_send_to_gui()> function.  send_to_gui actually prints things by calling
+the signal "gui print text", leading back to the gui-printtext.c.
+
+Are loops possible?
+
+
+There is also
+
+C<get_ansi_color()> in formats.c
+
+
+
+
+term_set_color(TERM_REC *win, int color):
+
+fg = color & 0x0f
+bg = (color & 0xf0) >> 4
+
+flags:
+#define ATTR_RESETFG	0x0100
+#define ATTR_RESETBG	0x0200
+#define ATTR_BOLD   	0x0400
+#define ATTR_BLINK      0x0800
+#define ATTR_UNDERLINE	0x1000
+#define ATTR_REVERSE	0x2000
+
+
+
+New API: 
+
+term_set_extended_color(TERM_REC *window, fg, bg).
+
+Both fg and bg are signed ints.  -1 is default.
+low byte (fg & 0xFF) is 256-mode colour.
+Additional
+
+
+
+    case 'X':
+    { 
+        /* TODO: Better numerical parsing code. */
+        const char *buf = *format;
+        char num_chars[4];
+        strncpy(num_chars, buf + 1, 3);
+        num_chars[3] = '\0';
+        fprintf(stderr, "got esc code X '%s'\n", num_chars);
+
+        int i;
+        for (i = 0; i < 4; i++) {
+            if (num_chars[i] > '9' || num_chars[i] < '0') {
+                num_chars[i] = '\0';
+            }
+        }
+
+        chars_consumed = strlen(num_chars);
+
+        int col_num = atoi(num_chars);
+        fprintf(stderr, "got esc code X num: %d\n", col_num);
+
+        // do stuff with number here.
+        /* g_string_append_c(out, 4); */
+		/* g_string_append_c(out, FORMAT_STYLE_MONOSPACE); */
+        break;
+    }
+    case 'x':
+        fprintf(stderr, "got esc code x\n");
+        break;
+
+
+
+
+
+
+
+
+
+
+
+
+
+My goal for 256-color processing is to keep the standard colors exactly the way
+they are now, but provide additional feature for those who want them.
+This will be in the form of 2 items:
+
+a /set enable_256_colour setting.
+
+a pair of colour format markers, %x, and %X.  Each will be followed by
+1-3 numbers, indicating your actual colour. %X will be background, %x will be
+foreground.
+
+E.g: prompt = "%x200[%n$*%x150]%n%X10:";
+
+for parsing reasons, it may be necessary to ensure that all numbers are 3 characters, and padded with 0's like %X004 - %x255.  Haven't got that far yet.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
