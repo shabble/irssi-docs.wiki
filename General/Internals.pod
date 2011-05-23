@@ -10,6 +10,38 @@ X<begin header>
 
 <hr />
 
+&nbsp;&nbsp;&nbsp;[[Code Organisation|Internals#Code_Organisation]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Design Hierarchy|Internals#Design_Hierarchy]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Filesystem Layout|Internals#Filesystem_Layout]]<br />
+&nbsp;&nbsp;&nbsp;[[Mainloop|Internals#Mainloop]]<br />
+&nbsp;&nbsp;&nbsp;[[Signals, And Their Handling|Internals#Signals,_And_Their_Handling]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[A Simplified Description|Internals#A_Simplified_Description]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[The Gory Details|Internals#The_Gory_Details]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Adding Signals|Internals#Adding_Signals]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notes|Internals#notes]]<br />
+&nbsp;&nbsp;&nbsp;[[Curses and Terminals|Internals#Curses_and_Terminals]]<br />
+&nbsp;&nbsp;&nbsp;[[Input Processing (keybindings, etc)|Internals#Input_Processing_(keybindings,_etc)]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Reading Keystrokes|Internals#Reading_Keystrokes]]<br />
+&nbsp;&nbsp;&nbsp;[[INPUT HANDLING|Internals#INPUT_HANDLING]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-readline.c|Internals#gui-readline.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.h|Internals#keyboard.h]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.c|Internals#keyboard.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Key-Bindings.|Internals#Handling_Key-Bindings.]]<br />
+&nbsp;&nbsp;&nbsp;[[History (inc. window level history)|Internals#History_(inc._window_level_history)]]<br />
+&nbsp;&nbsp;&nbsp;[[Window Management|Internals#Window_Management]]<br />
+&nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#Formats,_Abstracts,_and_Themes]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Colors:|Internals#Colors:]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Formats.c|Internals#Formats.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-printtext.c|Internals#gui-printtext.c]]<br />
+&nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#Perl_Scripting_Support]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Internals#Message_Levels]]<br />
+&nbsp;&nbsp;&nbsp;[[fe-text|Internals#fe-text]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term-curses.c|Internals#term-curses.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term.h|Internals#term.h]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term-terminfo.c|Internals#term-terminfo.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[terminfo-core.c|Internals#terminfo-core.c]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[terminfo-core.h|Internals#terminfo-core.h]]<br />
+&nbsp;&nbsp;&nbsp;[[Hacking on the Perl API|Internals#Hacking_on_the_Perl_API]]<br />
 
 
 =end html

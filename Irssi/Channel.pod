@@ -10,6 +10,18 @@ X<begin header>
 
 <hr />
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Channel#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Channel#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[destroy|Channel#destroy]]<br />
+&nbsp;&nbsp;&nbsp;[[bans|Channel#bans]]<br />
+&nbsp;&nbsp;&nbsp;[[ban_get_mask $nick, $ban_type|Channel#ban_get_mask_$nick,_$ban_type]]<br />
+&nbsp;&nbsp;&nbsp;[[banlist_add $ban, $nick, $time|Channel#banlist_add_$ban,_$nick,_$time]]<br />
+&nbsp;&nbsp;&nbsp;[[banlist_remove $ban|Channel#banlist_remove_$ban]]<br />
+&nbsp;&nbsp;&nbsp;[[nick_insert $nick, $op, $voice, $send_massjoin|Channel#nick_insert_$nick,_$op,_$voice,_$send_massjoin]]<br />
+&nbsp;&nbsp;&nbsp;[[nick_remove $nick|Channel#nick_remove_$nick]]<br />
+&nbsp;&nbsp;&nbsp;[[nick_find $nick|Channel#nick_find_$nick]]<br />
+&nbsp;&nbsp;&nbsp;[[nick_find_mask $mask|Channel#nick_find_mask_$mask]]<br />
+&nbsp;&nbsp;&nbsp;[[nicks|Channel#nicks]]<br />
 
 
 =end html

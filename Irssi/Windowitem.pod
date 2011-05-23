@@ -10,6 +10,19 @@ X<begin header>
 
 <hr />
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Windowitem#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Windowitem#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $str, $level|Windowitem#print_$str,_$level]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[printformat $level, $str, @args|Windowitem#printformat_$level,_$str,_@args]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|Windowitem#command_$string]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_active|Windowitem#set_active]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[change_server $server|Windowitem#change_server_$server]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[is_active|Windowitem#is_active]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_dcc $item|Windowitem#get_dcc_$item]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window|Windowitem#window]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_create $automatic|Windowitem#window_create_$automatic]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[activity $data_level $hilight_colour|Windowitem#activity_$data_level_$hilight_colour]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[parse_special $str, $data, $flags|Windowitem#parse_special_$str,_$data,_$flags]]<br />
 
 
 =end html

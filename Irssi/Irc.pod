@@ -10,6 +10,10 @@ X<begin header>
 
 <hr />
 
+&nbsp;&nbsp;&nbsp;[[TODO|Irc#TODO]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Irc#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[Accessors|Irc#Accessors]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dccs|Irc#dccs]]<br />
 
 
 =end html

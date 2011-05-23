@@ -10,6 +10,10 @@ X<begin header>
 
 <hr />
 
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ignore#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Ignore#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[add_rec|Ignore#add_rec]]<br />
+&nbsp;&nbsp;&nbsp;[[update_rec|Ignore#update_rec]]<br />
 
 
 =end html
