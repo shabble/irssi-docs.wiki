@@ -286,10 +286,127 @@ B<Note:> C<gui_entry_insert_char()> gets called anyway, if  C<key_pressed()> ret
 
 =back
 
-=head3 Handling Key-Bindings.
+=head2 INPUT HANDLING
+
+=head3 F<gui-readline.c>
+
+This is where the stdin listener is added to the main glib mainloop, and calls
+the C<sig_input> function whenever data is ready to be received.
+
+C<sig_input> uses the C<term_gets> function from F<term-terminfo> or F<term-ncurses>
+to read the actual character before processing.
+
+C<sig_input> handles some of the paste detection code (checking input against
+a timestamp of the previous input, and triggering a response if hte delay is
+too small).
+
+It then sends a C<gui key pressed> signal containing a single parameter, a single
+byte containing the keycode of the pressed key.
+
+F<gui-readline.c> also has a C<sig_gui_key_pressed> signal handler which pre-processes
+the input, converting it from a single char into a short string conforming to the
+usual irssi 'bind' conventions (eg: ctrl-x is represented by "^X", delete (0x7f) by "^?".
+
+The handler tests a flag C<escape_next_key>, which is a function provided by gui-readline which can itself be bound to a key.  If set, the key is printed (passed to C<gui_entry_insert_char>) verbatim.
+
+Otherwise, C<key_pressed> in F<keyboard.c> is called.  The return value of this function determines whether the key should be printed via gui_entry_... as above.
+The value must be negative in order for the char to be printed.
+
+=head3 F<keyboard.h>
+
+3 major datastrctures of interest:
+
+```c
+
+typedef struct _KEYBOARD_REC KEYBOARD_REC;
+typedef struct _KEYINFO_REC KEYINFO_REC;
+typedef struct _KEY_REC KEY_REC;
+
+struct _KEYINFO_REC {
+	char *id;
+	char *description;
+
+	GSList *keys, *default_keys;
+};
+
+struct _KEY_REC {
+	KEYINFO_REC *info;
+
+	char *key;
+	char *data;
+};
+
+struct _KEYBOARD_REC {
+     char *name;
+     char *key_state; /* the ongoing key combo */
+     void *gui_data; /* GUI specific data sent in "key pressed" signal */
+};
+
+```
+
+=head3 F<keyboard.c>
+
+The main API to this file contains the following functions:
+
+```c
+KEYBOARD_REC *keyboard_create(char *name, void *gui_data);
+
+/* Destroys a keyboard */
+void keyboard_destroy(KEYBOARD_REC *keyboard);
+
+
+/* Returns 1 if key press was consumed, -1 if not, 0 if it's beginning of a
+   key combo. Control characters should be sent as "^@" .. "^_" instead of
+   #0..#31 chars, #127 should be sent as ^? */
+int key_pressed(KEYBOARD_REC *keyboard, const char *key);
+
+void key_bind(const char *id, const char *description,
+	      const char *key_default, const char *data, SIGNAL_FUNC func);
+void key_unbind(const char *id, SIGNAL_FUNC func);
+
+void key_configure_freeze(void);
+void key_configure_thaw(void);
+
+void key_configure_add(const char *id, const char *key, const char *data);
+void key_configure_remove(const char *key);
+
+KEYINFO_REC *key_info_find(const char *id);
+
+```
 
 Bindings are mostly handled by
 F<[[fe-common/core/keyboard.c|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c]]>.
+
+
+default bindings are initialised from F<gui-readline.c:init()>, whilst user bindings
+are handled by C<cmd_bind> in F<keyboard.c>.  The primary binding setup is
+handled by C<key_configure_add(id, key, data)>.
+
+
+
+=head3 Handling Key-Bindings.
+
+Binding processing starts when C<key_pressed> is called with a string representing
+the character typed.
+
+F<keyboard.c> maintains a list C<used_keys[256}> of initial keys.  The first
+test key_pressed performs is to check that:a
+
+=over
+
+=item C<key_state> of keyboard object is null
+
+=item length of input is 1 (key[1] contains C<'\0'>)
+
+=item used_keys[key[0]] is 0
+
+=back
+
+If all these tests are positive, the function returns with -1, inidicating that
+no binding exists, and hte key should just be printed to the input field.
+
+
+
 
 
 =head2 History (inc. window level history)
@@ -484,7 +601,7 @@ E.g: prompt = "%x200[%n$*%x150]%n%X10:";
 
 for parsing reasons, it may be necessary to ensure that all numbers are 3 characters, and padded with 0's like %X004 - %x255.  Haven't got that far yet.
 
-
+B<NOTE:> This has now changed to require exactly 2 Hex digits (C</[0-0a-f]{2}/i>) to specify colour.
 
 
 
