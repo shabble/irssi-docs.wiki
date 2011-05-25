@@ -102,6 +102,8 @@ The goal of this document is to describe in detail, the following information:
 
 =over 4
 
+=item * B<FIX THE LINKS>
+
 =item * What signals exist
 
 =item * What their arguments are
@@ -2775,7 +2777,7 @@ Arguments:
 
 =over
 
-=item * L<Irssi::Script> C<$script>
+=item * [[Irssi::Script|script]] C<$script>
 
 =item * string C<$error_msg>
 

@@ -1,4 +1,4 @@
-__END__
+=pod
 
 =head1 Irssi::Script
 
@@ -17,8 +17,17 @@ X<begin header>
 
 X<end header>
 
-I<Undocumented>
 
+=head2 ATTRIBUTES
 
+C<Script-E<gt>{}>
+    name    - the name of the script
+    package - package which the script is loaded into, Irssi::Script::X
+    path    - path to the script file?
+    data    - unknown?
 
+=head2 METHODS
 
+I<None>
+
+=cut

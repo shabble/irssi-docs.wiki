@@ -27,8 +27,9 @@ read the [[Contributions]] page for details on how to add additional info.
 
 ### Diving In
 
-Currently, the best place to get started is by reading the [[Guide]] page, which
-covers a lot of the basics of Irssi scripting with plenty of helpful examples.
+A good place to get started is by reading the [[Guide]] page, which covers a lot
+of the basics of Irssi scripting with plenty of helpful examples and cookbook
+style code snippets.
 
 ### API Documents
 
