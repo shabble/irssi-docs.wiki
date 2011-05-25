@@ -228,15 +228,13 @@ Arguments:
 
 =over
 
-Emitted by two Irssi commands, C</UPGRADE>, and C</QUIT>.  Internally, it is
-used to exit the GLib mainloop and shut down Irssi completely.
-
 =item * I<None>
 
 =back
 
 Emitted as the last operation of the C</QUIT> command, and also by the
-C</UPGRADE> command.
+C</UPGRADE> command. Internally, it is used to exit the GLib mainloop and shut
+down Irssi completely.
 
 =for html <br />
 
