@@ -25,3 +25,4 @@ You can also try:
 * [[http://mindboggle.us/irssi/scripts/perl/]][[img/external_link.png]]
 * [[http://mauke.dyndns.org/stuff/irssi/]][[img/external_link.png]]
 * [[http://vague.se/irssi/scripts/]][[img/external_link.png]]
+* [[http://juerd.nl/site.plp/irssi]][[img/external_link.png]]
