@@ -77,8 +77,10 @@ X<end header>
                  /
         lib-config
 
-    (IRC, ICQ, xxx and yyy are chat protocols ..)
-    (sub1 and sub2 are submodules of IRC module, like DCC and flood protect)
+    (IRC, ICQ, xxx and yyy are chat protocols ...)
+    (sub1 and sub2 are submodules of IRC module,
+     like DCC and flood protect)
+
     [[design.txt|http://irssi.org/documentation/design]]
 
 =head3 Filesystem Layout
