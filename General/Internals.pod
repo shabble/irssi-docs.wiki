@@ -105,6 +105,8 @@ X<end header>
         |-- textui
         `-- ui
 
+=for html <img href="img/module-hierarchy.png title="module hierarchy />
+
 Irssi is designed to be somewhat modular, so that different frontends can be
 attached to the IRC client bits for people who like shiney windows, and suchlike.
 
@@ -121,9 +123,11 @@ because it's the most useful, and most widely used.
 
 =head2 Mainloop
 
-The F<[[fe-text/irssi.c|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L1]]> contains the program entry-point, which consists of
-calling C<*_init()> on just about every other module, parsing some commandline
-options, and then starting up the mainloop.
+The
+F<[[fe-text/irssi.c|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L1]]>
+contains the program entry-point, which consists of calling C<*_init()> on just
+about every other module, parsing some commandline options, and then starting up
+the mainloop.
 
 Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]], and
 runs in an event-driven sort of way, using the GLib loop to handle IO Polling
@@ -137,7 +141,8 @@ executes one iteration of the GLib event loop, and then unlocks the terminal.
 A C<SIGHUP> handler is installed to re-read the config file, which is checked next.
 
 Finally,
-C<[[dirty_check()|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L112]]> determines if the terminal has been resized, or if a full screen update is
+C<[[dirty_check()|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L112]]>
+determines if the terminal has been resized, or if a full screen update is
 needed.
 
 =head2 Signals, And Their Handling
@@ -150,7 +155,9 @@ Signals can be thought of as a type of the
 
 =head3 A Simplified Description
 
-Because Irssi is single-threaded, only a single signal can be truly "active" at any given time.  However, since a handler for a given signal can cause the emission of another, a "call-stack" of signals is maintained.
+Because Irssi is single-threaded, only a single signal can be truly "active" at
+any given time.  However, since a handler for a given signal can cause the
+emission of another, a "call-stack" of signals is maintained.
 
 When a signal is emitted, A list of subscribers to that signal is fetched, and
 the callback function for each subscriber is called, in order of a priority value.
@@ -297,11 +304,15 @@ Any way to determine the current "signal stack"?
 
 =head3 Reading Keystrokes
 
-F<[[fe-text/gui-readline|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L1]]> is responsible for listening for keypresses, via a GLib input listener
-attached to STDIN.
+F<[[fe-text/gui-readline|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L1]]>
+is responsible for listening for keypresses, via a GLib input listener attached
+to STDIN.
 
-When a keystroke is received, it calls the C<[[sig_input|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L637]]> function, which checks for a few things
-(e.g.: if it is likely part of a clipboard paste, due to the delay between characters), and then emits a C<"gui key pressed"> signal.
+When a keystroke is received, it calls the
+C<[[sig_input|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-readline.c#L637]]>
+function, which checks for a few things (e.g.: if it is likely part of a
+clipboard paste, due to the delay between characters), and then emits a C<"gui
+key pressed"> signal.
 
 The only default handler for C<"gui key pressed"> also resides within
 F<gui-readline.c>, and performs the following tasks:
@@ -312,7 +323,11 @@ F<gui-readline.c>, and performs the following tasks:
 
 =item * Converts the numeric keystroke value into a string.
 
-=item * Passes the key-string to either C<[[keyboard.c:key_pressed()|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c#L556]]> or C<[[gui-entry.c:gui_entry_insert_char()|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-entry.c#L488]]> depending on the value of C<escape_next_key>
+=item * Passes the key-string to either
+C<[[keyboard.c:key_pressed()|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c#L556]]>
+or
+C<[[gui-entry.c:gui_entry_insert_char()|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-entry.c#L488]]>
+depending on the value of C<escape_next_key>
 
 B<Note:> C<gui_entry_insert_char()> gets called anyway, if  C<key_pressed()> returns E<gt> 0
 
@@ -339,10 +354,13 @@ F<gui-readline.c> also has a C<sig_gui_key_pressed> signal handler which pre-pro
 the input, converting it from a single char into a short string conforming to the
 usual irssi 'bind' conventions (eg: ctrl-x is represented by "^X", delete (0x7f) by "^?".
 
-The handler tests a flag C<escape_next_key>, which is a function provided by gui-readline which can itself be bound to a key.  If set, the key is printed (passed to C<gui_entry_insert_char>) verbatim.
+The handler tests a flag C<escape_next_key>, which is a function provided by
+gui-readline which can itself be bound to a key.  If set, the key is printed
+(passed to C<gui_entry_insert_char>) verbatim.
 
-Otherwise, C<key_pressed> in F<keyboard.c> is called.  The return value of this function determines whether the key should be printed via gui_entry_... as above.
-The value must be negative in order for the char to be printed.
+Otherwise, C<key_pressed> in F<keyboard.c> is called.  The return value of this
+function determines whether the key should be printed via gui_entry_... as
+above.  The value must be negative in order for the char to be printed.
 
 =head3 F<keyboard.h>
 
