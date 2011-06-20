@@ -82,7 +82,7 @@ X<end header>
      like DCC and flood protect)
 
 
-=for html See [http://irssi.org/documentation/design]] <img src="img/external_link.png"> for additional details
+=for html See [[http://irssi.org/documentation/design]] <img src="img/external_link.png"> for additional details
 
 =head3 Filesystem Layout
 
