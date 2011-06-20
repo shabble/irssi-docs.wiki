@@ -83,6 +83,7 @@ X<end header>
 
 =head3 Filesystem Layout
 
+=begin text
     .
     |-- core
     |-- fe-common
@@ -104,6 +105,8 @@ X<end header>
         |-- irc
         |-- textui
         `-- ui
+
+=end text
 
 =for html <img src="img/module-hierarchy.png" title="module hierarchy" />
 
