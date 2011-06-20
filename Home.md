@@ -61,7 +61,11 @@ feeling brave.
 A complete [[index]] is also available, although it must be generated off-site, 
 and may not be 100% up to date.
 
+<a name="Deeper">
 ### Going Deeper
+</a>
+
+`...` what to put here?
 
 ## Overview
 
