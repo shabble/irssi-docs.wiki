@@ -237,6 +237,8 @@
 ## [[Reconnect|Reconnect]]
 &nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Reconnect#ATTRIBUTES]]<br />
 ## [[Script|Script]]
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Script#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Script#METHODS]]<br />
 ## [[Server|Server]]
 ## [[Signals|Signals]]
 &nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#DESCRIPTION]]<br />
