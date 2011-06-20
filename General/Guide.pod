@@ -186,17 +186,30 @@ B<TODO: Figure out a basic script to use as an example>
 
 =head3 Preamble
 
+The preamble of a script contains certain metadata for the script, declared
+as a package variable (via C<use vars qw/$var/;> or C<our $var;>.
+
+The specification for the various fields of the header can be found on the
+[[Header|headers]] page.  Note that not all scripts use all the parameters,
+and sometimes include additional ones.
+
+
 All scripts should contain a header as follows:
 
 ```perl
     use strict;
     use warnings;
 
-    use vars qw($VERSION %IRSSI);
+    # This is a common method of declaring package scoped variables before the
+    # 'our' keyword was introduced.  You should pick one form or the other, but
+    # generally speaking, the our $var is preferred in new code.
+
+    #use vars qw($VERSION %IRSSI);
+
     use Irssi;
 
-    $VERSION = '1.00';
-    %IRSSI = (
+    our $VERSION = '1.00';
+    our %IRSSI = (
         authors     => 'Author Name(s)',
         contact     => 'author_email@example.com',
         name        => 'Script Title',
@@ -208,7 +221,8 @@ The first two lines are optional, but strongly advised. They provide far greater
 error checking and diagnostics should you make a mistake in your code.
 
 The C<use vars qw($VERSION %IRSSI)> defines two global variables, which are then
-set below to the appropriate values.
+set below to the appropriate values. As described in the comment above, the
+C<our $VERSION = '0.1';> form is preferred.
 
 C<use Irssi> tells the script to make the various L<Irssi> support functions available.
 Additional parameters passed here with C<qw/.../> can be used to import functions into
@@ -218,6 +232,16 @@ The C<%IRSSI> hash is not used directly by irssi, but scripts such as
 F<scriptassist.pl> can use this information to help keep track of script
 versions and notify you of upgrades.
 
+=head4 Accessing Script Metadata From Outside Irssi
+
+In some rare situations, you may wish to access the metadata hash or version
+from a program external to Irssi.  The module
+[Irssi::Script::InfoParser|http://www.cpan.org/modules/by-authors/id/S/SH/SHABBLE/Irssi-Script-InfoParser-0.004-TRIAL.tar.gz]]
+allows this to be performed with a reasonable level of success, depending on the complexity
+of the hash structure.  The script is not itself loaded, but rather parsed using the
+[[PPI|http://search.cpan.org/~adamk/PPI-1.215/lib/PPI.pm]] libraries, and relies to some degree
+on pattern-matching to extract the metadata.  Complex values, such as the return values from functions,
+or anything more complex than string concatenation are unlikely to be parsed correctly.
 
 =head2 COMMONLY SCRIPTED TASKS
 

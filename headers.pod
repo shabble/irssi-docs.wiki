@@ -7,7 +7,7 @@ Irssi header specification
 
     use strict;
     use vars qw($VERSION %IRSSI);
-    
+
     # header begins here
     use Irssi 20020120.0250 ();
     $VERSION = "123";
@@ -70,12 +70,16 @@ Juerd <juerd@juerd.nl>
 
 =head1 SEE ALSO
 
-http://strugglers.net/~dgl/irssi.html - The other proposal
+=over 4
 
-http://irssi.org/ - The official Irssi site
+=item [[The other proposal|http://strugglers.net/~dgl/irssi.html]]
 
-http://juerd.nl/irssi/ - Home of this document
+=item [[The official Irssi site|http://irssi.org/]]
 
-http://scripts.irssi.de/ - Huge Irssi script archive
+=item [[Home of this document|http://juerd.nl/irssi/]]
+
+=item [[Huge Irssi script archive|http://scripts.irssi.de/]]
+
+=back
 
 =cut
