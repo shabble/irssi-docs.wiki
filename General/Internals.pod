@@ -81,7 +81,8 @@ X<end header>
     (sub1 and sub2 are submodules of IRC module,
      like DCC and flood protect)
 
-    [[design.txt|http://irssi.org/documentation/design]]
+
+=for html See [http://irssi.org/documentation/design]] <img src="img/external_link.png"> for additional details
 
 =head3 Filesystem Layout
 
