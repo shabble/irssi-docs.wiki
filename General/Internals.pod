@@ -105,7 +105,7 @@ X<end header>
         |-- textui
         `-- ui
 
-=for html <img src="img/module-hierarchy.png title="module hierarchy />
+=for html <img src="img/module-hierarchy.png" title="module hierarchy" />
 
 Irssi is designed to be somewhat modular, so that different frontends can be
 attached to the IRC client bits for people who like shiney windows, and suchlike.
