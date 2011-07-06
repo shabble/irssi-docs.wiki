@@ -26,3 +26,4 @@ You can also try:
 * [[http://mauke.dyndns.org/stuff/irssi/]][[img/external_link.png]]
 * [[http://vague.se/irssi/scripts/]][[img/external_link.png]]
 * [[http://juerd.nl/site.plp/irssi]][[img/external_link.png]]
+* [[http://mauke.dyndns.org/stuff/irssi/lib/IrssiX/]][[img/external_link.png]]
