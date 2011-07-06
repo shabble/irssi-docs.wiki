@@ -21,9 +21,41 @@ available elsewhere.  In theory, it should be editable by anyone with a github
 account, and I encourage users to add further details where possible.  Please
 read the [[Contributions]] page for details on how to add additional info.
 
+### Origins
+
+This wiki started out as my personal attempt to convert the
+[[Irssi perl documentation|http://irssi.org/documentation/perl]][[img/external_link.png]]
+into [[POD|http://perldoc.perl.org/perlpod.html]][[img/external_link.png]]
+format so it can be linked together. I've since expanded it to include various
+bits of personal content, clarification, and some examples of things. It is now
+a wiki, in the hope other people will contribute.
+
 <a name="Where_to_Start">
 ## Where to Start
 </a>
+
+Currently, the best place to get started is by reading the [[Guide]] page, or
+beginning with the [[Irssi]] module document which contains much of the scripting
+functionality and links to other items.
+
+For those who are looking for documentation on [[Signals]], an annotated list is
+available, or the full [[automatically extracted list|all_signals]] if you're
+feeling brave.
+
+Anyone interested in hacking on the Irssi internals themselves, or looking to
+write a [[loadable module|Module]] rather than just a script, should have a look
+at the [[Internals]] page.
+
+For the impatient, there are full lists of:
+
+* [[Functions|xsfuncs_args]] -- A complete dump of all the Perl accessible functions.
+* [[Signals|all_signals]] -- Note that these do not have their parameters listed.
+* [[Theme Dump|complete_themes]] - A list of all the abstracts and internal
+  formats.
+  
+Anyone interested in hacking on the Irssi internals themselves, or looking to
+write a loadable [[Module]] rather than just a script, should have a look at the
+[[Internals]] page.
 
 ### Diving In
 
@@ -66,40 +98,6 @@ and may not be 100% up to date.
 </a>
 
 `...` what to put here?
-
-## Overview
-
-It is intended to provide a more comprehensive listing and description of the
-scripting capabilities of the [Irssi](http://irssi.org)[[img/external_link.png]] IRC
-Client than is currently available elsewhere.  In theory, it should be editable
-by anyone with a github account, and I encourage users to add further details
-where possible.  Please read the [[Contributions]] page for details on how to
-add additional info.
-
-## Where to Start
-
-Currently, the best place to get started is by reading the [[Guide]] page, or
-beginning with the [[Irssi]] article which contains much of the scripting
-functionality and links to other items.
-
-For those who are looking for documentation on [[Signals]], an annotated list is
-available, or the full [[automatically extracted list|all_signals]] if you're
-feeling brave.
-
-Anyone interested in hacking on the Irssi internals themselves, or looking to
-write a loadable [[Module]] rather than just a script, should have a look at the
-[[Internals]] page.
-
-For the impatient, there are full lists of:
-
-* [[Functions|xsfuncs_args]] -- A complete dump of all the Perl accessible functions.
-* [[Signals|all_signals]] -- Note that these do not have their parameters listed.
-* [[Theme Dump|complete_themes]] - A list of all the abstracts and internal
-  formats.
-  
-Anyone interested in hacking on the Irssi internals themselves, or looking to
-write a loadable [[Module]] rather than just a script, should have a look at the
-[[Internals]] page.
 
 <a name="Other_Useful_Resources">
 ## Other Useful Resources
