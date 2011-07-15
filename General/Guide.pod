@@ -424,7 +424,7 @@ Irssi::command_bind("test_redir", \\&cmd_test_redir);
 ```
 
 I<This snippet was mutilated from an original script provided by C<Bazerka> on
-#Freenode/#irssi>.
+Freenode/#irssi>.
 
 B<Note:> In order to use the redirection features, the specific command must be
 registered with Irssi.  A number of common functions (listed at the bottom of
@@ -487,10 +487,18 @@ In theory, it might be possible to look up the expected formats for the data
 in question, and use those as a more reliable template for parsing, but this
 is significantly nontrivial.
 
+B<TODO: Example?>
+
 =head2 Sharing Code Between Scripts
 
 There are 2 main ways for scripts to communicate, either via emitting and
 handling Irssi signals, or by calling functions from one another directly.
+
+In general, the "proper" way to implement communication between scripts is
+through the use of custom registered signals.  The latter approach of hunting
+around inside another scripts package for functions is more likely to cause
+problems, and should really only be used if there is a compelling reason
+(such as performance, I<if> the inter-script communication is your bottleneck).
 
 =head3 Using Signals
 
@@ -544,22 +552,6 @@ C<func> function, the following code can be used to call it.
 
 ```perl
 
-use Symbol qw/qualify_to_ref/;
-
-my $script_package = "Irssi::Script::NAME";
-my $function_name = "func";
-my @args = ('a' .. 'z');
-*{qualify_to_ref($function_name, $script_package)}{CODE}->(@args);
-
-```
-
-See L<Symbol> for further details.
-
-An alternative, and most likely better approach, is to use the C<can>
-method provided by the C<UNIVERSAL> base class, in the following manner:
-
-```perl
-
 sub call_other_script {
     my ($script_package, $function_name, @args) = @_;
     $script_package->can($function_name)->(@args);
@@ -575,9 +567,26 @@ sub call_other_script {
 
 ```
 
-I<C<UNIVERSAL-E<gt>can()-E<g>()> was sugested by LeoNerd on Freenode/#perl>.
+I<C<UNIVERSAL-E<gt>can()-E<gt>()> was suggested by LeoNerd on Freenode/#perl>.
 
 Additional documentation is available at L<http://perldoc.perl.org/UNIVERSAL.html>.
+
+An alternative, but messier, approach is to use the C<qualify_to_ref()> function
+from the L<Symbol> package.
+
+```perl
+
+use Symbol qw/qualify_to_ref/;
+
+my $script_package = "Irssi::Script::NAME";
+my $function_name = "func";
+my @args = ('a' .. 'z');
+*{qualify_to_ref($function_name, $script_package)}{CODE}->(@args);
+
+```
+
+See L<Symbol> for further details.
+
 
 In both cases, there may be some situations under which the function call could
 fail (for example, the target script being unloaded at exactly the same time the
@@ -591,7 +600,7 @@ eval {
 
 if ($@) {
     # some error has occurred, and $result will be unreliable.
-    ....
+    ...
 }
 
 ```
@@ -656,6 +665,7 @@ for more complex tasks, you can hook into the autocompletion system itself.
 
 In order to create your own completions, you must intercept the C<complete
 word> signal and return a list of completion candidates.
+
 ```perl
     sub do_complete {
         my ($strings, $window, $word, $linestart, $want_space) = @_;
@@ -675,8 +685,9 @@ word> signal and return a list of completion candidates.
 
     Irssi::signal_add_first('complete word',  \\&do_complete);
 ```
+
 I<This snippet taken from
-L<F<complete_lastspoke.pl>|http://scripts.irssi.org/scripts/complete_lastspoke.pl>
+[[F<complete_lastspoke.pl>|http://scripts.irssi.org/scripts/complete_lastspoke.pl]]
 by Daenyth>
 
 =head3 Use Settings for Customisation
