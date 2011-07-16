@@ -2,6 +2,8 @@ __END__
 
 =head1 Formats
 
+Primary source of content from [[docs/formats|http://irssi.org/documentation/formats]].
+
 X<begin header>
 
 =begin html
@@ -23,6 +25,8 @@ X<begin header>
 X<end header>
 
 =head2 COLOURS
+
+=head3 Local Colours
 
 In the following table, C<C1> indicates the bright or bold version of a character,
 dependng on your terminal configuration.  C<C2> produces the standard (dull/dark)
@@ -72,6 +76,75 @@ Irssi's colors that you can use in text formats, hilights, etc:
 
 Some terminals do no support all of these attributes, and it may necessary to
 troubleshoot your terminal for those kinds of problems before blaming irssi.
+
+These colours can be used within formats and theme abstracts, or they can be
+used in scripts, if you pass the string through L<Irssi/
+=head3 Colourising Text in IRC
+
+It is possible to send messages to both individual users and channels which contain
+a different style of embedded colour codes.
+
+They originated with [[mIRC|http://www.mirc.com/]], but have long been considered
+a de-facto standard.  They can be produced interactively with the following
+key-combinations (assuming the keys have not been bound to some other function)
+
+In the list below, '#' means a number as MIRC color code):
+
+     \x{02}    <Ctrl>-b        set bold
+     \x{03}    <Ctrl>-c #[,#]  set foreground and optionally background color.
+                     There is no space between the C-c and number(s).
+     \x{  }    <Ctrl>-o        reset all formats to plain text
+     \x{  }    <Ctrl>-v        set inverted color mode
+     \x{  }    <Ctrl>-_        set underline
+     \x{  }    <Ctrl>-7        same as <Ctrl>-_
+
+
+To reset a mode set it again:
+
+   <Ctrl-C>3<Ctrl-V>FOO<Ctrl-V>BAR
+
+creates black on green FOO followed by a green on black BAR
+
+
+
+              foreground (fg)     background (bg)
+  -------------------------------------------------------
+   0          white               light gray   + blinking fg
+   1          black               black
+   2          blue                blue
+   3          green               green
+   4          light red           red          + blinking fg
+   5          red                 red
+   6          magenta (purple)    magenta
+   7          orange              orange
+   8          yellow              orange       + blinking fg
+   9          light green         green        + blinking fg
+   10         cyan                cyan
+   11         light cyan          cyan         + blinking fg
+   12         light blue          blue         + blinking fg
+   13         light magenta       magenta      + blinking fg
+   14         gray                black        + blinking fg
+   15         light gray          light gray
+
+
+These colors may differ depending on how your terminal is configured.  In
+particular the meaning for background may be the same as for the foreground
+(bright colors, no blinking), and orange often looks like brown or dark yellow.
+
+B<Note:> Some IRC channels consider overusing (or even just using) colours
+irritating, and you may find yourself kicked for using them.  It is also
+possible, on certain IRC servers, to set a channel mode which prevents colours
+from appearing; the server filters out the codes before sending your message to
+the other users.
+
+Finally, you can achieve the same effects from within Perl scripting code
+using something along the lines of:
+
+    Irssi::active_win->command("say \x{03}3Meep!");
+
+The C<\x{..}> is used to insert the special characters such as C<Ctrl-C>. See
+the key-codes list above for which characters to print in place of the
+control-characters.
 
 =head2 VARIABLE SYNTAX
 
