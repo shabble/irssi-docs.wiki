@@ -124,7 +124,7 @@ B<Note:> When wrapping scriptlets in aliases, you must be aware of the escaping
 rules necessary.  Aliases treat C<;> as a command separator, so you must escape
 it within your script as C<\;>.  Variable (C<$> symbols must also be protected,
 either with a backslash escape, or by doubling them up (C<$foo> becomes
-C<$$foo>, etc.  You must also be careful about where your actual alias argumentsa
+C<$$foo>, etc.  You must also be careful about where your actual alias arguments
 are going to be inserted.  If you do not specify them anywhere, they will be
 added at the end in the form C<$0->.
 
@@ -182,7 +182,11 @@ B<Note:> This section has considerable overlap with L<Juerd's Scripting
 Tutorial|http://juerd.nl/site.plp/irssiscripttut>, which you may also
 wish to read.
 
-B<TODO: Figure out a basic script to use as an example>
+A basic skeleton of a script with the preamble and documentation stubbed in
+called
+[[template.pl|https://github.com/shabble/irssi-scripts/blob/master/feature-tests/template.pl]]
+is a good starting point for new scripts.
+
 
 =head3 Preamble
 
@@ -211,12 +215,14 @@ All scripts should contain a header as follows:
     our $VERSION = '1.00';
     our %IRSSI = (
         authors     => 'Author Name(s)',
-        contact     => 'author_email@example.com',
+        contact     => 'author_email@example.com another_author@example.com',
         name        => 'Script Title',
-        description => 'Longer script description ',
+        description => 'Longer script description, '
+                    .  'maybe on multiple lines',
         license     => 'Public Domain',
     );
 ```
+
 The first two lines are optional, but strongly advised. They provide far greater
 error checking and diagnostics should you make a mistake in your code.
 
@@ -224,9 +230,10 @@ The C<use vars qw($VERSION %IRSSI)> defines two global variables, which are then
 set below to the appropriate values. As described in the comment above, the
 C<our $VERSION = '0.1';> form is preferred.
 
-C<use Irssi> tells the script to make the various L<Irssi> support functions available.
-Additional parameters passed here with C<qw/.../> can be used to import functions into
-the current script namespace.
+C<use Irssi> tells the script to make the various L<Irssi> support functions
+available.  Additional parameters passed here as a list with C<qw/.../> or
+C<('...', '...', ...)> can be used to import functions into the current script
+namespace.
 
 The C<%IRSSI> hash is not used directly by irssi, but scripts such as
 F<scriptassist.pl> can use this information to help keep track of script
@@ -738,6 +745,16 @@ so all settings must be checked when the signal arrives.
 The last section of the example, the C<do_something()> function, changes
 the value of our setting, and then triggers the signal to ensure all other
 code is aware of the change.
+
+There are 6 types of settings; C<str> - a standard string type, C<int> - a
+signed 32-bit integer type, C<bool>, a boolean type, C<time> - a time-duration
+type, expressed as a signed 32-bit integer number of milliseconds, C<level> -
+a specialised string type, accepting a space-separated list of message-level names
+optionally prepended with a C<+> or C<->, and C<size> - a type representing a
+number of bytes, typically in the form of a number followed by a suffix
+such as "g[bytes]" or "k[bytes]".
+
+See [[Irssi#settings]].
 
 B<TODO: different types of settings>
 
