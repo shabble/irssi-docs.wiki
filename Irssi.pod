@@ -980,6 +980,12 @@ or
     $window->printformat(MSGLEVEL_CRAP, 'format_blah', @format_data);
 ```
 
+=begin html
+
+<a name="parse_special"></a>
+
+=end html
+
 =over 4
 
 =item * C<parse_special $str, $data, $flags>
