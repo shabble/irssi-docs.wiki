@@ -775,19 +775,29 @@ subcommands contained within it.
 
 The following example demonstrates how to use subcommands from within a script:
 ```perl
-    Irssi::command_bind("foo bar", \\&subcmd_bar);
-    Irssi::command_bind("foo", \\&subcmd_handler);
+
+    my $BASE_CMD = 'foo';
+    Irssi::command_bind("$BASE_CMD bar", \\&subcmd_bar);
+    Irssi::command_bind($BASE_CMD, \\&subcmd_handler);
+    Irssi::signal_add_first("default command $BASE_CMD", \\&subcmd_unknown);
+
+    sub subcmd_unknown {
+	    # gets triggered if called with unknown subcommand
+        cmd_help();
+        Irssi::signal_stop(); # avoid 'no such command' error.
+    }
 
     sub subcmd_handler {
         my ($data, $server, $item) = @_;
         $data =~ s/\s+$//g; # strip trailing whitespace.
-        Irssi::command_runsub('foo', $data, $server, $item);
+        Irssi::command_runsub($BASE_CMD, $data, $server, $item);
     }
 
     sub subcmd_bar {
         my ($args) = @_;
         print "subcommand called with: $args";
     }
+
 ```
 
 =head3 Use Existing Formats for Consistency
