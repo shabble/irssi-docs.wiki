@@ -79,7 +79,8 @@ troubleshoot your terminal for those kinds of problems before blaming irssi.
 
 These colours can be used within formats and theme abstracts, or they can be
 used in scripts, if you pass the string through L<Irssi/
-=head3 Colourising Text in IRC
+
+=head3 Colourising Text in IRC Messages
 
 It is possible to send messages to both individual users and channels which contain
 a different style of embedded colour codes.
@@ -145,6 +146,11 @@ using something along the lines of:
 The C<\x{..}> is used to insert the special characters such as C<Ctrl-C>. See
 the key-codes list above for which characters to print in place of the
 control-characters.
+
+Irssi also accepts the mIRC style formatting codes in certain local display
+circumstances.
+
+B<TODO:> list where they do / don't work.
 
 =head2 VARIABLE SYNTAX
 
