@@ -460,7 +460,7 @@ use Irssi;
 
 my $buffer = '';
 
-Irssi::command_bind 'showbuf', \&cmd_showbuf;
+Irssi::command_bind 'showbuf', \\&cmd_showbuf;
 
 sub do_capture {
     my $cmd = shift;
@@ -488,7 +488,7 @@ sub sig_print_text {
 }
 ```
 
-I<This snippet was condensed from [[[F<grep.pl>|http://scripts.irssi.org/scripts/grep.pl]]]>
+I<This snippet was condensed from [[F<grep.pl>|http://scripts.irssi.org/scripts/grep.pl]]>
 
 =head4 Making Parsing Easier
 
