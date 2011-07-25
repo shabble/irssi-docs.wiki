@@ -544,7 +544,7 @@ At this point, the formats are then restored to their original values, and the
 signal handler on C<'print text'> is removed.
 
 F<[[getchan.pl|https://github.com/shabble/irssi-scripts/blob/master/feature-tests/getchan.pl]]>
-provides a complete working example which extracts saved C</CHANNEL> names,
+provides a complete working example which extracts saved C</CHANNEL list> names,
 associated network, password, and any options such as autojoin.
 
 =head2 COMMUNICATING WITH OTHER SCRIPTS

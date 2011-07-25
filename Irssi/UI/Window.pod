@@ -249,14 +249,14 @@ Internally, this function performs 3 main tasks:
 
 =over 4
 
-=item 1. Update the C<data_level> member of the specified window to whichever is
+=item * Update the C<data_level> member of the specified window to whichever is
 greater of the current and new levels.
 
-=item 2. Emit a C<"window hilight"> signal with this window as its only
+=item * Emit a C<"window hilight"> signal with this window as its only
 parameter.  This only occurs if the new C<$data_level> is 0, or greater than the
 current level.
 
-=item 3. Emit a C<"window activity"> signal with the window and previous
+=item * Emit a C<"window activity"> signal with the window and previous
 C<data_level> values.
 
 =back
