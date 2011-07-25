@@ -919,6 +919,8 @@ Reloads the current theme (set with C</SET THEME>) from file.
 
 See also [[Irssi::UI::Theme|Theme#Loading_and_Testing]]
 
+<a name="current_theme"></a>
+
 =item * C<current_theme>
 
 Returns the current [[theme|theme]] object.
