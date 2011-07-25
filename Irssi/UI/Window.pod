@@ -199,16 +199,23 @@ Set the name of the window to the string in C<$name>
 
 B<Note:> The name of the window is not usually used if it has active
 windowitems.  It can be accessed via the C<$winname> expando though. See
-[[Formats#EXPANDOS_(SPECIAL_VARIABLES)]]
+[[Formats#Expandos|formats#EXPANDOS_(SPECIAL_VARIABLES)]]
 
 =item C<set_level $level>
 
 Change server/refnum/name/history/level in window.
 
+=begin html
+
+<a name="activity"></a>
+
+=end html
+
 =item C<activity $data_level, $hilight_color>
 
 Trigger activity indicators for this window.  The first argument, C<$data_level>
 is one of the following values:
+
 
 ```c
 enum {
@@ -269,10 +276,10 @@ terminated (using C<%n>) after the highlighted window name or number is
 displayed.
 
 B<NOTE:> The activity statusbar item does not show activity changes for a window
-that is currently visible. It can only increase in level (e.g.: C<TEXT -> MSG ->
-HILIGHT>), but will never decrease unless the value is reset by making the
-window visible, or passing 0 (C<DATA_LEVEL_NONE>) as the first argument to
-C<activity>.
+that is currently visible. It can only increase in level (e.g.: C<TEXT -E<gt>
+MSG -E<gt> HILIGHT>), but will never decrease unless the value is reset by
+making the window visible, or passing 0 (C<DATA_LEVEL_NONE>) as the first
+argument to C<activity>.
 
 =item C<view>
 

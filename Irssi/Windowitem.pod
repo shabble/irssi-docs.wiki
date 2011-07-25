@@ -98,7 +98,13 @@ Create a new window.
 
 =head3 C<activity $data_level $hilight_colour>
 
-B<TODO: what does this do?>
+Behaves similarly to C<[[Irssi::UI::Window::activity|window#activity]]>, but
+emits the signals C<"window item hilight"> and C<"window item activity">
+respectively.
+
+If multiple windowitems are contained in a single window, then the highest data
+level takes priority when determining what to display in the I<act> statusbar
+item.
 
 =head3 C<parse_special $str, $data, $flags>
 
