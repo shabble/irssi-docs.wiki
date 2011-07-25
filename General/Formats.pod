@@ -13,6 +13,8 @@ X<begin header>
 <hr />
 
 &nbsp;&nbsp;&nbsp;[[COLOURS|Formats#COLOURS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Local Colours|Formats#Local_Colours]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Colourising Text in IRC Messages|Formats#Colourising_Text_in_IRC_Messages]]<br />
 &nbsp;&nbsp;&nbsp;[[VARIABLE SYNTAX|Formats#VARIABLE_SYNTAX]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Some Examples:|Formats#Some_Examples:]]<br />
 &nbsp;&nbsp;&nbsp;[[ALIAS AND FORMAT TEMPLATE ARGUMENTS|Formats#ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]<br />

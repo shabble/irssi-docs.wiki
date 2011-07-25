@@ -41,6 +41,8 @@
 &nbsp;&nbsp;&nbsp;[[reject|Dcc#reject]]<br />
 ## [[Formats|Formats]]
 &nbsp;&nbsp;&nbsp;[[COLOURS|Formats#COLOURS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Local Colours|Formats#Local_Colours]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Colourising Text in IRC Messages|Formats#Colourising_Text_in_IRC_Messages]]<br />
 &nbsp;&nbsp;&nbsp;[[VARIABLE SYNTAX|Formats#VARIABLE_SYNTAX]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Some Examples:|Formats#Some_Examples:]]<br />
 &nbsp;&nbsp;&nbsp;[[ALIAS AND FORMAT TEMPLATE ARGUMENTS|Formats#ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]<br />
@@ -55,15 +57,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Unloading|Guide#Unloading]]<br />
 &nbsp;&nbsp;&nbsp;[[ANATOMY OF A SCRIPT|Guide#ANATOMY_OF_A_SCRIPT]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Preamble|Guide#Preamble]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Accessing Script Metadata From Outside Irssi|Guide#Accessing_Script_Metadata_From_Outside_Irssi]]<br />
 &nbsp;&nbsp;&nbsp;[[COMMONLY SCRIPTED TASKS|Guide#COMMONLY_SCRIPTED_TASKS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Modifying an input line before sending|Guide#Modifying_an_input_line_before_sending]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Responding to a public message|Guide#Responding_to_a_public_message]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Responding to a private message|Guide#Responding_to_a_private_message]]<br />
 &nbsp;&nbsp;&nbsp;[[USEFUL THINGS|Guide#USEFUL_THINGS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Dealing with Blocking IO|Guide#Dealing_with_Blocking_IO]]<br />
-&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Remote Command|Guide#Getting_the_Response_Value_of_a_Remote_Command]]<br />
-&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Local Command|Guide#Getting_the_Response_Value_of_a_Local_Command]]<br />
-&nbsp;&nbsp;&nbsp;[[Sharing Code Between Scripts|Guide#Sharing_Code_Between_Scripts]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Remote Command|Guide#Getting_the_Response_Value_of_a_Remote_Command]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Local Command|Guide#Getting_the_Response_Value_of_a_Local_Command]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Making Parsing Easier|Guide#Making_Parsing_Easier]]<br />
+&nbsp;&nbsp;&nbsp;[[COMMUNICATING WITH OTHER SCRIPTS|Guide#COMMUNICATING_WITH_OTHER_SCRIPTS]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Signals|Guide#Using_Signals]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Functions|Guide#Using_Functions]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Checking if a script is loaded|Guide#Checking_if_a_script_is_loaded]]<br />
@@ -73,6 +77,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Provide Help|Guide#Provide_Help]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Tab Completion|Guide#Use_Tab_Completion]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Settings for Customisation|Guide#Use_Settings_for_Customisation]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Detecting Changes in Settings|Guide#Detecting_Changes_in_Settings]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Subcommands to Group Script Functionality|Guide#Use_Subcommands_to_Group_Script_Functionality]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Existing Formats for Consistency|Guide#Use_Existing_Formats_for_Consistency]]<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Statusbar Item|Guide#Creating_a_new_Statusbar_Item]]<br />
