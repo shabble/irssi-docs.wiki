@@ -318,7 +318,7 @@ for a minimalist example of script which uses forking and the C<input_add>
 features to ensure that the main Irssi instance does not block whilst reading
 from some other source, such as a network socket.
 
-=head2 Getting the Response Value of a Remote Command
+=head3 Getting the Response Value of a Remote Command
 
 Irssi supports I<event redirections>, which are a powerful mechanism for
 capturing specific server output for use in scripts.
@@ -440,7 +440,7 @@ pre-registered by Irssi at startup, but otherwise you may need to use the
 C<redirect_register> method yourself.
 
 
-=head2 Getting the Response Value of a Local Command
+=head3 Getting the Response Value of a Local Command
 
 There is no simple way to achieve this.  The actual data backing most common
 commands may be extractable through standard API calls, but there are still
@@ -490,13 +490,61 @@ sub sig_print_text {
 
 I<This snippet was condensed from [[[F<grep.pl>|http://scripts.irssi.org/scripts/grep.pl]]]>
 
-In theory, it might be possible to look up the expected formats for the data
-in question, and use those as a more reliable template for parsing, but this
-is significantly nontrivial.
+=head4 Making Parsing Easier
 
-B<TODO: Example?>
+Because the only way to access certain information is to capture it as it would
+be normally printed to the display, it is already rendered using specific
+[[format|formats]].  This can lead to a loss of information (for example, when the
+C<$[width]varname> is used), or fail to parse at all, if the user, their scripts, or
+their theme, has altered the default formats.
 
-=head2 Sharing Code Between Scripts
+To get around this, the format is temporarily altered to a parse-friendly version,
+the data printed, and then the format reverted.
+
+The current format template can be extracted from the theme object via
+C<[[Irssi::current_theme->get_format($module, $tag)|theme#get_format]]>.
+
+The link above gives a list of the possible modules. The C<$tag> variable is the
+name of the format itself, such as C<chansetup_header> or C<script_not_loaded>.
+
+Once the original formats have been preserved, the next step is to alter the
+format to something easier to process.
+
+```perl
+  my $parse_line_format = "channel:\$0\tnet:\$1\tpass:\$2\tsettings:\$3";
+  Irssi::command("^FORMAT chansetup_line $parse_line_format");
+```
+
+This sets the C<chansetup_line> format to a sequence of C<key:value> pairs,
+separated by tab characters.  This can be processed by  a regular expression,
+or by something like:
+
+```perl
+
+sub sig_print_text {
+    my ($text_dest, $str, $stripped_str) = @_;
+
+    if ($text =~ m/channel:([^\t]+)\tnet:([^\t]+)\tpass:([^\t]*)\tsettings:(.*)$/) {
+        ...
+    }
+
+    Irssi::signal_stop;
+}
+
+```
+
+Irssi generally defines a C<*_header> and C<*_footer> format for data that are
+presented as a list or table.  Setting these to known values such as C<'START'>
+and C<'END'> makes determining the end of the parse trivial.
+
+At this point, the formats are then restored to their original values, and the
+signal handler on C<'print text'> is removed.
+
+F<[[getchan.pl|https://github.com/shabble/irssi-scripts/blob/master/feature-tests/getchan.pl]]>
+provides a complete working example which extracts saved C</CHANNEL> names,
+associated network, password, and any options such as autojoin.
+
+=head2 COMMUNICATING WITH OTHER SCRIPTS
 
 There are 2 main ways for scripts to communicate, either via emitting and
 handling Irssi signals, or by calling functions from one another directly.
@@ -712,12 +760,15 @@ settings for subsequent invocations.
 See [[Irssi#Settings]] for the full details of what setting data-types are
 available.
 
+=head4 Detecting Changes in Settings
+
 ```perl
   my $str_cache;
 
   Irssi::settings_add_str("myscript", "my_str_var", "some default");
 
   Irssi::signal_add('setup changed', \\&reload_settings);
+
   sub reload_settings {
       $str_cache = Irssi::settings_get_str('my_str_var');
   }
@@ -754,13 +805,7 @@ optionally prepended with a C<+> or C<->, and C<size> - a type representing a
 number of bytes, typically in the form of a number followed by a suffix
 such as "g[bytes]" or "k[bytes]".
 
-See [[Irssi#settings]].
-
-B<TODO: different types of settings>
-
-B<TODO: register/set/get>
-
-B<TODO: Listening for changes and acting accordingly>
+See [[Irssi#settings]] for more comprehensive information.
 
 =head3 Use Subcommands to Group Script Functionality
 
