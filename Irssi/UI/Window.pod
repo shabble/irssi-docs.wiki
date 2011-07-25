@@ -207,7 +207,72 @@ Change server/refnum/name/history/level in window.
 
 =item C<activity $data_level, $hilight_color>
 
-B<TODO>
+Trigger activity indicators for this window.  The first argument, C<$data_level>
+is one of the following values:
+
+```c
+enum {
+    DATA_LEVEL_NONE    = 0,
+    DATA_LEVEL_TEXT    = 1,
+    DATA_LEVEL_MSG     = 2,
+    DATA_LEVEL_HILIGHT = 3
+};
+
+```
+
+B<Note:> These symbols are not available to Perl -- their numeric values should
+be used directly.
+
+=over 4
+
+=item * I<DATA_LEVEL_NONE> - Clears the activity indicator for the specified window.
+
+=item * I<DATA_LEVEL_TEXT> - Uses C<{sb_act_text}> abstract format.
+
+=item * I<DATA_LEVEL_MSG>  - Uses C<{sb_act_msg}> abstract format.
+
+=item * I<DATA_LEVEL_HILIGHT> - uses C<{sb_act_hilight}> abstract format unless
+a custom colour has been set via C<$hilight_color>.  In that case, it uses the
+C<{sb_act_hilight_color}> abstract.
+
+=back
+
+C<$hilight_color> is only used for I<DATA_LEVEL_HILIGHT> data levels. For the other
+3 levels, their values are controlled by the abstracts defined in the active theme.
+
+An activity indicator such as the activity statusbar item will refresh if the
+data_level I<increases>, but will not revert to a lower value until the activity
+indicator has been cleared by making the window visible or setting it to
+C<DATA_LEVEL_NONE>.
+
+Internally, this function performs 3 main tasks:
+
+=over 4
+
+=item 1. Update the C<data_level> member of the specified window to whichever is
+greater of the current and new levels.
+
+=item 2. Emit a C<"window hilight"> signal with this window as its only
+parameter.  This only occurs if the new C<$data_level> is 0, or greater than the
+current level.
+
+=item 3. Emit a C<"window activity"> signal with the window and previous
+C<data_level> values.
+
+=back
+
+The C<$hilight_color> parameter is only stored if the conditions that apply to
+item 2 above hold.  The specified colour is a string containing Irssi colour
+[[formats|formats#COLOURS]], which is prepended to the activity statusbar item
+string for the window.  In the default theme, the control sequence specified is
+terminated (using C<%n>) after the highlighted window name or number is
+displayed.
+
+B<NOTE:> The activity statusbar item does not show activity changes for a window
+that is currently visible. It can only increase in level (e.g.: C<TEXT -> MSG ->
+HILIGHT>), but will never decrease unless the value is reset by making the
+window visible, or passing 0 (C<DATA_LEVEL_NONE>) as the first argument to
+C<activity>.
 
 =item C<view>
 
