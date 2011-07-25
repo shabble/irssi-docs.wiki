@@ -106,6 +106,10 @@ If multiple windowitems are contained in a single window, then the highest data
 level takes priority when determining what to display in the I<act> statusbar
 item.
 
+B<TODO:> Test this more thoroughly, and mention the C</settings> that affect
+what goes into the act statusbar. (Also, find a good place to put them, probably
+not here or in ::window).
+
 =head3 C<parse_special $str, $data, $flags>
 
 B<TODO: how is this different from Irssi:: one?>

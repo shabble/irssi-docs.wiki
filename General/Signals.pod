@@ -2785,4 +2785,19 @@ Emitted when a Perl script generates an error, during either compilation (load-t
 or during execution when an unhandled C<die> (or equivalent fatal C<Carp> call)
 occurs.
 
+B<Note:> This signal is not registered with the scripting interface by default, so
+although you can assign a handler to be called when it is emitted, you do not get
+either of the arguments specified.
+
+You must have the line:
+
+```perl
+Irssi::signal_register({ 'script error' => ['Irssi::Script', 'string'] });
+```
+
+somewhere in your script to ensure that it is correctly registered. See
+[[Registering New Signals|Irssi#Registering_New_Signals]] for important
+caveats about registering a signal.
+
+
 =back

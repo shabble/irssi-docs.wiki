@@ -29,6 +29,23 @@ C<Script-E<gt>{}>
   path    - path to the script file?
   data    - unknown?
 
+=head3 Sample Object Contents
+
+The L<Data::Dumper> output of the arguments passed to a C<"script error"> signal
+handler, which is apparently the only way to obtain an Irssi::Script object via
+the API. See C<[[script error|signals#Perl_Scripting]]> in [[Signals]] for
+further details.
+
+  $VAR1 = bless( {
+     '_irssi' => 4305562640,
+     'name' => 'error',
+     'data' => '',
+     'path' => '/home/shabble/irssi-stuff/scripts/error.pl',
+     'package' => 'Irssi::Script::error'
+   }, 'main::Irssi::Script' );
+
+  $VAR2 = 'Oh noes, I broke! at /home/shabble/irssi-stuff/scripts/error.pl line 15.';
+
 =head2 METHODS
 
 I<None>
