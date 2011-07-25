@@ -54,7 +54,11 @@ my $formatted_str = Irssi::current_theme()->format_expand('{hilight Hello}');
 B<Note:> it seems that this only operates on abstract templates, not those
 accessible with C</FORMAT>. Weird
 
+=begin html
+
 <a name="get_format"></a>
+
+=end html
 
 =head2 C<get_format $theme, $module, $tag>
 

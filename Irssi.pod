@@ -919,7 +919,11 @@ Reloads the current theme (set with C</SET THEME>) from file.
 
 See also [[Irssi::UI::Theme|Theme#Loading_and_Testing]]
 
+=begin html
+
 <a name="current_theme"></a>
+
+=end html
 
 =item * C<current_theme>
 
