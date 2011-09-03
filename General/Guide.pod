@@ -872,8 +872,11 @@ sub actually_printformat {
     }
 }
 
-Irssi::active_win->actually_printformat(Irssi::MSGLEVEL_CRAP, 'fe-common/core',
-                                        'window_name_not_unique'); # takes no args.
+...
+
+my $window = Irssi::active_win;
+actually_printformat($window, Irssi::MSGLEVEL_CRAP, 'fe-common/core',
+                     'window_name_not_unique'); # takes no args.
 ```
 
 
