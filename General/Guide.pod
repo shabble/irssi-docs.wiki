@@ -851,7 +851,7 @@ The following example demonstrates how to use subcommands from within a script:
 =head3 Use Existing Formats for Consistency
 
 Unfortunately, the C<printformat()> functions provided in the
-[Irssi|irssi]], [[Irssi::Server|iserver]], [[Irssi::UI::Window]], and
+[[Irssi|irssi]], [[Irssi::Server|iserver]], [[Irssi::UI::Window]], and
 [[Irssi::Windowitem|windowitem]] objects are written in such a way that
 they can only access formats created by the scripts that contain them.
 
