@@ -10,11 +10,11 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Line#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Line#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[get_text|Line#get_text]]<br />
-&nbsp;&nbsp;&nbsp;[[next|Line#next]]<br />
-&nbsp;&nbsp;&nbsp;[[prev|Line#prev]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Line#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Line#wiki-METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[get_text|Line#wiki-get_text]]<br />
+&nbsp;&nbsp;&nbsp;[[next|Line#wiki-next]]<br />
+&nbsp;&nbsp;&nbsp;[[prev|Line#wiki-prev]]<br />
 
 
 =end html

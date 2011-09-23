@@ -10,8 +10,9 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Script#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Script#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Script#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sample Object Contents|Script#wiki-Sample_Object_Contents]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Script#wiki-METHODS]]<br />
 
 
 =end html

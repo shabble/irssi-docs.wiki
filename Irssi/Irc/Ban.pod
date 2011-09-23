@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ban#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Ban#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ban#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Ban#wiki-METHODS]]<br />
 
 
 =end html

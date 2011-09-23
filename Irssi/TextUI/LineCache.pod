@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineCache#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|LineCache#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|LineCache#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|LineCache#wiki-METHODS]]<br />
 
 
 =end html

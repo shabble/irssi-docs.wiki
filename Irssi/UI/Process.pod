@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Process#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Process#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Process#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Process#wiki-METHODS]]<br />
 
 
 =end html

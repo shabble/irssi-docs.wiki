@@ -10,12 +10,12 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IIrcServer#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|IIrcServer#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Event Redirection|IIrcServer#Event_Redirection]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Netsplits|IIrcServer#Netsplits]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Misc|IIrcServer#Misc]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sending Raw Data|IIrcServer#Sending_Raw_Data]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IIrcServer#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|IIrcServer#wiki-METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Event Redirection|IIrcServer#wiki-Event_Redirection]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Netsplits|IIrcServer#wiki-Netsplits]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Misc|IIrcServer#wiki-Misc]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sending Raw Data|IIrcServer#wiki-Sending_Raw_Data]]<br />
 
 
 =end html

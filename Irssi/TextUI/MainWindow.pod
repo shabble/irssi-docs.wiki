@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|MainWindow#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|MainWindow#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|MainWindow#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|MainWindow#wiki-METHODS]]<br />
 
 
 =end html

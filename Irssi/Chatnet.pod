@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Chatnet#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Chatnet#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Chatnet#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Chatnet#wiki-METHODS]]<br />
 
 
 =end html

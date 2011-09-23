@@ -10,7 +10,7 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#wiki-ATTRIBUTES]]<br />
 
 
 =end html

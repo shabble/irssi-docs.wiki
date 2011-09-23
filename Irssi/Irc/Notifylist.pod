@@ -10,9 +10,9 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Notifylist#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Notifylist#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[ircnets_match $ircnet|Notifylist#ircnets_match_$ircnet]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Notifylist#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Notifylist#wiki-METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ircnets_match $ircnet|Notifylist#wiki-ircnets_match_$ircnet]]<br />
 
 
 =end html

@@ -10,35 +10,35 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[DESCRIPTION|Irssi#DESCRIPTION]]<br />
-&nbsp;&nbsp;&nbsp;[[EXPORTS|Irssi#EXPORTS]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Irssi#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Accessors|Irssi#Accessors]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[File-associated Accessors|Irssi#File-associated_Accessors]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Signals|Irssi#Signals]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Signals|Irssi#Handling_Signals]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Controlling Signal Propagation|Irssi#Controlling_Signal_Propagation]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering New Signals|Irssi#Registering_New_Signals]]<br />
-&nbsp;&nbsp;&nbsp;[[Commands|Irssi#Commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering Commands|Irssi#Registering_Commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Invoking Commands|Irssi#Invoking_Commands]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Parsing Command Arguments|Irssi#Parsing_Command_Arguments]]<br />
-&nbsp;&nbsp;&nbsp;[[Settings|Irssi#Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating New Settings|Irssi#Creating_New_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Retrieving Settings|Irssi#Retrieving_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Modifying Settings|Irssi#Modifying_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[IO and Process Management|Irssi#IO_and_Process_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Irssi#Message_Levels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Themes|Irssi#Themes]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Expandos|Irssi#Expandos]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Text GUI|Irssi#Text_GUI]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Input Field Contents|Irssi#Getting_the_Input_Field_Contents]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Channels|Irssi#Channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Ignores|Irssi#Ignores]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Logging|Irssi#Logging]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Raw Logging|Irssi#Raw_Logging]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Chat-Nets|Irssi#Chat-Nets]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Status Bars|Irssi#Status_Bars]]<br />
+&nbsp;&nbsp;&nbsp;[[DESCRIPTION|Irssi#wiki-DESCRIPTION]]<br />
+&nbsp;&nbsp;&nbsp;[[EXPORTS|Irssi#wiki-EXPORTS]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Irssi#wiki-METHODS]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Accessors|Irssi#wiki-Accessors]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[File-associated Accessors|Irssi#wiki-File-associated_Accessors]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Signals|Irssi#wiki-Signals]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Signals|Irssi#wiki-Handling_Signals]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Controlling Signal Propagation|Irssi#wiki-Controlling_Signal_Propagation]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering New Signals|Irssi#wiki-Registering_New_Signals]]<br />
+&nbsp;&nbsp;&nbsp;[[Commands|Irssi#wiki-Commands]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Registering Commands|Irssi#wiki-Registering_Commands]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Invoking Commands|Irssi#wiki-Invoking_Commands]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Parsing Command Arguments|Irssi#wiki-Parsing_Command_Arguments]]<br />
+&nbsp;&nbsp;&nbsp;[[Settings|Irssi#wiki-Settings]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating New Settings|Irssi#wiki-Creating_New_Settings]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Retrieving Settings|Irssi#wiki-Retrieving_Settings]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Modifying Settings|Irssi#wiki-Modifying_Settings]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[IO and Process Management|Irssi#wiki-IO_and_Process_Management]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Irssi#wiki-Message_Levels]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Themes|Irssi#wiki-Themes]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Expandos|Irssi#wiki-Expandos]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Text GUI|Irssi#wiki-Text_GUI]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Input Field Contents|Irssi#wiki-Getting_the_Input_Field_Contents]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Channels|Irssi#wiki-Channels]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Ignores|Irssi#wiki-Ignores]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Logging|Irssi#wiki-Logging]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Raw Logging|Irssi#wiki-Raw_Logging]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Chat-Nets|Irssi#wiki-Chat-Nets]]<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Status Bars|Irssi#wiki-Status_Bars]]<br />
 
 
 =end html

@@ -10,16 +10,16 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Log#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Log#METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[update|Log#update]]<br />
-&nbsp;&nbsp;&nbsp;[[close|Log#close]]<br />
-&nbsp;&nbsp;&nbsp;[[start_logging|Log#start_logging]]<br />
-&nbsp;&nbsp;&nbsp;[[stop_logging|Log#stop_logging]]<br />
-&nbsp;&nbsp;&nbsp;[[item_add $type, $name, $server|Log#item_add_$type,_$name,_$server]]<br />
-&nbsp;&nbsp;&nbsp;[[item_destroy $item|Log#item_destroy_$item]]<br />
-&nbsp;&nbsp;&nbsp;[[item_find $type, $item, $server|Log#item_find_$type,_$item,_$server]]<br />
-&nbsp;&nbsp;&nbsp;[[write_rec|Log#write_rec]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Log#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Log#wiki-METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[update|Log#wiki-update]]<br />
+&nbsp;&nbsp;&nbsp;[[close|Log#wiki-close]]<br />
+&nbsp;&nbsp;&nbsp;[[start_logging|Log#wiki-start_logging]]<br />
+&nbsp;&nbsp;&nbsp;[[stop_logging|Log#wiki-stop_logging]]<br />
+&nbsp;&nbsp;&nbsp;[[item_add $type, $name, $server|Log#wiki-item_add_$type,_$name,_$server]]<br />
+&nbsp;&nbsp;&nbsp;[[item_destroy $item|Log#wiki-item_destroy_$item]]<br />
+&nbsp;&nbsp;&nbsp;[[item_find $type, $item, $server|Log#wiki-item_find_$type,_$item,_$server]]<br />
+&nbsp;&nbsp;&nbsp;[[write_rec|Log#wiki-write_rec]]<br />
 
 
 =end html

@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Textbuffer#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Textbuffer#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Textbuffer#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Textbuffer#wiki-METHODS]]<br />
 
 
 =end html

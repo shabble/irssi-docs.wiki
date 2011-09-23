@@ -69,7 +69,7 @@ sub index_as_html {
 
         my $indent = '&nbsp;' x (($depth -1 ) * 3) ;
         $output .= $indent;
-        $output .= "[[$name|$filepath#$anchor]]<br />\n";
+        $output .= "[[$name|$filepath#wiki-$anchor]]<br />\n";
         $prev_depth = $depth;
     }
     return $output;

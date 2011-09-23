@@ -10,8 +10,8 @@ X<begin header>
 
 <hr />
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Query#ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Query#METHODS]]<br />
+&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Query#wiki-ATTRIBUTES]]<br />
+&nbsp;&nbsp;&nbsp;[[METHODS|Query#wiki-METHODS]]<br />
 
 
 =end html
