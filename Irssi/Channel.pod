@@ -96,7 +96,10 @@ Remove a ban from channel.
 
 =head2 C<nick_insert $nick, $op, $voice, $send_massjoin>
 
-Add nick to nicklist. Returns a [[Irssi::Nick|nick]].
+Add a [[Irssi::Nick|nick]] object C<$nick> to the channel nicklist.
+Returns a (TODO: the same?) [[Irssi::Nick|nick]] object.
+
+B<TODO:> Document other flags.
 
 =head2 C<nick_remove $nick>
 
@@ -104,15 +107,42 @@ Remove nick from nicklist.
 
 =head2 C<nick_find $nick>
 
-Find nick from nicklist. Returns [[Irssi::Nick|nick]]
+Find a nick in the channel nicklist. Returns an [[Irssi::Nick|nick]] object.
 
-=head2 C<nick_find_mask $mask>
+    # fetch the Irssi::Nick object for the user 'anon'.
+    my $anon_nick = Irssi::active_win()->{active}->nick_find('anon');
 
-Find nick matching C<$mask> from nicklist, wildcards allowed. Returns
- [[Irssi::Nick|nick]]
+=head2 C<nick_find_mask $pattern>
+
+Find a nick matching C<$pattern> in the nicklist, with wildcards allowed.
+Returns an [[Irssi::Nick|nick]] object.
+
+B<Note:> Even if multiple nickmasks match C<$pattern>, only a single result will
+be returned and the index of that match is essentially arbitrary, and may
+potentially change as users join and part the channel.
+
+    # fetch the Irssi::Nick object for the user 'anonymous!*@*'.
+    my $anon_nick = Irssi::active_win()->{active}->nick_find_mask('anonymous!*@*');
 
 =head2 C<nicks>
 
-Return a list of all [[nicks|nick]] in the specified channel.
+Returns a list of all [[nicks|nick]] in the specified channel.
+
+This method can be filtered to provide functionality similar to
+C<nick_find_mask()> whilst retaining the ability to return multiple results.
+
+For example:
+
+    my $target_mask = 'anon*!*@*';
+
+    my $server  = Irssi::active_server();
+    my $channel = Irssi::active_win()->{active};
+
+    sub check_nick {
+        my ($mask, $nick) = @_;
+        return $server->mask_match_address($mask, $nick->{nick}, $nick->{host});
+    }
+
+    my @anon_matches = grep { check_nick($target_mask, $_) } $channel->nicks();
 
 =cut
