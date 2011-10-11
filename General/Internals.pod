@@ -461,9 +461,27 @@ test key_pressed performs is to check that:a
 If all these tests are positive, the function returns with -1, inidicating that
 no binding exists, and hte key should just be printed to the input field.
 
+=head3 Screwing with bindings some more
 
+Some keys post a C<"key *"> signal - C<key backspace> for example.
+Code that does it is C<key_emit_signal()>
 
+It's possible to receive these signals from perl (although you I<may> have to
+preregister them all first).
 
+    # tiny PoC. Not sure if useful info can be extracted from the
+    # args. At least 2 of them are strings, but unlikely to contain anything
+    # useful, and hard to unmarshall.
+
+    signal_register({'key backspace' => [qw/int int int/]});
+    signal_add('key backspace', sub { print "Got backspace"; });
+
+B<TODO:> It I<might> also be possible to register the C<"key "*> signal the same
+way that C<message> and C<event> work.
+
+B<TODO:> Is it possible to inject a key event without any module/c-level hacking?
+You can register the signal and then pass it dud parameters, but it doesn't seem
+to work. Needs further tracking/investigation.
 
 =head2 History (inc. window level history)
 
@@ -1462,3 +1480,16 @@ Full listing of all source files. (Minus some spurious makefiles and other cruft
             |-- module.h
             `-- typemap
 
+
+=head2 Playing with GDB.
+
+Watching signals go by.  Need to find a way to dump the stack/read out the varargs
+parameters to signals though.
+
+
+    gdb `which irssi` `pgrep irssi`>
+
+    break signal_emit
+    condition 1 !(int)strncmp(signal, "Some Signal", N)
+
+gives
