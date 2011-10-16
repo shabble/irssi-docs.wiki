@@ -1493,3 +1493,12 @@ parameters to signals though.
     condition 1 !(int)strncmp(signal, "Some Signal", N)
 
 gives
+
+
+=head2 DCC
+
+DCCs signals are distinguished by the type of request object they carry.
+In scripting, C<"dcc request"> applies to all connection setup requests, but
+C<sub handle_req { return unless $_[0]->{type} eq 'GET' ... }> will deal with it.
+
+This needs to be better documented in the individual DCC pages. (Which also need all their links fixed)
