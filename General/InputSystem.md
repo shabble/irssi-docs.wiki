@@ -37,7 +37,7 @@ appears to work - indicating that arbitrary key names can be used.
 ```perl
 
 Irssi::signal_register({'key nothing' => [qw/string/]});
-Irssi::signal_add_first('key nothing' => \&sig_key_nothing);
+Irssi::signal_add_first('key nothing' => \\&sig_key_nothing);
 Irssi::command("bind meta-q nothing SOMESTRING");
 
 sub sig_key_nothing {
