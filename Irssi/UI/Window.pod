@@ -131,7 +131,7 @@ Set this window active. For example:
 ```perl
 # Equivalent to /WINDOW 10
 
-my $win = Irssi::window_find_by_refnum(10);
+my $win = Irssi::window_find_refnum(10);
 $win->set_active();
 ```
 
@@ -326,6 +326,6 @@ Return active item's name, or if none is active, the window's name
 =item C<item_find $server, $name>
 
 Find window item that matches best to given arguments.
-B<Note:> C<$server>is an [[Irssi::Server|server]] object.
+B<Note:> C<$server> is an [[Irssi::Server|server]] object.
 
 =back

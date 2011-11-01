@@ -41,30 +41,32 @@ C<TextUI::TextBufferView-E<gt>{}>
 
 =head2 METHODS
 
-=item3 clear
+B<TODO>
 
-=item3 get_bookmark
+=head3 clear
 
-=item3 get_line_cache
+=head3 get_bookmark
 
-=item3 get_lines
+=head3 get_line_cache
 
-=item3 redraw
+=head3 get_lines
 
-=item3 remove_all_lines
+=head3 redraw
 
-=item3 remove_line
+=head3 remove_all_lines
 
-=item3 scroll
+=head3 remove_line
 
-=item3 scroll_line
+=head3 scroll
 
-=item3 set_bookmark
+=head3 scroll_line
 
-=item3 set_bookmark_bottom
+=head3 set_bookmark
 
-=item3 set_default_indent
+=head3 set_bookmark_bottom
 
-=item3 set_scroll
+=head3 set_default_indent
+
+=head3 set_scroll
 
 
