@@ -168,11 +168,11 @@ An appropriate Server instance can be retrieved using:
 
 =over 4
 
-=item C<[[Irssi::active_server|Irssi#active_server]]>
+=item * C<[[Irssi::active_server|Irssi#active_server]]>
 
-=item C<[[Irssi::server_find_tag>|Irssi#server_find_tag_$tag]]>
+=item * C<[[Irssi::server_find_tag>|Irssi#server_find_tag_$tag]]>
 
-=item C<[[Irssi::server_find_chatnet|Irssi#server_find_chatnet_$chatnet]]>
+=item * C<[[Irssi::server_find_chatnet|Irssi#server_find_chatnet_$chatnet]]>
 
 =back
 

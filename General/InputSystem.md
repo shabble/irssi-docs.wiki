@@ -22,6 +22,12 @@ For example:
 In practice, the signal only needs to be registered once (is persistent across
 a whole irssi process instance, and survives even `/script reset`)
 
+__TODO__: Are the arguments important? The majority of `key_*` function
+definitions in `gui-readline.c` are prototyped void, but some
+(`key_change_window(const char *data)`, `key_completion(int erase, int
+backward)`) are exceptions. Not sure how they'd take to being called in a
+horrible way like this.
+
 ## Open Questions
 
 * Is it possible to listen for signals for complex key events by binding
@@ -142,14 +148,36 @@ There seem to be a few things a key can be bound to:
 
 #### Dispatching Keypresses
 
+
+__sig_gui_key_pressed__
+
 `sig_gui_key_pressed` is the entry point to the key dispatcher, as a low-level
 signal handler listening for `"gui key pressed"` signals. It checks if keyboard
 entry is being redirected (for example, the password entry mode of `/oper`). If
 so, throws it off to `handle_key_redirect`, which we'll ignore for now.
 
 Otherwise, it checks the value of the pressed key, and does various things
-depending on what it is. The most interesting 
-Otherwise, if it's a control key, it 
+depending on what it is. The interesting bits seem to be a `char str[20]`
+buffer, into which the key is "symbolically" decoded.
+
+If it's a control character (`key < 32`), it's prepended with a `^`, and the
+value + 64 is used. So `0x01 -> "^A"`, etc.
+
+If `key == 127`, it's converted to `"^?"`, the generally accepted sequence for
+backspace.
+
+Failing both those cases, some utf-8 decoding magic happens, upon which we
+probably have a symbolic char representation in `str`.
+
+The string is then passed to `key_pressed()` in `keyboard.c`, unless it was
+preceeded by an escape char, in which case it's just inserted into the input
+line.  If the return value `key_pressed() < 0`, the lookup is assumed to have
+not matched, and the key is again inserted into the input line as a fallback.
+
+__TODO__: Note about key repeat when `key_pressed() == 0`.
+
+__key_pressed__
+
 
 
 
