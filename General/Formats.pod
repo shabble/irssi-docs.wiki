@@ -80,7 +80,10 @@ Some terminals do no support all of these attributes, and it may necessary to
 troubleshoot your terminal for those kinds of problems before blaming irssi.
 
 These colours can be used within formats and theme abstracts, or they can be
-used in scripts, if you pass the string through [[parse_special|Irssi#parse_special]].
+used in scripts. In some cases, it may be necessary to process them before printing
+via [[C<Irssi::parse_special()>|Irssi#parse_special]].
+
+B<TODO>: what circumstances?
 
 =head3 Colourising Text in IRC Messages
 
