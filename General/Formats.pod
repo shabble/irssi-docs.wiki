@@ -81,7 +81,7 @@ troubleshoot your terminal for those kinds of problems before blaming irssi.
 
 These colours can be used within formats and theme abstracts, or they can be
 used in scripts. In some cases, it may be necessary to process them before printing
-via [[C<Irssi::parse_special()>|Irssi#parse_special]].
+via C<[[Irssi::parse_special()|Irssi#parse_special]]>.
 
 B<TODO>: what circumstances?
 
