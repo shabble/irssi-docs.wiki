@@ -15,6 +15,14 @@ The remainder of this page documents the various sections of a C<.theme> file.
 Lines beginning with C<#> are comments, the remainder are part of a data
 structure which defines the theme components.
 
+=head3 Writing Themes
+
+B<TODO>: This section needs a whole lot of writing.
+
+For now, there's a template file (which is just the C<default.theme> that ships
+with Irssi, plus all the formats listed here, via C</save -formats>)
+[[here|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]].
+
 =head2 Misc
 
 ```perl
