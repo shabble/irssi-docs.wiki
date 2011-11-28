@@ -1,27 +1,23 @@
 __END__
 
-=head1 General Theme Documentation
+=head1 Annotated Themes and Formats List
 
-=head2 Introduction
+This page is mostly a whole lot of pieces of the Irssi C<default.theme> file,
+and the default text format strings. See the [[ThemeHowto|theme_howto]] for more
+explanation, or download the
+C<[[default_themes_formats.theme|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]> file for editing.
 
-Irssi supports a variety of [[themes|http://irssi.org/themes/]], which are
-specific configuration files named F<~/.irssi/*.theme>.  These can control
-a large number of the display items, controlling how Irssi looks and behaves
-under normal uses.
+=over 4
 
-For more detail, see [[UIOverview]].
+=item * [[Misc|#wiki-Misc]]
 
-The remainder of this page documents the various sections of a C<.theme> file.
-Lines beginning with C<#> are comments, the remainder are part of a data
-structure which defines the theme components.
+=item * [[Replacements|#wiki-Replacements]]
 
-=head3 Writing Themes
+=item * [[Abstracts|#wiki-Abstracts]]
 
-B<TODO>: This section needs a whole lot of writing.
+=item * [[Formats|#wiki-Formats]]
 
-For now, there's a template file (which is just the C<default.theme> that ships
-with Irssi, plus all the formats listed here, via C</save -formats>)
-[[here|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]].
+=back
 
 =head2 Misc
 
