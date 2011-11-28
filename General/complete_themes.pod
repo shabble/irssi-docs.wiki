@@ -5,17 +5,22 @@ __END__
 This page is mostly a whole lot of pieces of the Irssi C<default.theme> file,
 and the default text format strings. See the [[ThemeHowto|theme_howto]] for more
 explanation, or download the
-C<[[default_themes_formats.theme|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]> file for editing.
+[[default_themes_formats.theme|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]
+file for the contents of this page in a single file for ease of editing.
+
+B<Note:> You should remove all definitions of abstracts and formats that you do
+not alter from the defaults, especially formats which can overwrite custom
+changes made by the user loading your theme.
 
 =over 4
 
-=item * [[Misc|#wiki-Misc]]
+=item * [[Misc|complete_themes#wiki-Misc]]
 
-=item * [[Replacements|#wiki-Replacements]]
+=item * [[Replacements|complete_themes#wiki-Replacements]]
 
-=item * [[Abstracts|#wiki-Abstracts]]
+=item * [[Abstracts|complete_themes#wiki-Abstracts]]
 
-=item * [[Formats|#wiki-Formats]]
+=item * [[Formats|complete_themes#wiki-Formats]]
 
 =back
 
