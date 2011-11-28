@@ -5,7 +5,7 @@ __END__
 This page is mostly a whole lot of pieces of the Irssi C<default.theme> file,
 and the default text format strings. See the [[ThemeHowto|theme_howto]] for more
 explanation, or download the
-[[default_themes_formats.theme|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]
+[[default_themes_formats.theme|https://github.com/shabble/irssi-docs/raw/master/templates/default_themes_formats.theme]]
 file for the contents of this page in a single file for ease of editing.
 
 B<Note:> You should remove all definitions of abstracts and formats that you do
