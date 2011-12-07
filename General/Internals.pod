@@ -278,10 +278,10 @@ to the expected total, thus aborting the handler call loop.
 
 B<TODO: Confirm>
 
-C<signal_stop()> works by making the signal record->stop_emit count greater than the number
-it's already done, (rec->emitting)
+C<signal_stop()> works by making the signal record-E<gt>stop_emit count greater than the number
+it's already done, (rec-E<gt>emitting)
 
-<signal_continue()> works by stopping the current signal, and re-emitting it
+C<signal_continue()> works by stopping the current signal, and re-emitting it
 with new arguments, but only to the later items in the hooks list.
 
 Any stale callbacks are removed via C<signal_hooks_clean()> at the end of a
@@ -290,11 +290,21 @@ signal emission, allowing for some grouped garbage collection.
 =head3 Adding Signals
 
 
-=head3 notes
+=head3 Notes
 
 Signals can be nested - that's why we need C<stop_by_name()>
 
 Any way to determine the current "signal stack"?
+
+=over 4
+
+=item * C<Irssi::signal_get_emitted()> 
+
+=item * C<Irssi::signal_get_emitted_id()>
+
+=back
+
+Both return the current signal in the stack, but probably no access to the others.
 
 =head2 Curses and Terminals
 
@@ -460,6 +470,41 @@ test key_pressed performs is to check that:a
 
 If all these tests are positive, the function returns with -1, inidicating that
 no binding exists, and hte key should just be printed to the input field.
+
+=head3 Submitting Input Lines
+
+Input is collected into a buffer (I<"line">) until it's passed on when some binding
+invokes hte C<send_line> function.
+
+This generates a C<"send command"> signal with the line contents, server, and
+active windowitem context.
+
+ C<"send command"> is processed in F<fe-core-commands.c> in the
+C<event_command()>, C<event_default_command>, and C<event_command_last()> signal
+handlers.
+
+=over 4
+
+=item * C<event_command()> 
+
+=item * C<event_command_last()> 
+
+These mostly just handle the silencing of output for commands with
+C<$cmdchars>B<C<^>>C<command args> syntax (by adding and removing high priority
+signal handlers for C<"print starting">, C<"print format">, and C<"print text">
+which just call C<signal_stop()>).
+
+=item * C<event_default_command()> 
+
+This checks if a line is actually a command (if it begins with one of the chars
+in C<$cmdchars>), and dispatches it appropriately. If not (a command), it sends
+a C<"send text"> signal with C<$line, $server, $witem>.
+
+B<TODO:> There's a bit of complicated to check if a possible command is actually
+a file-path like F</foo/bar/...>, and also stuff with paste detection (and
+possibly flood control?)
+
+=back
 
 =head3 Screwing with bindings some more
 

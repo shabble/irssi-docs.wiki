@@ -120,7 +120,7 @@ instance. The keyboard instance is created in `gui_readline_init()`, setting
 
 Only a single keyboard instance is ever created. The creation causes the
 emission of a "`keyboard created`" signal, but this occurs before the perl
-script interpreter is loaded, and hence cannot be used in scripts.
+script interpreter is loaded, and hence cannot be captured for use in scripts.
 
 Once the keyboard object is created, is it populated with the default bindings,
 still within the `gui_readline_init()` function.  A simple lock-style
