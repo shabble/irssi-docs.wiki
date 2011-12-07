@@ -548,8 +548,8 @@ Highlights / Activity
 Colors are currently packaged into a single int. Actually, a single byte, with
 the top 24 bits being attribute flags.
 
-foreground = x & 0x0f (low 4 bits)
-background = x & 0xf0 >> 4 (high 4 bits, shifted down).
+    foreground = x & 0x0f (low 4 bits)
+    background = x & 0xf0 >> 4 (high 4 bits, shifted down).
 
 Both giving them a selection of 16 colours (0-15, 8 of each bright & dark ANSI
 standard ones).
