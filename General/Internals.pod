@@ -449,22 +449,21 @@ are handled by C<cmd_bind> in F<keyboard.c>.  The primary binding setup is
 handled by C<key_configure_add(id, key, data)>.
 
 
-
 =head3 Handling Key-Bindings.
 
 Binding processing starts when C<key_pressed> is called with a string representing
 the character typed.
 
 F<keyboard.c> maintains a list C<used_keys[256}> of initial keys.  The first
-test key_pressed performs is to check that:a
+test key_pressed performs is to check that:
 
-=over
+=over 4
 
-=item C<key_state> of keyboard object is null
+=item * C<key_state> of keyboard object is null
 
-=item length of input is 1 (key[1] contains C<'\0'>)
+=item * length of input is 1 (key[1] contains C<'\0'>)
 
-=item used_keys[key[0]] is 0
+=item * used_keys[key[0]] is 0
 
 =back
 
