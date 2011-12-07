@@ -298,7 +298,7 @@ Any way to determine the current "signal stack"?
 
 =over 4
 
-=item * C<Irssi::signal_get_emitted()> 
+=item * C<Irssi::signal_get_emitted()>
 
 =item * C<Irssi::signal_get_emitted_id()>
 
@@ -478,22 +478,24 @@ invokes hte C<send_line> function.
 This generates a C<"send command"> signal with the line contents, server, and
 active windowitem context.
 
- C<"send command"> is processed in F<fe-core-commands.c> in the
+C<"send command"> is processed in F<fe-core-commands.c> in the
 C<event_command()>, C<event_default_command>, and C<event_command_last()> signal
 handlers.
 
+B<TODO:> link functions/file above.
+
 =over 4
 
-=item * C<event_command()> 
+=item * C<event_command()>
 
-=item * C<event_command_last()> 
+=item * C<event_command_last()>
 
 These mostly just handle the silencing of output for commands with
 C<$cmdchars>B<C<^>>C<command args> syntax (by adding and removing high priority
 signal handlers for C<"print starting">, C<"print format">, and C<"print text">
 which just call C<signal_stop()>).
 
-=item * C<event_default_command()> 
+=item * C<event_default_command()>
 
 This checks if a line is actually a command (if it begins with one of the chars
 in C<$cmdchars>), and dispatches it appropriately. If not (a command), it sends
@@ -573,7 +575,7 @@ C<format_send_to_gui()>
 
 =head3 F<gui-printtext.c>
 
-```c 
+```c
 static void sig_gui_print_text(WINDOW_REC *window, void *fgcolor,
 			       void *bgcolor, void *pflags,
 			       char *str, TEXT_DEST_REC *dest);
@@ -653,7 +655,7 @@ flags:
 
 
 
-New API: 
+New API:
 
 term_set_extended_color(TERM_REC *window, fg, bg).
 
@@ -664,7 +666,7 @@ Additional
 
 
     case 'X':
-    { 
+    {
         /* TODO: Better numerical parsing code. */
         const char *buf = *format;
         char num_chars[4];
@@ -956,7 +958,7 @@ typedef struct {
 
 ```
 
-For each element, a pointer to the appropriate spot in the C<TERM_REC> is found, and 
+For each element, a pointer to the appropriate spot in the C<TERM_REC> is found, and
 the value is retrieved (via macros to abstract the cap/info issue), cast appropriately,
 and saved into the struct.
 
