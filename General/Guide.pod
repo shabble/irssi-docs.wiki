@@ -259,6 +259,30 @@ to some degree on pattern-matching to extract the metadata.  Complex values,
 such as the return values from functions, or anything more complex than string
 concatenation are unlikely to be parsed correctly.
 
+=head3 Checking for connection type
+
+When using some generic functions, you should check whether you are
+dealing with an actual IRC connection. Irssi with plugins supports some
+other networks like SILC, XMPP, etc. and if your script is IRC-specific
+you should check for connection type like this:
+
+```perl
+
+sub server_connected {
+    my $server = shift;
+    if ($server->{chat_type} eq "IRC") {
+         $server->send_raw_now("This is IRC specific");
+    }
+}
+Irssi::signal_add_first('server connected', \\&server_connected);
+```
+
+Otherwise you may get messages like (as described in the [[irssi-xmpp FAQ|http://cybione.org/cgi-bin/cvsweb/~checkout~/irssi-xmpp/docs/FAQ?cvsroot=irssi-xmpp&only_with_tag=REL051]]):
+
+```
+Can't locate object method "xxx" via package "Irssi::Xmpp::Server"
+```
+
 =head2 COMMONLY SCRIPTED TASKS
 
 =head3 Modifying an input line before sending
