@@ -953,7 +953,7 @@ which links it to the name of the item, in this case, C<foo_sb>.
 use Irssi;
 use Irssi::TextUI;              # for sbar_items_redraw
 
-sub foo_sb {
+sub foo_sb_draw_handler {
     my ($sb_item, $get_size_only) = @_;
     my $sb = '%gmoo%n';
 
@@ -961,13 +961,13 @@ sub foo_sb {
     $sb_item->default_handler($get_size_only, "{sb $sb}", '', 0);
 }
 
-Irssi::statusbar_item_register ('foo_bar', 0, 'foo_sb');
+Irssi::statusbar_item_register ('foo_bar', 0, 'foo_sb_draw_handler');
 
 ```
 
 Once this code is loaded, you can add the item with a command such as:
 
-C</STATUSBAR window ADD foo_sb>.  There are parameters you can pass to
+C</STATUSBAR window ADD foo_bar>.  There are parameters you can pass to
 C</STATUSBAR> to gain finer control over where exactly it is placed. See
 C</HELP STATUSBAR> for details.
 
