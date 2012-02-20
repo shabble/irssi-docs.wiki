@@ -249,7 +249,7 @@ versions and notify you of upgrades.
 
 In some rare situations, you may wish to access the metadata hash or version
 from a program external to Irssi.  The module
-[Irssi::Script::InfoParser|http://www.cpan.org/modules/by-authors/id/S/SH/SHABBLE/Irssi-Script-InfoParser-0.004-TRIAL.tar.gz]]
+[[Irssi::Script::InfoParser|http://www.cpan.org/modules/by-authors/id/S/SH/SHABBLE/Irssi-Script-InfoParser-0.004-TRIAL.tar.gz]]
 allows this to be performed with a reasonable level of success, depending on the
 complexity of the hash structure.
 
