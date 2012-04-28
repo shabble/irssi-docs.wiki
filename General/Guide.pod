@@ -990,9 +990,8 @@ In order to create a statusbar item, there are two main procedures; firstly, wri
 the code to register it with irssi and provide a drawing function, and secondly, to
 add it to one of the statusbars listed above so that it is visible.
 
-The following example shows a drawing function, and the register function which
-links it to the name of the item, in this case, an item named I<foo_bar> is
-crated, calling the drawing function C<foo_sb_draw_handler>.
+The following example shows a drawing function, and the register function
+which links it to the name of the item, in this case, C<foo_sb>.
 
 ```perl
 use Irssi;
