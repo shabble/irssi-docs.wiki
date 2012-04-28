@@ -91,6 +91,26 @@ F<scripts/autorun/> directory are loaded.  So if you want to run commands
 provided by a script in your startup file, you need to load them from there,
 before the actual command.
 
+=head4 Script Names
+
+The names Irssi gives to your scripts are based on the filename in which the
+script resides. Because the name is also used as the
+[[http://perldoc.perl.org/functions/package.html|Perl C<package>]], it is
+slightly mangled from the filename.
+
+There are three identifiers associated with a script:
+
+=over 4
+
+=item * B<Filename>
+
+=item * B<Irssi Internal Name>
+
+=item * B<Script Package Name>
+
+=back
+
+
 =head3 Testing
 
 The C<SCRIPT EXEC> command allows you to test various simple ideas straight from
