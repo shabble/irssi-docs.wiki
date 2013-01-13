@@ -2233,6 +2233,8 @@ candidates should be appended with a space.
 
 =item * int C<$old_level>
 
+This appears to be emitted only on activity in windows that are not the currently active one.
+
 =back
 
 =item * C<"window item hilight">
