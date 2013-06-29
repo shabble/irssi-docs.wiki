@@ -2,7 +2,7 @@
 
 This wiki is primarily aimed at **scripting** information. If you are looking to
 learn how to use Irssi, try the [[Usage|usage]] page. For common scripting
-tasks, check hte [[Guide]] page.
+tasks, check the [[Guide]] page.
 
 * [[Overview|Home#Overview]]
 * [[Where to Start|Home#Where_to_Start]]
