@@ -43,5 +43,7 @@ B<TODO>
 
 =item C<$escape_vars> - defaults to C<TRUE>
 
+str is treated as a template while arguments can be given in $data. if escape_vars is set then colour codes are escaped B<in $data> (like PARSE_FLAG_ESCAPE_VARS in parse_special)
+
 =back
 
