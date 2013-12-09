@@ -94,6 +94,8 @@ Valid values for C<$module> are:
 
 =back
 
+To get your own themes, use __PACKAGE__ as the module
+
 Example:
 
 ```perl
