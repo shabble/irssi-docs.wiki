@@ -368,6 +368,8 @@ A list of signals that irssi sends can be found in the [[Signals]] documentation
 
 =item * C<signal_add $sig_name, $func>
 
+=for html <a name="signal_add" />
+
 Bind C<$sig_name> to function C<$func>. The C<$func> argument may be either
 a string containing the name of a function to call, or a coderef.
 
