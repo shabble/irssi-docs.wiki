@@ -4,18 +4,28 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
- <small>[[home]] | [[Irssi]] | [[UI]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|TextDest#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|TextDest#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Irssi::UI::TextDest::print|TextDest#wiki-Irssi::UI::TextDest::print]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *       L<Irssi::UI::TextDest::print|/Irssi::UI::TextDest::print>
+
+
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
