@@ -1,0 +1,32 @@
+__END__
+
+=head1 Irssi::Channel
+
+X<begin header>
+
+=for html <small>[[home]] | [[Irssi]] </small>
+
+=for html <hr /><small>
+
+=over
+
+=item * L<ATTRIBUTES|/ATTRIBUTES>
+
+=item * L<METHODS|/METHODS>
+
+=back
+
+=for html </small>
+
+X<end header>
+
+
+=head2 ATTRIBUTES
+
+=head2 METHODS
+
+  destroy
+  nick_insert($nick)
+  nick_remove($nick)
+  Irssi::Nick nick_find($nick)
+  Irssi::Nick nick_find_mask($mask)
