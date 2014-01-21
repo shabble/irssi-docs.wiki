@@ -224,6 +224,8 @@ Returns the highest refnum in use.
 
 =item * C<active_server>
 
+=for html <a name="active_server" />
+
 ```perl
 my $server = Irssi::active_server();
 ```
@@ -235,10 +237,14 @@ returns a list of all [[servers|Server]].
 
 =item * C<server_find_tag $tag>
 
+=for html <a name="server_find_tag" />
+
 Find server with the tag C<$tag>.
 Returns an [[Irssi::Server|server]] instance.
 
 =item * C<server_find_chatnet $chatnet>
+
+=for html <a name="server_find_chatnet" />
 
 Find the first server that is in C<$chatnet>
 returns a [[Irssi::Server|server]] instance.
