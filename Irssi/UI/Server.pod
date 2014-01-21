@@ -1,12 +1,12 @@
 __END__
 
-=head1 Irssi::UI::Server
+=head1 Irssi::Server
 
 X<begin header>
 
 =begin html
 
- <small>[[home]] | [[Irssi]] | [[UI]]</small>
+ <small>[[home]] | [[Irssi]] </small>
 
 <hr />
 
@@ -17,6 +17,6 @@ X<begin header>
 
 X<end header>
 
-    Irssi::UI::Server::gui_printtext_after
-    Irssi::UI::Server::term_refresh_freeze
-    Irssi::UI::Server::term_refresh_thaw
+    Irssi::Server::gui_printtext_after
+    Irssi::Server::term_refresh_freeze
+    Irssi::Server::term_refresh_thaw
