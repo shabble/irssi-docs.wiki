@@ -91,7 +91,7 @@ Execute the command in C<$string> in the context of this Windowitem.
 =item C<set_active>
 
 Set this Windowitem to be the active item in its parent
-[[Irssi::UI::Window|window]].
+[[Irssi::UI::Window|UI::Window]].
 
 =item C<change_server $server>
 
@@ -108,7 +108,7 @@ returns [[Irssi::Dcc|dcc]] object.
 
 =item C<window>
 
-Returns the [[Irssi::UI::Window|window]] that holds this item.
+Returns the [[Irssi::UI::Window|UI::Window]] that holds this item.
 
 =item C<window_create $automatic>
 
@@ -116,7 +116,7 @@ Create a new window.
 
 =item C<activity $data_level $hilight_colour>
 
-Behaves similarly to C<[[Irssi::UI::Window::activity|window#activity]]>, but
+Behaves similarly to C<[[Irssi::UI::Window::activity|UI::Window#wiki-activity]]>, but
 emits the signals C<"window item hilight"> and C<"window item activity">
 respectively.
 
@@ -126,7 +126,7 @@ item.
 
 B<TODO:> Test this more thoroughly, and mention the C</settings> that affect
 what goes into the act statusbar. (Also, find a good place to put them, probably
-not here or in ::window).
+not here or in UI::Window).
 
 =item C<parse_special $str, $data, $flags>
 
