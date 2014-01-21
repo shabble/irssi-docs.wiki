@@ -4,17 +4,23 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
- <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|TextBufferView#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|TextBufferView#wiki-METHODS]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
@@ -43,30 +49,32 @@ C<TextUI::TextBufferView-E<gt>{}>
 
 B<TODO>
 
-=head3 clear
+=over 4
 
-=head3 get_bookmark
+=item clear
 
-=head3 get_line_cache
+=item get_bookmark
 
-=head3 get_lines
+=item get_line_cache
 
-=head3 redraw
+=item get_lines
 
-=head3 remove_all_lines
+=item redraw
 
-=head3 remove_line
+=item remove_all_lines
 
-=head3 scroll
+=item remove_line
 
-=head3 scroll_line
+=item scroll
 
-=head3 set_bookmark
+=item scroll_line
 
-=head3 set_bookmark_bottom
+=item set_bookmark
 
-=head3 set_default_indent
+=item set_bookmark_bottom
 
-=head3 set_scroll
+=item set_default_indent
 
+=item set_scroll
 
+=back
