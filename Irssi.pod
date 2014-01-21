@@ -1003,17 +1003,15 @@ Reloads the current theme (set with C</SET THEME>) from file.
 
 See also [[Irssi::UI::Theme|Theme#wiki-Loading_and_Testing]]
 
-=begin html
-
-<a name="current_theme"></a>
-
-=end html
-
 =item * C<current_theme>
+
+=for html <a name="current_theme" />
 
 Returns the current [[theme|theme]] object.
 
 =item * C<theme_register $format_list_ref>
+
+=for html <a name="theme_register" />
 
 You can have user configurable texts in scripts that work just like
 irssi's internal texts that can be changed in themes.
