@@ -4,21 +4,32 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>L<home]] |/home]] > | [[Irc]]</small>
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IIrcServer#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|IIrcServer#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Event Redirection|IIrcServer#wiki-Event_Redirection]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Netsplits|IIrcServer#wiki-Netsplits]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Misc|IIrcServer#wiki-Misc]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sending Raw Data|IIrcServer#wiki-Sending_Raw_Data]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *       L<Event Redirection|/Event Redirection>
+
+=item *       L<Netsplits|/Netsplits>
+
+=item *       L<Misc|/Misc>
+
+=item *       L<Sending Raw Data|/Sending Raw Data>
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
