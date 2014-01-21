@@ -4,25 +4,42 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Log#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Log#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[update|Log#wiki-update]]<br />
-&nbsp;&nbsp;&nbsp;[[close|Log#wiki-close]]<br />
-&nbsp;&nbsp;&nbsp;[[start_logging|Log#wiki-start_logging]]<br />
-&nbsp;&nbsp;&nbsp;[[stop_logging|Log#wiki-stop_logging]]<br />
-&nbsp;&nbsp;&nbsp;[[item_add $type, $name, $server|Log#wiki-item_add_$type,_$name,_$server]]<br />
-&nbsp;&nbsp;&nbsp;[[item_destroy $item|Log#wiki-item_destroy_$item]]<br />
-&nbsp;&nbsp;&nbsp;[[item_find $type, $item, $server|Log#wiki-item_find_$type,_$item,_$server]]<br />
-&nbsp;&nbsp;&nbsp;[[write_rec|Log#wiki-write_rec]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *     L<update|/update>
+
+=item *     L<close|/close>
+
+=item *     L<start_logging|/start_logging>
+
+=item *     L<stop_logging|/stop_logging>
+
+=item *     L<item_add $type, $name, $server|/item_add $type, $name, $server>
+
+=item *     L<item_destroy $item|/item_destroy $item>
+
+=item *     L<item_find $type, $item, $server|/item_find $type, $item, $server>
+
+=item *     L<write_rec|/write_rec>
+
+
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
@@ -43,35 +60,38 @@ C<Log-E<gt>{}>
 
 =head2 METHODS
 
-=head2 C<update>
+=over 4
+
+=item C<update>
 
 Add log to list of logs / save changes to config file.
 
-=head2 C<close>
+=item C<close>
 
 Destroy log file.
 
-=head2 C<start_logging>
+=item C<start_logging>
 
 Open log file and start logging.
 
-=head2 C<stop_logging>
+=item C<stop_logging>
 
 Close log file.
 
-=head2 C<item_add $type, $name, $server>
+=item C<item_add $type, $name, $server>
 
 Add log item to log.
 
-=head2 C<item_destroy $item>
+=item C<item_destroy $item>
 
 Remove log item from log.
 
-=head2 C<item_find $type, $item, $server>
+=item C<item_find $type, $item, $server>
 
 Find item from log. Returns L<Irssi::Logitem>
 
-=head2 C<write_rec>
+=item C<write_rec>
 
 I<Undocumented>
 
+=back
