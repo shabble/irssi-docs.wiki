@@ -100,7 +100,7 @@ are used expanded as variables within the format.
 
 B<NOTE:> By default, this function will only print I<local> formats, (that is,
 ones which you have defined within your script using the [[Irssi::theme_register|
-irssi#theme_register_$format_list_ref]] function.
+irssi#wiki-theme_register]] function.
 
 ```perl
 my $format = Irssi::theme_register([ test => '{hilight $0} Testing $1-' ]);
@@ -109,7 +109,7 @@ $win->printformat(Irssi::MSGLEVEL_CLIENTCRAP, 'test', qw/cakes are delicious/ );
 ```
 
 There is a (somewhat hacky) workaround if you wish to use a built-in format
-for printing. See the [[Guide|guide#Use_Existing_Formats_for_Consistency]] for details.
+for printing. See the [[Guide|guide#wiki-Use_Existing_Formats_for_Consistency]] for details.
 
 =back
 
@@ -176,11 +176,11 @@ An appropriate Server instance can be retrieved using:
 
 =over 4
 
-=item * C<[[Irssi::active_server|Irssi#active_server]]>
+=item * C<[[Irssi::active_server|Irssi#wiki-active_server]]>
 
-=item * C<[[Irssi::server_find_tag>|Irssi#server_find_tag_$tag]]>
+=item * C<[[Irssi::server_find_tag>|Irssi#wiki-server_find_tag]]>
 
-=item * C<[[Irssi::server_find_chatnet|Irssi#server_find_chatnet_$chatnet]]>
+=item * C<[[Irssi::server_find_chatnet|Irssi#wiki-server_find_chatnet]]>
 
 =back
 
@@ -207,7 +207,7 @@ Set the name of the window to the string in C<$name>
 
 B<Note:> The name of the window is not usually used if it has active
 windowitems.  It can be accessed via the C<$winname> expando though. See
-[[Formats#Expandos|formats#EXPANDOS_(SPECIAL_VARIABLES)]]
+[[Formats#Expandos|formats#wiki-EXPANDOS_(SPECIAL_VARIABLES)]]
 
 =item C<set_level $level>
 
@@ -278,7 +278,7 @@ C<data_level> values.
 
 The C<$hilight_color> parameter is only stored if the conditions that apply to
 item 2 above hold.  The specified colour is a string containing Irssi colour
-[[formats|formats#COLOURS]], which is prepended to the activity statusbar item
+[[formats|formats#wiki-COLOURS]], which is prepended to the activity statusbar item
 string for the window.  In the default theme, the control sequence specified is
 terminated (using C<%n>) after the highlighted window name or number is
 displayed.
