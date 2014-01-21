@@ -4,21 +4,29 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[UI]]</small>
 
- <small>[[home]] | [[Irssi]] | [[UI]]</small>
+=for html <hr /><small>
 
-<hr />
+=over
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Window#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Window#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Printing and Formatting|Window#wiki-Printing_and_Formatting]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Management|Window#wiki-Window_Management]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Window Item Management|Window#wiki-Window_Item_Management]]<br />
+=item * L<ATTRIBUTES|/ATTRIBUTES>
 
+=item * L<METHODS|/METHODS>
 
-=end html
+=over
 
+=item *    L<Printing and Formatting|/Printing and Formatting>
+
+=item *    L<Window Management|/Window Management>
+
+=item *    L<Window Item Management|/Window Item Management>
+
+=back
+
+=back
+
+=for html </small>
 
 X<end header>
 
