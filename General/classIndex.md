@@ -6,7 +6,7 @@
    * [[Irssi::Channel|Channel]]
    * [[Irssi::Ignore|Ignore]]
    * [[Irssi::Irc|Irc]]
-      * [[Irssi::Irc::Channel|Channel]]
+      * [[Irssi::Irc::Channel|Irc::Channel]]
       * [[Irssi::Irc::Dcc|Dcc]]
       * [[Irssi::Irc::Notifylist|Notifylist]]
       * [[Irssi::Irc::Server|Irc::Server]]
