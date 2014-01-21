@@ -1,0 +1,33 @@
+__END__
+
+=head1 Irssi::Irc::Channel
+
+X<begin header>
+
+=for html <small>[[home]] | [[Irssi]] | [[Irc]] </small>
+
+=for html <hr /><small>
+
+=over
+
+=item * L<ATTRIBUTES|/ATTRIBUTES>
+
+=item * L<METHODS|/METHODS>
+
+=back
+
+=for html </small>
+
+X<end header>
+
+
+=head2 ATTRIBUTES
+
+=head2 METHODS
+
+  Irssi::Irc::Channel::ban_get_mask
+  Irssi::Irc::Channel::banlist_add
+  Irssi::Irc::Channel::banlist_remove
+  Irssi::Irc::Channel::bans
+  Irssi::Irc::Channel::nick_insert
+
