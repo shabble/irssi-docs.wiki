@@ -22,6 +22,6 @@
       * [[Irssi::UI::Server|UI::Server]]
       * [[Irssi::UI::TextDest|TextDest]]
       * [[Irssi::UI::Theme|Theme]]
-      * [[Irssi::UI::Window|Window]]
+      * [[Irssi::UI::Window|UI::Window]]
    * [[Irssi::Window|Window]]
    * [[Irssi::Windowitem|Windowitem]]
