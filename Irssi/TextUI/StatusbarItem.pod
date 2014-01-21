@@ -4,18 +4,29 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
- <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|StatusbarItem#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|StatusbarItem#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[default_handler $item, $get_size_only, $str, $data, $escape_vars|StatusbarItem#wiki-default_handler_$item,_$get_size_only,_$str,_$data,_$escape_vars]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *       L<default_handler $item, $get_size_only, $str, $data, $escape_vars|/default_handler $item, $get_size_only, $str, $data, $escape_vars>
+
+
+
+=back
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
