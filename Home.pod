@@ -1,0 +1,150 @@
+=pod
+
+=head1 The (Unofficial) Irssi Scripting Documentation Wiki
+
+This wiki is primarily aimed at B<scripting> information. If you are looking to
+learn how to use Irssi, try the [[Usage]] page. For common scripting
+tasks, check the [[Guide]] page.
+
+=over
+
+=item * L<Overview|/Overview>
+
+=item * L<Where to Start|/Where to Start>
+
+=item * L<Theme Writing|/Theme Writing>
+
+=item * L<Internals|/Internals>
+
+=item * [[Random Other Notes|Notes]]
+
+=item * L<Other Useful Resources|/Other Useful Resources>
+
+=back
+
+=head2 Overview
+
+It is intended to provide a more comprehensive listing and description of the
+scripting capabilities of the
+L<Irssi|http://irssi.org>[[img/external_link.png]] IRC Client than is currently
+available elsewhere.  In theory, it should be editable by anyone with a github
+account, and I encourage users to add further details where possible.  Please
+read the [[Contributions]] page for details on how to add additional info.
+
+=head3 Origins
+
+This wiki started out as my personal attempt to convert the
+L<Irssi perl documentation|http://irssi.org/documentation/perl>[[img/external_link.png]]
+into L<POD|http://perldoc.perl.org/perlpod.html>[[img/external_link.png]]
+format so it can be linked together. I've since expanded it to include various
+bits of personal content, clarification, and some examples of things. It is now
+a wiki, in the hope other people will contribute.
+
+=head2 Where to Start
+
+Currently, the best place to get started is by reading the [[Guide]] page, or
+beginning with the [[Irssi]] module document which contains much of the scripting
+functionality and links to other items.
+
+For those who are looking for documentation on [[Signals]], an annotated list is
+available, or the full [[automatically extracted list|all_signals]] if you're
+feeling brave.
+
+For the impatient, there are full lists of:
+
+=over
+
+=item * [[Functions|xsfuncs_args]]
+
+A complete dump of all the Perl accessible functions.
+
+=item * [[Signals|all_signals]]
+
+Note that these do not have their parameters listed.
+
+=item * [[Theme Dump|complete_themes]]
+
+A list of all the abstracts and internal
+  formats.
+
+=back
+
+Anyone interested in hacking on the Irssi internals themselves, or looking to
+write a [[loadable module|Module]] rather than just a script, should have a look
+at the [[Internals]] page.
+
+=head3 Diving In
+
+A good place to get started is by reading the [[Guide]] page, which covers a lot
+of the basics of Irssi scripting with plenty of helpful examples and cookbook
+style code snippets.
+
+=head3 API Documents
+
+Those looking for the API may with start with the [[Irssi]] article, whose
+namespace contains much of the scripting API, and has links to nearly all
+of the other objects it refers to.
+
+Another useful starting point is the [[Class Index|classindex]], or
+[[Main Index|index]].
+
+=head2 Theme Writing
+
+=over
+
+=item * [[Theme Howto|theme_howto]]
+
+=item * [[Irssi::UI::Theme|theme]] -- The class documentation for theme-related functions
+
+=item * [[Formats]]
+
+=item * [[User Interface Overview|UIOverview]] -- A more in-depth look at how themes
+  are built and rendered.
+
+=back
+
+=head2 Internals
+
+For those who are looking for documentation on [[Signals]], an annotated list is
+available, or the full [[automatically extracted list|all_signals]] if you're
+feeling brave.
+
+A complete [[index]] is also available, although it must be generated off-site, 
+and may not be 100% up to date.
+
+=head2 Other Useful Resources
+
+=over
+
+=item * L<http://scripts.irssi.org/>[[img/external_link.png]] - A huge collection of
+pre-written scripts that may already do what you need.
+
+=item * L<Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut>
+[[img/external_link.png]] -- Maybe a little out-of-date now, but still contains
+a lot of useful information about getting started with scripting.
+
+=item * L<List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html>
+[[img/external_link.png]]
+
+=item * L<Official Irssi Documentation|http://irssi.org/documentation>[[img/external_link.png]]
+
+=over
+
+=item *   L<Perl Reference|http://irssi.org/documentation/perl>[[img/external_link.png]]
+
+=item *   L<Signal Reference|http://irssi.org/documentation/signals>[[img/external_link.png]]
+
+=item *   L<Special Variables|http://irssi.org/documentation/special_vars>[[img/external_link.png]]
+
+=item *   L<Formats|http://irssi.org/documentation/formats>[[img/external_link.png]]
+
+=item *   L<Settings|http://irssi.org/documentation/settings>[[img/external_link.png]]
+
+=back
+
+=item * L<Official IRC Specifications|http://www.irchelp.org/irchelp/rfc/>[[img/external_link.png]]
+
+=item * L<http://wouter.coekaerts.be/site/irssi/irssi>[[img/external_link.png]]
+
+=back
+
