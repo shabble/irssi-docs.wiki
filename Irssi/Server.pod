@@ -4,36 +4,59 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
+=for html <hr /><small>
 
-<hr />
+=over
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|IServer#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|IServer#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|IServer#wiki-channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels_join $channels, $automatic|IServer#wiki-channels_join_$channels,_$automatic]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries|IServer#wiki-queries]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $channel, $str, $level|IServer#wiki-print_$channel,_$str,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|IServer#wiki-command_$string]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Connect::connect|IServer#wiki-Connect::connect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[disconnect|IServer#wiki-disconnect]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[isnickflag $flag|IServer#wiki-isnickflag_$flag]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ischannel $data|IServer#wiki-ischannel_$data]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_nick_flags|IServer#wiki-get_nick_flags]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[send_message $target, $msg, $target_type|IServer#wiki-send_message_$target,_$msg,_$target_type]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find $nick, $address|IServer#wiki-netsplit_find_$nick,_$address]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit_find_channel $nick, $address, $channel|IServer#wiki-netsplit_find_channel_$nick,_$address,_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc_ctcp_message $target, $notice, $msg|IServer#wiki-dcc_ctcp_message_$target,_$notice,_$msg]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channel_find $channel|IServer#wiki-channel_find_$channel]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore_check $nick, $host, $channel, $text, $level|IServer#wiki-ignore_check_$nick,_$host,_$channel,_$text,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicks_get_same $nick|IServer#wiki-nicks_get_same_$nick]]<br />
-&nbsp;&nbsp;&nbsp;[[TODO:|IServer#wiki-TODO:]]<br />
+=item *  L<ATTRIBUTES|/ATTRIBUTES>
 
+=item *  L<METHODS|/METHODS>
 
-=end html
+=over
 
+=item *     L<channels|/channels>
+
+=item *     L<channels_join $channels, $automatic|/channels_join $channels, $automatic>
+
+=item *     L<queries|/queries>
+
+=item *     L<print $channel, $str, $level|/print $channel, $str, $level>
+
+=item *     L<command $string|/command $string>
+
+=item *     L<Connect::connect|/Connect::connect>
+
+=item *     L<disconnect|/disconnect>
+
+=item *     L<isnickflag $flag|/isnickflag $flag>
+
+=item *     L<ischannel $data|/ischannel $data>
+
+=item *     L<get_nick_flags|/get_nick_flags>
+
+=item *     L<send_message $target, $msg, $target_type|/send_message $target, $msg, $target_type>
+
+=item *     L<netsplit_find $nick, $address|/netsplit_find $nick, $address>
+
+=item *     L<netsplit_find_channel $nick, $address, $channel|/netsplit_find_channel $nick, $address, $channel>
+
+=item *     L<dcc_ctcp_message $target, $notice, $msg|/dcc_ctcp_message $target, $notice, $msg>
+
+=item *     L<channel_find $channel|/channel_find $channel>
+
+=item *     L<ignore_check $nick, $host, $channel, $text, $level|/ignore_check $nick, $host, $channel, $text, $level>
+
+=item *     L<nicks_get_same $nick|/nicks_get_same $nick>
+
+=back
+
+=item *  L<TODO|/TODO>
+
+=back
+
+=for html </small>
 
 X<end header>
 
@@ -68,11 +91,13 @@ C<Server-E<gt>{}>
 
 =head2 METHODS
 
-=head3 C<channels>
+=over 4
+
+=item C<channels>
 
 returns the list of currently joined [[channels|channel]] on server
 
-=head3 C<channels_join $channels, $automatic>
+=item C<channels_join $channels, $automatic>
 
 Join to specified channels in server. C<$channels> may also contain keys for
 channels just like with the C</JOIN> command. C<$automatic> specifies if this
@@ -80,69 +105,69 @@ channel was joined "automatically" or if it was joined because join was
 requested by user. If channel join is "automatic", irssi doesn't jump to the
 window where the channel was joined.
 
-=head3 C<queries>
+=item C<queries>
 
 Returns a list of open [[queries|query]] on this server
 
-=head3 C<print $channel, $str, $level>
+=item C<print $channel, $str, $level>
 
 
-=head3 C<command $string>
+=item C<command $string>
 
 Run the specified command on this server in the context of this server.
 
-=head3 C<Connect::connect>
+=item C<Connect::connect>
 
 B<TODO: What is C<Connect::> package?>
 
 Connect to server. returns [[Irssi::Server|iserver]] object.
 
-=head3 C<disconnect>
+=item C<disconnect>
 
 Disconnect from server.
 
-=head3 C<isnickflag $flag>
+=item C<isnickflag $flag>
 
 Returns 1 if flag is a nick mode flag (C<@>, C<+> or C<%> in IRC)
 
-=head3 C<ischannel $data>
+=item C<ischannel $data>
 
 Returns 1 if start of `data' seems to mean channel.
 
-=head3 C<get_nick_flags>
+=item C<get_nick_flags>
 
 Returns nick flag characters in order: op, voice, halfop (C<"@+%"> in IRC).
 
-=head3 C<send_message $target, $msg, $target_type>
+=item C<send_message $target, $msg, $target_type>
 
 Sends a message to nick/channel. Values for C<$target_type> are
 
     0 = channel
     1 = nick
 
-=head3 C<netsplit_find $nick, $address>
+=item C<netsplit_find $nick, $address>
 
 Check if C<nick!address> is on the other side of netsplit. Netsplit records
 are automatically removed after 30 minutes (current default).
 
 returns [[Irssi::Irc::Netsplit|netsplit]]
 
-=head3 C<netsplit_find_channel $nick, $address, $channel>
+=item C<netsplit_find_channel $nick, $address, $channel>
 
 Find nick record for nick!address in channel C<$channel>.
 returns [[Irssi::Nick|nick]]
 
-=head3 C<dcc_ctcp_message $target, $notice, $msg>
+=item C<dcc_ctcp_message $target, $notice, $msg>
 
-=head3 C<channel_find $channel>
+=item C<channel_find $channel>
 
 Find channel from specified server. Returns L<Irssi::Channel>
 
-=head3 C<ignore_check $nick, $host, $channel, $text, $level>
+=item C<ignore_check $nick, $host, $channel, $text, $level>
 
 Return 1 if ignoring matched.
 
-=head3 C<nicks_get_same $nick>
+=item C<nicks_get_same $nick>
 
 Returns all [[nick]] objects in all channels in server.
 
@@ -150,7 +175,9 @@ The returned list is in format:
 
   Channel, Nick, Channel, ...
 
-=head2 TODO:
+=back
+
+=head2 TODO
 
     Irssi::Server::window_find_closest(Irssi::Server $server, string $name, int $level)
     Irssi::Server::window_find_item(Irssi::Server $server, string $name)
