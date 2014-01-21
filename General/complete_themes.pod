@@ -14,13 +14,13 @@ changes made by the user loading your theme.
 
 =over 4
 
-=item * [[Misc|complete_themes#wiki-Misc]]
+=item * L<Misc|/Misc>
 
-=item * [[Replacements|complete_themes#wiki-Replacements]]
+=item * L<Replacements|/Replacements>
 
-=item * [[Abstracts|complete_themes#wiki-Abstracts]]
+=item * L<Abstracts|/Abstracts>
 
-=item * [[Formats|complete_themes#wiki-Formats]]
+=item * L<Formats|/Formats>
 
 =back
 
@@ -294,6 +294,8 @@ abstracts = {
 
 =head3 C<fe-common/irc/dcc>
 
+=for html <a name="fe-common-irc-dcc" />
+
 ```perl
 formats = {
   "fe-common/irc/dcc" = {
@@ -349,6 +351,7 @@ formats = {
 
 =head3 C<fe-common/irc/notifylist>
 
+=for html <a name="fe-common-irc-notifylist" />
 
 ```perl
   "fe-common/irc/notifylist" = {
@@ -364,6 +367,8 @@ formats = {
 ```
 
 =head3 C<fe-common/core>
+
+=for html <a name="fe-common-core" />
 
 ```perl
   "fe-common/core" = {
@@ -623,6 +628,8 @@ formats = {
 
 =head3 C<fe-common/perl>
 
+=for html <a name="fe-common-perl" />
+
 ```perl
   "fe-common/perl" = {
     script_not_found = "Script {hilight $0} not found";
@@ -638,6 +645,8 @@ formats = {
 ```
 
 =head3 C<fe-common/irc>
+
+=for html <a name="fe-common-irc" />
 
 ```perl
   "fe-common/irc" = {
