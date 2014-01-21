@@ -67,7 +67,7 @@ C<$signals> is a hashref containing C<"event E<lt>numE<gt>" =E<gt> "redir
 E<lt>signal-nameE<gt>"> pairs.
 
 For a more complete example, see the
-[[Guide/Redirection|Guide#Getting_the_Response_Value_of_a_Remote_Command]]
+[[Guide/Redirection|Guide#wiki-Getting_the_Response_Value_of_a_Remote_Command]]
 
 =item C<redirect_register $cmd, $remote, $timeout, $start_sigs, $stop_sigs, $opt_sigs>
 
