@@ -160,6 +160,8 @@ B<TODO> Probably quite similar to C<redirect_get_signal()>
 
 =head3 Misc
 
+=over 4
+
 =item ctcp_send_reply
 
 B<TODO>
