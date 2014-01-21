@@ -4,25 +4,42 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Rawlog#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Rawlog#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[destroy|Rawlog#wiki-destroy]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_lines|Rawlog#wiki-get_lines]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[open $filename|Rawlog#wiki-open_$filename]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[close|Rawlog#wiki-close]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[save $filename|Rawlog#wiki-save_$filename]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[input $str|Rawlog#wiki-input_$str]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[output $str|Rawlog#wiki-output_$str]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[redirect $str|Rawlog#wiki-redirect_$str]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *       L<destroy|/destroy>
+
+=item *       L<get_lines|/get_lines>
+
+=item *       L<open $filename|/open $filename>
+
+=item *       L<close|/close>
+
+=item *       L<save $filename|/save $filename>
+
+=item *       L<input $str|/input $str>
+
+=item *       L<output $str|/output $str>
+
+=item *       L<redirect $str|/redirect $str>
+
+
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
@@ -36,35 +53,38 @@ C<Rawlog-E<gt>{}>
 
 =head2 METHODS
 
-=head3 C<destroy>
+=over 4
+
+=item C<destroy>
 
 Destroy the rawlog.
 
-=head3 C<get_lines>
+=item C<get_lines>
 
 Returns all lines in rawlog.
 
-=head3 C<open $filename>
+=item C<open $filename>
 
 Start logging new messages in rawlog to specified file.
 
-=head3 C<close>
+=item C<close>
 
 Stop logging to file.
 
-=head3 C<save $filename>
+=item C<save $filename>
 
 Save the current rawlog history to specified file.
 
-=head3 C<input $str>
+=item C<input $str>
 
 Send `str' to raw log as input text.
 
-=head3 C<output $str>
+=item C<output $str>
 
 Send `str' to raw log as output text.
 
-=head3 C<redirect $str>
+=item C<redirect $str>
 
 Send `str' to raw log as redirection text.
 
+=back
