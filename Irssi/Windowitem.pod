@@ -4,29 +4,45 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
+=for html <hr /><small>
 
-<hr />
+=over
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Windowitem#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Windowitem#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[print $str, $level|Windowitem#wiki-print_$str,_$level]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[printformat $level, $str, @args|Windowitem#wiki-printformat_$level,_$str,_@args]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[command $string|Windowitem#wiki-command_$string]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[set_active|Windowitem#wiki-set_active]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[change_server $server|Windowitem#wiki-change_server_$server]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[is_active|Windowitem#wiki-is_active]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[get_dcc $item|Windowitem#wiki-get_dcc_$item]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window|Windowitem#wiki-window]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window_create $automatic|Windowitem#wiki-window_create_$automatic]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[activity $data_level $hilight_colour|Windowitem#wiki-activity_$data_level_$hilight_colour]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[parse_special $str, $data, $flags|Windowitem#wiki-parse_special_$str,_$data,_$flags]]<br />
+=item *   L<ATTRIBUTES|/ATTRIBUTES>
 
+=item *   L<METHODS|/METHODS>
 
-=end html
+=over
 
+=item *      L<print $str, $level|/print $str, $level>
+
+=item *      L<printformat $level, $str, @args|/printformat $level, $str, @args>
+
+=item *      L<command $string|/command $str>
+
+=item *      L<set_active|/set_active>
+
+=item *      L<change_server $server|/change_server $server>
+
+=item *      L<is_active|/is_active>
+
+=item *      L<get_dcc $item|/get_dcc $item>
+
+=item *      L<window|/window>
+
+=item *      L<window_create $automatic|/window_create $automatic>
+
+=item *      L<activity $data_level $hilight_colour|/activity $data_level $hilight_colour>
+
+=item *      L<parse_special $str, $data, $flags|/parse_special $str, $data, $flags>
+
+=back
+
+=back
+
+=for html </small>
 
 X<end header>
 
@@ -58,45 +74,47 @@ C<Windowitem-E<gt>{}>
 
 =head2 METHODS
 
-=head3 C<print $str, $level>
+=over 4
+
+=item C<print $str, $level>
 
 Output a line onto the end of this Windowitem. C<$level> is optional and
 defaults to C<CLIENTNOTICE> if not specified.  An implicit newline is added
 to the end of C<$str>.
 
-=head3 C<printformat $level, $str, @args>
+=item C<printformat $level, $str, @args>
 
-=head3 C<command $string>
+=item C<command $str>
 
 Execute the command in C<$string> in the context of this Windowitem.
 
-=head3 C<set_active>
+=item C<set_active>
 
 Set this Windowitem to be the active item in its parent
 [[Irssi::UI::Window|window]].
 
-=head3 C<change_server $server>
+=item C<change_server $server>
 
 Change server in window item.
 
-=head3 C<is_active>
+=item C<is_active>
 
 Returns true if this window item is the active item in parent window.
 
-=head3 C<get_dcc $item>
+=item C<get_dcc $item>
 
 If C<$item> is a query of a =nick, return the DCC chat record of nick.
 returns [[Irssi::Dcc|dcc]] object.
 
-=head3 C<window>
+=item C<window>
 
 Returns the [[Irssi::UI::Window|window]] that holds this item.
 
-=head3 C<window_create $automatic>
+=item C<window_create $automatic>
 
 Create a new window.
 
-=head3 C<activity $data_level $hilight_colour>
+=item C<activity $data_level $hilight_colour>
 
 Behaves similarly to C<[[Irssi::UI::Window::activity|window#activity]]>, but
 emits the signals C<"window item hilight"> and C<"window item activity">
@@ -110,7 +128,10 @@ B<TODO:> Test this more thoroughly, and mention the C</settings> that affect
 what goes into the act statusbar. (Also, find a good place to put them, probably
 not here or in ::window).
 
-=head3 C<parse_special $str, $data, $flags>
+=item C<parse_special $str, $data, $flags>
 
 B<TODO: how is this different from Irssi:: one?>
+
+=back
+
 
