@@ -6,23 +6,37 @@ Primary source of content from [[docs/formats|http://irssi.org/documentation/for
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | </small>
 
- <small>[[home]] | </small>
+=for html <hr /><small>
 
-<hr />
+=over
 
-&nbsp;&nbsp;&nbsp;[[COLOURS|Formats#wiki-COLOURS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Local Colours|Formats#wiki-Local_Colours]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Colourising Text in IRC Messages|Formats#wiki-Colourising_Text_in_IRC_Messages]]<br />
-&nbsp;&nbsp;&nbsp;[[VARIABLE SYNTAX|Formats#wiki-VARIABLE_SYNTAX]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Some Examples:|Formats#wiki-Some_Examples:]]<br />
-&nbsp;&nbsp;&nbsp;[[ALIAS AND FORMAT TEMPLATE ARGUMENTS|Formats#wiki-ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]<br />
-&nbsp;&nbsp;&nbsp;[[EXPANDOS (SPECIAL VARIABLES)|Formats#wiki-EXPANDOS_(SPECIAL_VARIABLES)]]<br />
+=item * L<COLOURS|/COLOURS>
 
+=over
 
-=end html
+=item *    L<Local Colours|/Local Colours>
 
+=item *    L<Colourising Text in IRC Messages|/Colourising Text in IRC Messages>
+
+=back
+
+=item * L<VARIABLE SYNTAX|/VARIABLE SYNTAX>
+
+=over
+
+=item *    L<Some Examples|/Some Examples>
+
+=back
+
+=item * L<ALIAS AND FORMAT TEMPLATE ARGUMENTS|/ALIAS AND FORMAT TEMPLATE ARGUMENTS>
+
+=item * L<EXPANDOS (SPECIAL VARIABLES)|/EXPANDOS (SPECIAL VARIABLES)>
+
+=back
+
+=for html </small>
 
 X<end header>
 
@@ -42,7 +56,7 @@ Once a code is inserted into a printable string, its attributes will be applied
 to the string until the next code.  C<%n> and C<%N> are useful in this matter
 for resorting the original colour/format of the text in question. C<%n> reverts
 to the previous code, whilst C<%N> switches to the terminal default, which
-is configured in [[complete_themes#Misc]].
+is configured in [[theme/Misc|complete_themes#wiki-Misc]].
 
 Irssi's colors that you can use in text formats, hilights, etc:
 
@@ -57,6 +71,8 @@ Irssi's colors that you can use in text formats, hilights, etc:
    %p      %P               magenta (think: purple)
    %c      %C       %6      cyan             bold cyan        cyan
    %w      %W       %7      white            bold white       white
+
+   %XAB            %xAB     Color from extended plane (A=1-7, B=0-Z)
 
    %n      %N               Changes the color to "default color", removing
                             all other coloring and formatting. %N is always
@@ -79,11 +95,10 @@ Irssi's colors that you can use in text formats, hilights, etc:
 Some terminals do no support all of these attributes, and it may necessary to
 troubleshoot your terminal for those kinds of problems before blaming irssi.
 
-These colours can be used within formats and theme abstracts, or they can be
-used in scripts. In some cases, it may be necessary to process them before printing
-via C<[[Irssi::parse_special()|Irssi#parse_special]]>.
+The 256 colour codes can be viewed with the C</CUBES> command from within irssi.
 
-B<TODO>: what circumstances?
+These colours can be used within formats and theme abstracts, or they can be
+used in scripts. 
 
 =head3 Colourising Text in IRC Messages
 
@@ -189,7 +204,7 @@ and templates.  The expansion operates are somewhat limited, but are listed belo
    $!history!        Expands to a matching entry in the client's command
                      | history, wildcards allowed.
 
-=head3 Some Examples:
+=head3 Some Examples
 
 ```perl
 > /set ctcp_version_reply
