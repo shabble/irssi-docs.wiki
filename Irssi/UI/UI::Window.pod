@@ -213,13 +213,9 @@ windowitems.  It can be accessed via the C<$winname> expando though. See
 
 Change server/refnum/name/history/level in window.
 
-=begin html
-
-<a name="activity"></a>
-
-=end html
-
 =item C<activity $data_level, $hilight_color>
+
+=for html <a name="activity" />
 
 Trigger activity indicators for this window.  The first argument, C<$data_level>
 is one of the following values:
