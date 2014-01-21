@@ -1,12 +1,12 @@
 __END__
 
-=head1 Irssi::Irc::Channel
+=head1 Irssi::Channel
 
 X<begin header>
 
 =begin html
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
+ <small>[[home]] | [[Irssi]] </small>
 
 <hr />
 
@@ -24,9 +24,9 @@ X<end header>
 
 =head2 METHODS
 
-  Irssi::Irc::Channel::ban_get_mask
-  Irssi::Irc::Channel::banlist_add
-  Irssi::Irc::Channel::banlist_remove
-  Irssi::Irc::Channel::bans
-  Irssi::Irc::Channel::nick_insert
+  Irssi::Channel::ban_get_mask
+  Irssi::Channel::banlist_add
+  Irssi::Channel::banlist_remove
+  Irssi::Channel::bans
+  Irssi::Channel::nick_insert
 
