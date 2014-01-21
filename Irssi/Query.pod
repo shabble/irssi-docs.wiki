@@ -4,17 +4,23 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Query#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Query#wiki-METHODS]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
@@ -42,7 +48,7 @@ C<Query-E<gt>{}>
 
 Destroy the query.
 
-=itemC<query_change_server $server>
+=item C<query_change_server $server>
 
 Change the active server of the query.
 
