@@ -104,7 +104,7 @@ Returns true if this window item is the active item in parent window.
 =item C<get_dcc $item>
 
 If C<$item> is a query of a =nick, return the DCC chat record of nick.
-returns [[Irssi::Dcc|dcc]] object.
+returns [[Irssi::Irc::Dcc|dcc]] object.
 
 =item C<window>
 
