@@ -4,27 +4,48 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Dcc#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc-|Dcc#wiki-Dcc-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Chat-|Dcc#wiki-Dcc::Chat-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Get-|Dcc#wiki-Dcc::Get-]]<br />
-&nbsp;&nbsp;&nbsp;[[Dcc::Send-|Dcc#wiki-Dcc::Send-]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Dcc#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[destroy|Dcc#wiki-destroy]]<br />
-&nbsp;&nbsp;&nbsp;[[chat_send $data|Dcc#wiki-chat_send_$data]]<br />
-&nbsp;&nbsp;&nbsp;[[ctcp_message $target, $notice, $msg|Dcc#wiki-ctcp_message_$target,_$notice,_$msg]]<br />
-&nbsp;&nbsp;&nbsp;[[close|Dcc#wiki-close]]<br />
-&nbsp;&nbsp;&nbsp;[[init_rec|Dcc#wiki-init_rec]]<br />
-&nbsp;&nbsp;&nbsp;[[reject|Dcc#wiki-reject]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=over
+
+=item *    L<Dcc|/Dcc-E<gt>{}>
+
+=item *    L<Dcc::Chat|/Dcc::Chat-E<gt>{}>
+
+=item *    L<Dcc::Get|/Dcc::Get-E<gt>{}>
+
+=item *    L<Dcc::Send|/Dcc::Send-E<gt>{}>
+
+=back
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *    L<destroy|/destroy>
+
+=item *    L<chat_send $data|/chat_send $data>
+
+=item *    L<ctcp_message $target, $notice, $msg|/ctcp_message $target, $notice, $msg>
+
+=item *    L<close|/close>
+
+=item *    L<init_rec|/init_rec>
+
+=item *    L<reject|/reject>
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
@@ -84,21 +105,24 @@ X<end header>
 
 =head2 METHODS
 
-=head2 C<destroy>
+=over 4
+
+=item C<destroy>
 
 Destroy DCC connection.
 
-=head2 C<chat_send $data>
+=item C<chat_send $data>
 
 Send `data' to dcc chat.
 
-=head2 C<ctcp_message $target, $notice, $msg>
+=item C<ctcp_message $target, $notice, $msg>
 
 Send a CTCP message/notify to target.
 
-=head2 C<close>
+=item C<close>
 
-=head2 C<init_rec>
+=item C<init_rec>
 
-=head2 C<reject>
+=item C<reject>
 
+=back
