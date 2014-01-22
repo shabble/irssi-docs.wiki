@@ -161,7 +161,7 @@ Global accessors for properties of the Irssi instance as a whole.
 ```perl
 my $win = Irssi::active_win();
 ```
-returns the currently active [[Irssi::UI::Window|Window]]
+returns the currently active [[Irssi::UI::Window|UI::Window]]
 
 =item * C<windows>
 
@@ -169,7 +169,7 @@ returns the currently active [[Irssi::UI::Window|Window]]
 my @windows = Irssi::windows();
 ```
 
-returns a list of all [[windows|window]]
+returns a list of all [[windows|UI::Window]]
 
 When called in scalar context
 ```perl
@@ -180,12 +180,12 @@ window is returned.
 
 =item * C<window_find_closest $name, $level>
 
-Returns the [[Irssi::UI::Window|window]] with the given name, or item name, or that best matches the given levels
+Returns the [[Irssi::UI::Window|UI::Window]] with the given name, or item name, or that best matches the given levels
 B<TODO>
 
 =item * C<window_find_item $name>
 
-Returns the [[Irssi::UI::Window|window]] containing the
+Returns the [[Irssi::UI::Window|UI::Window]] containing the
 Windowitem named C<$name>.
 
 =item * C<window_item_find $name>
@@ -194,17 +194,17 @@ Returns the [[Irssi::Windowitem|windowitem]] named C<$name>.
 
 =item * C<window_find_level $level>
 
-Returns a [[Irssi::UI::Window|window]] which has the same base level
+Returns a [[Irssi::UI::Window|UI::Window]] which has the same base level
 as C<$level>.  Empty windows (containing no windowitems) are preferred,
 followed by the active window if possible.
 
 =item * C<window_find_name $name>
 
-Returns the [[Irssi::UI::Window|window]] specified by C<$name>.
+Returns the [[Irssi::UI::Window|UI::Window]] specified by C<$name>.
 
 =item * C<window_find_refnum $refnum>
 
-Returns the [[Irssi::UI::Window|window]] specified by C<$refnum>.
+Returns the [[Irssi::UI::Window|UI::Window]] specified by C<$refnum>.
 
 
 =item * C<window_refnum_next $refnum, $wrap>
@@ -610,7 +610,7 @@ Context refers to the currently active window and server.
 See also:
 
 C<[[$server->command $string|server#wiki-command_$string]]>,
-C<[[$window->command $str|window#wiki-command_$str]]>, or
+C<[[$window->command $str|UI::Window#wiki-command_$str]]>, or
 C<[[$win_item->command $str|windowitem#wiki-command_$str]]>
 for alternative contexts.
 
@@ -1044,7 +1044,7 @@ Printing happens with one of the following functions:
 
 =item * C<$window-E<gt>printformat $level, $format, @rest>
 
-See [[Irssi::UI::Window|window#wiki-printformat_$level,_$format,_@rest]]
+See [[Irssi::UI::Window|UI::Window#wiki-printformat_$level,_$format,_@rest]]
 
 =item * C<$server-E<gt>printformat $target, $level, $format, @rest>
 
@@ -1177,7 +1177,7 @@ is used in.
 =item * C<"window">
 
 Only update this expando if the signal received passes an
-[[Irssi::UI::Window|window]] argument that matches the Window in which the
+[[Irssi::UI::Window|UI::Window]] argument that matches the Window in which the
 expando is used in.
 
 =item * C<"windowitem">
