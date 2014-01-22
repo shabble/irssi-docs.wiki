@@ -1,0 +1,52 @@
+=head1 Contributing to the Wiki
+
+The wiki software hosting this set of documentation may not be entirely familiar
+to everyone.  It is based around L<Gollum|https://github.com/github/gollum>, a
+GitHub specific wiki-esque platform that supports a variety of different markup
+languages, and stores history in a git repository backend.
+
+=head2 File Types
+
+There are two major file types used here:
+
+=over
+
+=item * L<POD|http://perldoc.perl.org/perlpod.html>
+
+=item * L<Markdown|http://daringfireball.net/projects/markdown/syntax>
+
+=back
+
+Most of the actual documentation is in `.pod` format, whilst the various ancillary pages are written in markdown.
+
+=head2 Linking Issues with POD
+
+Currently, the POD renderer for Gollum has some issues with resolving link
+(C<< LZ<><...> >>) tags.  As such, they should only be used for internal (within a
+B<single page, to a specific anchor name>) links and B<External links>. Links to other
+wiki pages have to use the C<'[[name|location]]> format.  Linking
+to a specific section within a POD page can be achieved with
+C<'[[name|location#wiki-SECTION_NAME]]> (manually check the anchor in the source code, observe the C<wiki-> prefix...)
+
+=head2 Header Auto-generation
+
+Gollum currently supports automatic page footers (via the [[_footer]] page), but
+does not have a way to specify headers, or table-of-contents.  This is currently
+being worked around by the use of a script (F<tools/make_header.pl>, and the
+template file F<tools/_header.tt>) This script is responsible for generating
+"breadcrumb" style navigation links at the top of the page, and also a
+rudimentary table of contents.
+
+I haven't yet found a way to run this automatically, so it may require a manual
+rebuild from time to time.
+
+B<Note:> In order for the header insertion script to work, each POD file must
+contain (after the initial C<=head1 $title> section), the following content:
+
+```perl
+    X<begin header>
+    X<end header>
+```
+
+The space between these markers will be filled with the header contents
+following the execution of the F<make_header.pl> script.
