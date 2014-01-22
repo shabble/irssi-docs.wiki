@@ -4,27 +4,44 @@
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Channel#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Channel#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[destroy|Channel#wiki-destroy]]<br />
-&nbsp;&nbsp;&nbsp;[[bans|Channel#wiki-bans]]<br />
-&nbsp;&nbsp;&nbsp;[[ban_get_mask $nick, $ban_type|Channel#wiki-ban_get_mask_$nick,_$ban_type]]<br />
-&nbsp;&nbsp;&nbsp;[[banlist_add $ban, $nick, $time|Channel#wiki-banlist_add_$ban,_$nick,_$time]]<br />
-&nbsp;&nbsp;&nbsp;[[banlist_remove $ban|Channel#wiki-banlist_remove_$ban]]<br />
-&nbsp;&nbsp;&nbsp;[[nick_insert $nick, $op, $voice, $send_massjoin|Channel#wiki-nick_insert_$nick,_$op,_$voice,_$send_massjoin]]<br />
-&nbsp;&nbsp;&nbsp;[[nick_remove $nick|Channel#wiki-nick_remove_$nick]]<br />
-&nbsp;&nbsp;&nbsp;[[nick_find $nick|Channel#wiki-nick_find_$nick]]<br />
-&nbsp;&nbsp;&nbsp;[[nick_find_mask $mask|Channel#wiki-nick_find_mask_$mask]]<br />
-&nbsp;&nbsp;&nbsp;[[nicks|Channel#wiki-nicks]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *    L<destroy|/destroy>
+
+=item *    L<bans|/bans>
+
+=item *    L<ban_get_mask $nick, $ban_type|/ban_get_mask $nick, $ban_type>
+
+=item *    L<banlist_add $ban, $nick, $time|/banlist_add $ban, $nick, $time>
+
+=item *    L<banlist_remove $ban|/banlist_remove $ban>
+
+=item *    L<nick_insert $nick, $op, $voice, $send_massjoin|/nick_insert $nick, $op, $voice, $send_massjoin>
+
+=item *    L<nick_remove $nick|/nick_remove $nick>
+
+=item *    L<nick_find $nick|/nick_find $nick>
+
+=item *    L<nick_find_mask $mask|/nick_find_mask $mask>
+
+=item *    L<nicks|/nicks>
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
@@ -60,15 +77,17 @@ C<Channel-E<gt>{}>
 
 =head2 METHODS
 
-=head2 C<destroy>
+=over 4
+
+=item C<destroy>
 
 Destroy the channel object.
 
-=head2 C<bans>
+=item C<bans>
 
 Return a list of bans in channel.
 
-=head2 C<ban_get_mask $nick, $ban_type>
+=item C<ban_get_mask $nick, $ban_type>
 
 Get ban mask for C<$nick>.
 
@@ -86,33 +105,35 @@ C<$ban_type> is an integer bitmask, taking one of the following values:
 
 =back
 
-=head2 C<banlist_add $ban, $nick, $time>
+=item C<banlist_add $ban, $nick, $time>
 
 Add a new ban to channel.
 
-=head2 C<banlist_remove $ban>
+=item C<banlist_remove $ban>
 
 Remove a ban from channel.
 
-=head2 C<nick_insert $nick, $op, $voice, $send_massjoin>
+=item C<nick_insert $nick, $op, $voice, $send_massjoin>
 
 Add a [[Irssi::Nick|nick]] object C<$nick> to the channel nicklist.
 Returns a (TODO: the same?) [[Irssi::Nick|nick]] object.
 
 B<TODO:> Document other flags.
 
-=head2 C<nick_remove $nick>
+=item C<nick_remove $nick>
 
 Remove nick from nicklist.
 
-=head2 C<nick_find $nick>
+=item C<nick_find $nick>
 
 Find a nick in the channel nicklist. Returns an [[Irssi::Nick|nick]] object.
 
+```perl
     # fetch the Irssi::Nick object for the user 'anon'.
     my $anon_nick = Irssi::active_win()->{active}->nick_find('anon');
+```
 
-=head2 C<nick_find_mask $pattern>
+=item C<nick_find_mask $pattern>
 
 Find a nick matching C<$pattern> in the nicklist, with wildcards allowed.
 Returns an [[Irssi::Nick|nick]] object.
@@ -121,10 +142,12 @@ B<Note:> Even if multiple nickmasks match C<$pattern>, only a single result will
 be returned and the index of that match is essentially arbitrary, and may
 potentially change as users join and part the channel.
 
+```perl
     # fetch the Irssi::Nick object for the user 'anonymous!*@*'.
     my $anon_nick = Irssi::active_win()->{active}->nick_find_mask('anonymous!*@*');
+```
 
-=head2 C<nicks>
+=item C<nicks>
 
 Returns a list of all [[nicks|nick]] in the specified channel.
 
@@ -133,6 +156,7 @@ C<nick_find_mask()> whilst retaining the ability to return multiple results.
 
 For example:
 
+```perl
     my $target_mask = 'anon*!*@*';
 
     my $server  = Irssi::active_server();
@@ -144,5 +168,8 @@ For example:
     }
 
     my @anon_matches = grep { check_nick($target_mask, $_) } $channel->nicks();
+```
+
+=back
 
 =cut
