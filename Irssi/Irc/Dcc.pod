@@ -52,6 +52,8 @@ X<end header>
 
 =head2 ATTRIBUTES
 
+=for html <a name="Dcc-" />
+
 =head2 C<Dcc-E<gt>{}>
 
   type - Type of the DCC: chat, send, get
@@ -75,11 +77,15 @@ X<end header>
   starttime - Unix time stamp when the DCC transfer was started
   transfd - Bytes transferred
 
+=for html <a name="Dcc-Chat-" />
+
 =head2 C<Dcc::Chat-E<gt>{}>
 
   id - Unique identifier - usually same as nick
   mirc_ctcp - Send CTCPs without the CTCP_MESSAGE prefix
   connection_lost - Other side closed connection
+
+=for html <a name="Dcc-Get-" />
 
 =head2 C<Dcc::Get-E<gt>{}>
 
@@ -92,6 +98,8 @@ X<end header>
 
   file - The real file name which we use.
   file_quoted - 1 if file name was received quoted ("file name")
+
+=for html <a name="Dcc-Send-" />
 
 =head2 C<Dcc::Send-E<gt>{}>
 
