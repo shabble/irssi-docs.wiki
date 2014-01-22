@@ -31,7 +31,7 @@ X<begin header>
 
 X<end header>
 
-See [[Creating a Statusbar Item|guide#Creating_a_new_Statusbar_Item]] in the Guide
+See [[Creating a Statusbar Item|guide#wiki-Creating_a_new_Statusbar_Item]] in the Guide
 for further details on implementing Statusbaritems.
 
 =head2 ATTRIBUTES
