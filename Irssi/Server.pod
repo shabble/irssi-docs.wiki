@@ -161,7 +161,7 @@ returns [[Irssi::Nick|nick]]
 
 =item C<channel_find $channel>
 
-Find channel from specified server. Returns L<Irssi::Channel>
+Find channel from specified server. Returns [[Irssi::Channel|Channel]]
 
 =item C<ignore_check $nick, $host, $channel, $text, $level>
 
