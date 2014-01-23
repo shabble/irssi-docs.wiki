@@ -251,14 +251,14 @@ will always be some form of input which the script cannot handle.  For example:
     /ALIAS FOO SCRIPT EXEC print 'You said %_$0%_'\;
 
 This works fine, until the input contains a C<'> character, at which point
-everything breaks.  Judicious use of Perl's weird and wonderful [[quoting
-rules|http://perldoc.perl.org/perlop.html#Quote-and-Quote-like-Operators]] can
+everything breaks.  Judicious use of Perl's weird and wonderful L<quoting
+rules|http://perldoc.perl.org/perlop.html#Quote-and-Quote-like-Operators> can
 minimise this problem, by picking a delimiter unlikely to appear in common
 usage, but there is always the change of it going wrong.
 
 Should you find yourself in this situation, the only real option is to use an
 actual command, via the
-C<[[command_bind|Irssi#command_bind_$cmd,_$func,_$category]]> function.  This is
+C<[[command_bind|Irssi#wiki-command_bind_$cmd,_$func,_$category]]> function.  This is
 around the point it starts becoming worth writing a script, rather than ad-hoc
 commandline-pokery, however.
 
@@ -489,7 +489,7 @@ Irssi supports I<event redirections>, which are a powerful mechanism for
 capturing specific server output for use in scripts.
 
 The specific functions are documented in
- [[Irssi::Irc::Server::redirect_event|iircserver#Event_Redirection]].
+ [[Irssi::Irc::Server::redirect_event|Irc::Server#wiki-Event_Redirection]].
 
 A fairly long example demonstrates how you can capture data from the I<whois>
 command:
@@ -600,7 +600,7 @@ Freenode/#irssi>.
 
 B<Note:> In order to use the redirection features, the specific command must be
 registered with Irssi.  A number of common functions (listed at the bottom of
-[[Irssi::Irc::Server::redirect_register|iircserver#Event_Redirection]]) are
+[[Irssi::Irc::Server::redirect_register|Irc::Server#wiki-Event_Redirection]]) are
 pre-registered by Irssi at startup, but otherwise you may need to use the
 C<redirect_register> method yourself.
 
@@ -667,7 +667,7 @@ To get around this, the format is temporarily altered to a parse-friendly versio
 the data printed, and then the format reverted.
 
 The current format template can be extracted from the theme object via
-C<[[Irssi::current_theme->get_format($module, $tag)|theme#get_format]]>.
+C<[[Irssi::current_theme->get_format($module, $tag)|theme#wiki-get_format]]>.
 
 The link above gives a list of the possible modules. The C<$tag> variable is the
 name of the format itself, such as C<chansetup_header> or C<script_not_loaded>.
@@ -727,8 +727,8 @@ During registration, a list of the parameters must also be specified.  Once spec
 it cannot be changed without restarting Irssi, so be warned.
 
 After registration, your script can simply listen for signals with
-[[Irssi::signal_add|Irssi#signal_add_$sig_name,_$func]], or generate them for
-others to handle with [[Irssi::signal_emit|Irssi#signal_emit_$sig_name,_@params]]
+[[Irssi::signal_add|Irssi#wiki-signal_add_$sig_name,_$func]], or generate them for
+others to handle with [[Irssi::signal_emit|Irssi#wiki-signal_emit_$sig_name,_@params]]
 
 For example:
 
@@ -922,7 +922,7 @@ A much better alternative is to use Irssi's inbuilt settings mechanism to allow
 users to set these parameters from within Irssi, as well as to C</SAVE> their
 settings for subsequent invocations.
 
-See [[Irssi#Settings]] for the full details of what setting data-types are
+See [[Irssi#wiki-Settings]] for the full details of what setting data-types are
 available.
 
 =head4 Detecting Changes in Settings
@@ -970,7 +970,7 @@ optionally prepended with a C<+> or C<->, and C<size> - a type representing a
 number of bytes, typically in the form of a number followed by a suffix
 such as "g[bytes]" or "k[bytes]".
 
-See [[Irssi#settings]] for more comprehensive information.
+See [[Irssi#wiki-Settings]] for more comprehensive information.
 
 =head3 Use Subcommands to Group Script Functionality
 
@@ -1107,7 +1107,7 @@ C</HELP STATUSBAR> for details.
 
 =head3 Creating a new Expando
 
-See also [[Irssi#Expandos]] and [[Formats#EXPANDOS_(SPECIAL_VARIABLES)]]
+See also [[Irssi/Expandos|Irssi#wiki-Expandos]] and [[Formats/EXPANDOS|Formats#wiki-EXPANDOS_(SPECIAL_VARIABLES)]]
 
 The following example demonstrates how to create a new expando (in this case, named
 C<$wins>), which expands to the current number of windows open.
