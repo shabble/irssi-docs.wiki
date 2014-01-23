@@ -25,3 +25,12 @@
       * [[Irssi::UI::Window|UI::Window]]
    * [[Irssi::Window|Window]]
    * [[Irssi::Windowitem|Windowitem]]
+
+=head2 Class Hierarchy
+
+       Windowitem
+        ^      ^
+    Channel    Query         Server          Nick
+       ^          ^            ^               ^
+ Irc::Channel  Irc::Query  Irc::Server     Irc::Nick
+
