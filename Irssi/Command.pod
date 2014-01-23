@@ -4,16 +4,20 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Command#wiki-ATTRIBUTES]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+
+
+=back
+
+=for html </small>
 
 
 X<end header>
