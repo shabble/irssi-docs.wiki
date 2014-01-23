@@ -5,7 +5,7 @@ to be customised by themes and scripts. This is achieved by a combination of
 expandable markup templates, and special escape codes to generate colour and
 other formatting features.
 
-* [[Internals|internals#Formats,_Abstracts_and_Themes]] documents the underlying
+* [[Internals|internals#wiki-Formats,_Abstracts_and_Themes]] documents the underlying
 mechanism for how these features are implemented, but this page in intended to
 give an overview for people looking to write or customise their theme files.
 
@@ -31,7 +31,7 @@ translate into other languages.
 
 Templates are the main workhorse of Irssi the display customisations.
 In use, they take the form `{template_name arg1 arg2 ...}`, or are used
-in the `[[printformat $msg_level, $format, @params|Irssi#Printing]]`
+in the `[[printformat $msg_level, $format, @params|Irssi#wiki-Printing]]`
 
 In construction, they are typically written as
 
@@ -69,11 +69,11 @@ Replaces are a special case of "not-quite-templates", but rather global mappings
 which are applied to rendered templates once everything else is complete.
 
 By default, their only function is to darken the `[]` brace characters, as
-shown by the line in [[Format List#Replacements|complete_themes#Replacements]].
+shown by the line in [[Format List#Replacements|complete_themes#wiki-Replacements]].
 
 Replaces are generally applied, but there are some special cases, such as being
 evaluated using the
-[[format_expand()|theme#format_expand_$theme,_$format,_$flags]] using
+[[format_expand()|theme#wiki-format_expand_$theme,_$format,_$flags]] using
 the `EXPAND_FLAG_IGNORE_REPLACES` flag, they are not.
 
 `format_expand()` also has a few other interesting flags.
@@ -103,7 +103,7 @@ significant role in the rendering of window items, such as status bars.
 
 
 Abstracts are difficult to work with in a running Irssi instance.  The functions
-that operate on them like [[get_format()|theme#get_format_$theme_$module_$tag]] explicitly
+that operate on them like [[get_format()|theme#wiki-get_format_$theme_$module_$tag]] explicitly
 prevent scripts from *TODO: use things outside package*.
 
 ## Formats
@@ -127,7 +127,7 @@ Those identifiers are (assuming core modules are loaded:)
 * `fe-common/irc`
 * `fe-common/perl`
 
-[[Internals/Formats|internals#Formats,_Abstracts_and_Themes]] has a more
+[[Internals/Formats|internals#wiki-Formats,_Abstracts_and_Themes]] has a more
 in-depth desccription of these modules, and how the formats are used internally
 with irssi.
 
