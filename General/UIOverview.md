@@ -127,7 +127,7 @@ Those identifiers are (assuming core modules are loaded:)
 * `fe-common/irc`
 * `fe-common/perl`
 
-[[Internals/Formats|internals#wiki-Formats,_Abstracts_and_Themes]] has a more
+[[Internals/Formats|internals#wiki-Formats,_Abstracts,_and_Themes]] has a more
 in-depth desccription of these modules, and how the formats are used internally
 with irssi.
 
