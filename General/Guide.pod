@@ -184,7 +184,7 @@ before the actual command.
 
 The names Irssi gives to your scripts are based on the filename in which the
 script resides. Because the name is also used as the
-[[http://perldoc.perl.org/functions/package.html|Perl C<package>]], it is
+L<Perl package|http://perldoc.perl.org/functions/package.html>, it is
 slightly mangled from the filename.
 
 There are three identifiers associated with a script:
@@ -345,7 +345,7 @@ The C<use vars qw($VERSION %IRSSI)> defines two global variables, which are then
 set below to the appropriate values. As described in the comment above, the
 C<our $VERSION = '0.1';> form is preferred.
 
-C<use Irssi> tells the script to make the various L<Irssi> support functions
+C<use Irssi> tells the script to make the various [[Irssi]] support functions
 available.  Additional parameters passed here as a list with C<qw/.../> or
 C<('...', '...', ...)> can be used to import functions into the current script
 namespace.
@@ -377,19 +377,22 @@ you should check for connection type like this:
 
 ```perl
 
-sub server_connected {
+ sub server_connected {
     my $server = shift;
     if ($server->{chat_type} eq "IRC") {
          $server->send_raw_now("This is IRC specific");
     }
-}
-Irssi::signal_add_first('server connected', \\&server_connected);
-```
-
-Otherwise you may get messages like (as described in the [[irssi-xmpp FAQ|http://cybione.org/cgi-bin/cvsweb/~checkout~/irssi-xmpp/docs/FAQ?cvsroot=irssi-xmpp&only_with_tag=REL051]]):
+ }
+ Irssi::signal_add_first('server connected', \&server_connected);
 
 ```
-Can't locate object method "xxx" via package "Irssi::Xmpp::Server"
+
+Otherwise you may get messages like (as described in the [[irssi-xmpp FAQ|http://cybione.org/git/irssi-xmpp.git/plain/docs/FAQ]]):
+
+```
+
+ Can't locate object method "xxx" via package "Irssi::Xmpp::Server"
+
 ```
 
 =head2 COMMONLY SCRIPTED TASKS
@@ -402,9 +405,10 @@ remove sensitive information, or just clean up your spelling. This is quite a
 simple task, as the following example shows:
 
 ```perl
-Irssi::signal_add_first 'send text', 'my_handler';
 
-sub my_handler {
+ Irssi::signal_add_first 'send text', 'my_handler';
+
+ sub my_handler {
     my ($text, $server, $win_item) = @_;
     if ($text =~ m/My Secret Password/) {
         Irssi::signal_stop(); # prevent it from being sent at all
@@ -421,7 +425,7 @@ sub my_handler {
        # continue as before
        Irssi::signal_continue($text, $server, $win_item);
     }
-}
+ }
 
 ```
 
@@ -431,14 +435,15 @@ You might want to create a very simple "bot" type script, which responds to
 certain strings said to it.
 
 ```perl
-Irssi::signal_add 'message public', 'sig_message_public';
 
-sub sig_message_public {
+ Irssi::signal_add 'message public', 'sig_message_public';
+
+ sub sig_message_public {
      my ($server, $msg, $nick, $nick_addr, $target) = @_;
      if ($target =~ m/#(?:chanA|chanB)/) { # only operate in these channels
           $server->command("msg $target $nick: Hi There") if ($msg =~ m/hello/i);
      }
-}
+ }
 
 ```
 
@@ -462,13 +467,15 @@ B<TODO>
 =head4 Inserting Lines
 
 ```perl
-my $win = Irssi::active_win();
-my $win_viewbuffer = $win->view()->{buffer};
 
-# The very first line in the buffer.
-my $line = $win_viewbuffer->{first_line};
+ my $win = Irssi::active_win();
+ my $win_viewbuffer = $win->view()->{buffer};
 
-$win->print_after($line, Irssi::MSGLEVEL_CLIENTCRAP, "I love horses");
+ # The very first line in the buffer.
+ my $line = $win_viewbuffer->{first_line};
+
+ $win->print_after($line, Irssi::MSGLEVEL_CLIENTCRAP, "I love horses");
+
 ```
 
 =head4 Removing Lines
@@ -496,17 +503,17 @@ command:
 
 ```perl
 
-# mangled from cmpusers.pl (unpublished, afaik) by Bazerka <bazerka@quakenet.org>.
-# He is not to blame for any problems, contact <shabble+irssi@metavore.org> instead.
+ # mangled from cmpusers.pl (unpublished, afaik) by Bazerka <bazerka@quakenet.org>.
+ # He is not to blame for any problems, contact <shabble+irssi@metavore.org> instead.
 
-use strict;
-use warnings;
+ use strict;
+ use warnings;
 
-use Irssi;
+ use Irssi;
 
-my $running = 0; # flag to prevent overlapping requests.
+ my $running = 0; # flag to prevent overlapping requests.
 
-sub redir_init {
+ sub redir_init {
     # set up event to handler mappings
     Irssi::signal_add
         ({
@@ -516,9 +523,9 @@ sub redir_init {
           'redir test_redir_whois_nosuchnick' => 'event_whois_nosuchnick',
           'redir test_redir_whois_timeout'    => 'event_whois_timeout',
          });
-}
+ }
 
-sub request_whois {
+ sub request_whois {
     my ($server, $nick) = @_;
 
     $server->redirect_event
@@ -538,44 +545,44 @@ sub request_whois {
     # send the actual command directly to the server, rather than
     # with $server->command()
     $server->send_raw("WHOIS $nick");
-}
+ }
 
-sub event_whois_user {
+ sub event_whois_user {
     my ($server, $data) = @_;
     my ($nick, $user, $host) = ( split / +/, $data, 6 )[ 1, 2, 3 ];
     Irssi::print("test_redir whois_user: $nick!$user\@$host", MSGLEVEL_CLIENTCRAP);
-}
+ }
 
-sub event_whois_channels {
+ sub event_whois_channels {
     my ($server, $data) = @_;
     my ($nick, $channels) = ( split / +/, $data, 3 )[ 1, 2 ];
     Irssi::print("test_redir whois_channels: $nick, $channels", MSGLEVEL_CLIENTCRAP);
-}
+ }
 
-sub event_whois_end {
+ sub event_whois_end {
     my ($server, $data) = @_;
     my ($nick) = ( split / +/, $data, 3 )[1];
     Irssi::print("test_redir whois_end: $nick", MSGLEVEL_CLIENTCRAP);
 
     return unless $running; # catch 318 -> 401 (nosuchnick followed by endofwhois)
     $running = 0;
-}
+ }
 
-sub event_whois_nosuchnick {
+ sub event_whois_nosuchnick {
     my ($server, $data) = @_;
     my $nick = ( split / +/, $data, 4)[1];
     Irssi::active_win->print("test_redir error: no such nick $nick - aborting.",
                              MSGLEVEL_CLIENTCRAP);
     $running = 0;
-}
+ }
 
-sub event_whois_timeout {
+ sub event_whois_timeout {
     my ($server, $data) = @_;
     Irssi::print("test_redir whois_timeout", MSGLEVEL_CLIENTCRAP);
     $running = 0;
-}
+ }
 
-sub cmd_test_redir {
+ sub cmd_test_redir {
     my ($args, $server, $witem) = @_;
     $args = lc $args;
     my @nicks = split /\s+/, $args;
@@ -588,10 +595,10 @@ sub cmd_test_redir {
     }
     $running = 1;
     request_whois($server, $nicks[0]);
-}
+ }
 
-redir_init();
-Irssi::command_bind("test_redir", \\&cmd_test_redir);
+ redir_init();
+ Irssi::command_bind("test_redir", \&cmd_test_redir);
 
 ```
 
@@ -618,23 +625,23 @@ across clients may prove tricky.
 
 ```perl
 
-use strict;
-use warnings;
+ use strict;
+ use warnings;
 
-use Irssi;
+ use Irssi;
 
-my $buffer = '';
+ my $buffer = '';
 
-Irssi::command_bind 'showbuf', \\&cmd_showbuf;
+ Irssi::command_bind 'showbuf', \&cmd_showbuf;
 
-sub do_capture {
+ sub do_capture {
     my $cmd = shift;
     Irssi::signal_add_first 'print text', 'sig_print_text';
     Irssi::command $cmd;
     Irssi::signal_remove 'print text', 'sig_print_text';
-}
+ }
 
-sub cmd_showbuf {
+ sub cmd_showbuf {
     my ($args, $server, $win_item) = @_;
     my $win = $win_item ? $win_item->window : Irssi::active_win;
 
@@ -643,14 +650,15 @@ sub cmd_showbuf {
 
     $win->print("buffer is: $buffer");
     $buffer = '';
-}
-
-sub sig_print_text {
+ }
+ 
+ sub sig_print_text {
     my ($text_dest, $str, $stripped_str) = @_;
 
     $buffer .= $stripped_str;
     Irssi::signal_stop;
-}
+ }
+
 ```
 
 I<This snippet was condensed from F<[[grep.pl|http://scripts.irssi.org/scripts/grep.pl]]> by Timo I<'cras'> Sirainen and Wouter Coekaerts>.
@@ -676,8 +684,10 @@ Once the original formats have been preserved, the next step is to alter the
 format to something easier to process.
 
 ```perl
+
   my $parse_line_format = "channel:\$0\tnet:\$1\tpass:\$2\tsettings:\$3";
   Irssi::command("^FORMAT chansetup_line $parse_line_format");
+
 ```
 
 This sets the C<chansetup_line> format to a sequence of C<key:value> pairs,
@@ -686,7 +696,7 @@ or by something like:
 
 ```perl
 
-sub sig_print_text {
+ sub sig_print_text {
     my ($text_dest, $str, $stripped_str) = @_;
 
     if ($text =~ m/channel:([^\t]+)\tnet:([^\t]+)\tpass:([^\t]*)\tsettings:(.*)$/) {
@@ -694,7 +704,7 @@ sub sig_print_text {
     }
 
     Irssi::signal_stop;
-}
+ }
 
 ```
 
@@ -734,18 +744,22 @@ For example:
 
 F<script_a.pl>
 ```perl
-...
-Irssi::signal_register({'my signal' => [qw/string/]});
-Irssi::signal_add('my signal',
+
+ ...
+ Irssi::signal_register({'my signal' => [qw/string/]});
+ Irssi::signal_add('my signal',
                   sub { my $arg = shift; print "I got my signal with $arg" });
-...
+ ...
+
 ```
 F<script_b.pl>
 
 ```perl
-...
-Irssi::signal_emit('my signal', 'hello from script B!');
-...
+
+ ...
+ Irssi::signal_emit('my signal', 'hello from script B!');
+ ...
+
 ```
 
 B<Note: The signal can only be generated after F<script_a> has loaded, so the
@@ -756,9 +770,11 @@ signal is registered>
 =head4 Checking if a script is loaded
 
 ```perl
-sub script_is_loaded {
+
+ sub script_is_loaded {
     return exists($Irssi::Script::{shift(@_) . '::'});
-}
+ }
+
 ```
 
 =head4 Calling Functions in Other Scripts
@@ -772,7 +788,7 @@ C<func> function, the following code can be used to call it.
 
 ```perl
 
-sub call_other_script {
+ sub call_other_script {
     my ($script_package, $function_name, @args) = @_;
     $script_package->can($function_name)->(@args);
 
@@ -796,12 +812,12 @@ from the L<Symbol> package.
 
 ```perl
 
-use Symbol qw/qualify_to_ref/;
+ use Symbol qw/qualify_to_ref/;
 
-my $script_package = "Irssi::Script::NAME";
-my $function_name = "func";
-my @args = ('a' .. 'z');
-*{qualify_to_ref($function_name, $script_package)}{CODE}->(@args);
+ my $script_package = "Irssi::Script::NAME";
+ my $function_name = "func";
+ my @args = ('a' .. 'z');
+ *{qualify_to_ref($function_name, $script_package)}{CODE}->(@args);
 
 ```
 
@@ -813,15 +829,16 @@ fail (for example, the target script being unloaded at exactly the same time the
 call is made.  For that reason, it would be sensible to guard each call like:
 
 ```perl
-my $result =
-eval {
-    call_other_script($pkg, $func, @args);
-};
 
-if ($@) {
+ my $result =
+ eval {
+    call_other_script($pkg, $func, @args);
+ };
+
+ if ($@) {
     # some error has occurred, and $result will be unreliable.
     ...
-}
+ }
 
 ```
 
@@ -836,12 +853,12 @@ check object fields.
 
 Dump perl object (e.g. C</dump Irssi::active_win>):
 
-    /alias DUMP script exec use Data::Dumper\; print Data::Dumper->new([\\$0-])->Dump
+    /alias DUMP script exec use Data::Dumper\; print Data::Dumper->new([\$0-])->Dump
 
 A slight variation on the theme, is:
 
     /alias DUMP script exec use Data::Dumper\; use Irssi (@Irssi::EXPORT_OK)\;
-    print Data::Dumper->new([\\$0-])->Dump
+    print Data::Dumper->new([\$0-])->Dump
 
 This allows you to refer to functions in the Irssi namespace without having to
 prepend C<Irssi::> each time.
@@ -859,6 +876,7 @@ of their file.  Whilst better than no documentation at all, a preferable approac
 is to allow that help to be accessed from within Irssi itself, using the C</HELP>
 command.
 ```perl
+
     my $help = "this is help for b";
 
     Irssi::command_bind('help', sub {
@@ -868,6 +886,7 @@ command.
             }
       }
     );
+
 ```
 This example demonstrates overriding the C</HELP> command, and if the argument
 matches our command, print some custom help and prevent the internal Irssi help
@@ -887,6 +906,7 @@ In order to create your own completions, you must intercept the C<complete
 word> signal and return a list of completion candidates.
 
 ```perl
+
     sub do_complete {
         my ($strings, $window, $word, $linestart, $want_space) = @_;
 
@@ -903,7 +923,8 @@ word> signal and return a list of completion candidates.
         Irssi::signal_stop;
     }
 
-    Irssi::signal_add_first('complete word',  \\&do_complete);
+    Irssi::signal_add_first('complete word',  \&do_complete);
+
 ```
 
 I<This snippet taken from
@@ -928,11 +949,12 @@ available.
 =head4 Detecting Changes in Settings
 
 ```perl
+
   my $str_cache;
 
   Irssi::settings_add_str("myscript", "my_str_var", "some default");
 
-  Irssi::signal_add('setup changed', \\&reload_settings);
+  Irssi::signal_add('setup changed', \&reload_settings);
 
   sub reload_settings {
       $str_cache = Irssi::settings_get_str('my_str_var');
@@ -946,6 +968,7 @@ available.
       Irssi::settings_set_str('my_str_var', $something);
       Irssi::signal_emit('setup changed');
   }
+
 ```
 
 In the example above, a string setting is first registered, and given a
@@ -987,9 +1010,9 @@ The following example demonstrates how to use subcommands from within a script:
 ```perl
 
     my $BASE_CMD = 'foo';
-    Irssi::command_bind("$BASE_CMD bar", \\&subcmd_bar);
-    Irssi::command_bind($BASE_CMD, \\&subcmd_handler);
-    Irssi::signal_add_first("default command $BASE_CMD", \\&subcmd_unknown);
+    Irssi::command_bind("$BASE_CMD bar", \&subcmd_bar);
+    Irssi::command_bind($BASE_CMD, \&subcmd_handler);
+    Irssi::signal_add_first("default command $BASE_CMD", \&subcmd_unknown);
 
     sub subcmd_unknown {
 	    # gets triggered if called with unknown subcommand
@@ -1025,20 +1048,22 @@ The C<$module> parameter corresponds to the module the format is stored in.
 A full listing of module names and their formats is [[here|complete_themes]].
 
 ```perl
-sub actually_printformat {
+
+ sub actually_printformat {
     my ($win, $level, $module, $format, @args) = @_;
     {
         # deeeeeeep black magic.
         local *CORE::GLOBAL::caller = sub { $module };
         $win->printformat($level, $format, @args);
     }
-}
+ }
 
-...
+ ...
 
-my $window = Irssi::active_win;
-actually_printformat($window, Irssi::MSGLEVEL_CRAP, 'fe-common/core',
+ my $window = Irssi::active_win;
+ actually_printformat($window, Irssi::MSGLEVEL_CRAP, 'fe-common/core',
                      'window_name_not_unique'); # takes no args.
+
 ```
 
 
@@ -1083,18 +1108,19 @@ The following example shows a drawing function, and the register function
 which links it to the name of the item, in this case, C<foo_sb>.
 
 ```perl
-use Irssi;
-use Irssi::TextUI;              # for sbar_items_redraw
 
-sub foo_sb_draw_handler {
+ use Irssi;
+ use Irssi::TextUI;              # for sbar_items_redraw
+
+ sub foo_sb_draw_handler {
     my ($sb_item, $get_size_only) = @_;
     my $sb = '%gmoo%n';
 
     # all draw functions should end with a call to default_handler().
     $sb_item->default_handler($get_size_only, "{sb $sb}", '', 0);
-}
+ }
 
-Irssi::statusbar_item_register ('foo_bar', 0, 'foo_sb_draw_handler');
+ Irssi::statusbar_item_register ('foo_bar', 0, 'foo_sb_draw_handler');
 
 ```
 
@@ -1114,11 +1140,11 @@ C<$wins>), which expands to the current number of windows open.
 
 ```perl
 
-Irssi::expando_create 'wins' => sub {
+ Irssi::expando_create 'wins' => sub {
     my ($server, $witem) = @_;
     my @wins = Irssi::windows;
     scalar @wins
-}, {};
+ }, {};
 
 
 ```
