@@ -5,7 +5,7 @@ to be customised by themes and scripts. This is achieved by a combination of
 expandable markup templates, and special escape codes to generate colour and
 other formatting features.
 
-* [[Internals|internals#wiki-Formats,_Abstracts_and_Themes]] documents the underlying
+* [[Internals|internals#wiki-Formats,_Abstracts,_and_Themes]] documents the underlying
 mechanism for how these features are implemented, but this page in intended to
 give an overview for people looking to write or customise their theme files.
 
