@@ -4,47 +4,111 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | </small>
 
- <small>[[home]] | </small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[Code Organisation|Internals#wiki-Code_Organisation]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Design Hierarchy|Internals#wiki-Design_Hierarchy]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Filesystem Layout|Internals#wiki-Filesystem_Layout]]<br />
-&nbsp;&nbsp;&nbsp;[[Mainloop|Internals#wiki-Mainloop]]<br />
-&nbsp;&nbsp;&nbsp;[[Signals, And Their Handling|Internals#wiki-Signals,_And_Their_Handling]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[A Simplified Description|Internals#wiki-A_Simplified_Description]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[The Gory Details|Internals#wiki-The_Gory_Details]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Adding Signals|Internals#wiki-Adding_Signals]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notes|Internals#wiki-notes]]<br />
-&nbsp;&nbsp;&nbsp;[[Curses and Terminals|Internals#wiki-Curses_and_Terminals]]<br />
-&nbsp;&nbsp;&nbsp;[[Input Processing (keybindings, etc)|Internals#wiki-Input_Processing_(keybindings,_etc)]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Reading Keystrokes|Internals#wiki-Reading_Keystrokes]]<br />
-&nbsp;&nbsp;&nbsp;[[INPUT HANDLING|Internals#wiki-INPUT_HANDLING]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-readline.c|Internals#wiki-gui-readline.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.h|Internals#wiki-keyboard.h]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.c|Internals#wiki-keyboard.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Handling Key-Bindings.|Internals#wiki-Handling_Key-Bindings.]]<br />
-&nbsp;&nbsp;&nbsp;[[History (inc. window level history)|Internals#wiki-History_(inc._window_level_history)]]<br />
-&nbsp;&nbsp;&nbsp;[[Window Management|Internals#wiki-Window_Management]]<br />
-&nbsp;&nbsp;&nbsp;[[Formats, Abstracts, and Themes|Internals#wiki-Formats,_Abstracts,_and_Themes]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Colors:|Internals#wiki-Colors:]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Formats.c|Internals#wiki-Formats.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-printtext.c|Internals#wiki-gui-printtext.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Perl Scripting Support|Internals#wiki-Perl_Scripting_Support]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Message Levels|Internals#wiki-Message_Levels]]<br />
-&nbsp;&nbsp;&nbsp;[[fe-text|Internals#wiki-fe-text]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term-curses.c|Internals#wiki-term-curses.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term.h|Internals#wiki-term.h]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[term-terminfo.c|Internals#wiki-term-terminfo.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[terminfo-core.c|Internals#wiki-terminfo-core.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[terminfo-core.h|Internals#wiki-terminfo-core.h]]<br />
-&nbsp;&nbsp;&nbsp;[[Hacking on the Perl API|Internals#wiki-Hacking_on_the_Perl_API]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<Code Organisation|/Code Organisation>
+
+=over
+
+=item *       L<Design Hierarchy|/Design Hierarchy>
+
+=item *       L<Filesystem Layout|/Filesystem Layout>
+
+=back
+
+=item *    L<Mainloop|/Mainloop>
+
+=item *    L<Signals, And Their Handling|/Signals, And Their Handling>
+
+=over
+
+=item *       L<A Simplified Description|/A Simplified Description>
+
+=item *       L<The Gory Details|/The Gory Details>
+
+=item *       L<Adding Signals|/Adding Signals>
+
+=item *       L<notes|/notes>
+
+=back
+
+=item *    L<Curses and Terminals|/Curses and Terminals>
+
+=item *    L<Input Processing (keybindings, etc)|/Input Processing (keybindings, etc)>
+
+=over
+
+=item *       L<Reading Keystrokes|/Reading Keystrokes>
+
+=back
+
+=item *    L<INPUT HANDLING|/INPUT HANDLING>
+
+=over
+
+=item *       L<gui-readline.c|/gui-readline.c>
+
+=item *       L<keyboard.h|/keyboard.h>
+
+=item *       L<keyboard.c|/keyboard.c>
+
+=item *       L<Handling Key-Bindings.|/Handling Key-Bindings.>
+
+=back
+
+=item *    L<History (inc. window level history)|/History (inc. window level history)>
+
+=item *    L<Window Management|/Window Management>
+
+=item *    L<Formats, Abstracts, and Themes|/Formats, Abstracts, and Themes>
+
+=over
+
+=item *       L<Colors:|/Colors:>
+
+=item *       L<Formats.c|/Formats.c>
+
+=item *       L<gui-printtext.c|/gui-printtext.c>
+
+=back
+
+=item *    L<Perl Scripting Support|/Perl Scripting Support>
+
+=over
+
+=item *       L<Message Levels|/Message Levels>
+
+=back
+
+=item *    L<fe-text|/fe-text>
+
+=over
+
+=item *       L<term-curses.c|/term-curses.c>
+
+=item *       L<term.h|/term.h>
+
+=item *       L<term-terminfo.c|/term-terminfo.c>
+
+=item *       L<terminfo-core.c|/terminfo-core.c>
+
+=item *       L<terminfo-core.h|/terminfo-core.h>
+
+=back
+
+=item *    L<Hacking on the Perl API|/Hacking on the Perl API>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
@@ -82,7 +146,7 @@ X<end header>
      like DCC and flood protect)
 
 
-=for html See [[http://irssi.org/documentation/design]] <img src="img/external_link.png"> for additional details
+See L<http://irssi.org/documentation/design> [[img/external_link.png]] for additional details
 
 =head3 Filesystem Layout
 
@@ -111,7 +175,7 @@ X<end header>
 
 =end text
 
-=for html <img src="img/module-hierarchy.png" title="module hierarchy" />
+[[img/module-hierarchy.png]]
 
 Irssi is designed to be somewhat modular, so that different frontends can be
 attached to the IRC client bits for people who like shiney windows, and suchlike.
@@ -229,17 +293,19 @@ C<[[modules.c:module_get_uniq_id_str()|https://github.com/shabble/irssi/blob/lin
 The following structures are the primary signal data-structures.
 
 ```c
-typedef struct {
-    int id; /* signal id */
-    int refcount;
 
-    int emitting;      /* signal is being emitted */
-    int stop_emit;     /* this signal was stopped */
-    int continue_emit; /* this signal emit was continued elsewhere */
-    int remove_count;  /* number of invalid hooks in signal */
+ typedef struct {
+     int id; /* signal id */
+     int refcount;
+  
+     int emitting;      /* signal is being emitted */
+     int stop_emit;     /* this signal was stopped */
+     int continue_emit; /* this signal emit was continued elsewhere */
+     int remove_count;  /* number of invalid hooks in signal */
+  
+     SignalHook *hooks; /* head of linked-list, see above */
+ } Signal;
 
-    SignalHook *hooks; /* head of linked-list, see above */
-} Signal;
 ```
 
 The C<SignalHook>s are the structures containing the actual callback functions.
@@ -247,13 +313,14 @@ They are stored in the C<*hooks> member of the C<Signal> struct as a linked
 list, and are iterated over and their callback functions executed.
 
 ```c
-typedef struct _SignalHook {
-    struct _SignalHook *next; /* linked-list sibling */
-    int priority;             /* typically -100 (HIGH) -- 100 (LOW) */
-    const char *module;       /* where it came from */
-    SIGNAL_FUNC func;         /* callback function pointer */
-    void *user_data;          /* unused? */
-} SignalHook;
+
+ typedef struct _SignalHook {
+     struct _SignalHook *next; /* linked-list sibling */
+     int priority;             /* typically -100 (HIGH) -- 100 (LOW) */
+     const char *module;       /* where it came from */
+     SIGNAL_FUNC func;         /* callback function pointer */
+     void *user_data;          /* unused? */
+ } SignalHook;
 
 ```
 
@@ -1140,9 +1207,33 @@ regen all the makefiles, but it's hard to be sure.
 
 See an example at [[https://github.com/shabble/irssi-scripts/blob/patches/patches/binding-api.patch]]
 
+=head2 Playing with GDB.
+
+Watching signals go by.  Need to find a way to dump the stack/read out the varargs
+parameters to signals though.
+
+
+    gdb `which irssi` `pgrep irssi`>
+
+    break signal_emit
+    condition 1 !(int)strncmp(signal, "Some Signal", N)
+
+gives
+
+
+=head2 DCC
+
+DCCs signals are distinguished by the type of request object they carry.
+In scripting, C<"dcc request"> applies to all connection setup requests, but
+C<sub handle_req { return unless $_[0]->{type} eq 'GET' ... }> will deal with it.
+
+This needs to be better documented in the individual DCC pages. (Which also need all their links fixed)
+
+
 =head1 FILES
 
 Full listing of all source files. (Minus some spurious makefiles and other cruft.)
+
     .
     |-- common.h
     |-- core
@@ -1527,24 +1618,3 @@ Full listing of all source files. (Minus some spurious makefiles and other cruft
             `-- typemap
 
 
-=head2 Playing with GDB.
-
-Watching signals go by.  Need to find a way to dump the stack/read out the varargs
-parameters to signals though.
-
-
-    gdb `which irssi` `pgrep irssi`>
-
-    break signal_emit
-    condition 1 !(int)strncmp(signal, "Some Signal", N)
-
-gives
-
-
-=head2 DCC
-
-DCCs signals are distinguished by the type of request object they carry.
-In scripting, C<"dcc request"> applies to all connection setup requests, but
-C<sub handle_req { return unless $_[0]->{type} eq 'GET' ... }> will deal with it.
-
-This needs to be better documented in the individual DCC pages. (Which also need all their links fixed)
