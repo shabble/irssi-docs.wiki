@@ -4,17 +4,19 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
+=for html <hr /><small>
 
-<hr />
+=over
 
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ban#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Ban#wiki-METHODS]]<br />
+=item * L<ATTRIBUTES|/ATTRIBUTES>
 
+=item * L<METHODS|/METHODS>
 
-=end html
+=back
+
+=for html </small>
 
 
 X<end header>
