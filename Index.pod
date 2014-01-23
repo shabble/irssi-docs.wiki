@@ -1,0 +1,1330 @@
+=head1 Irssi Documentation Index
+
+
+=for html <h2>[[Ban|Ban]]</h2>
+
+=begin text
+
+=h2 [[Irc::Ban|Ban]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Ban#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Ban#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Channel|Channel]]</h2>
+
+=begin text
+
+=h2 [[Channel|Channel]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Channel#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Channel#wiki-METHODS]]
+
+=over 4
+
+=item *    [[destroy|Channel#wiki-destroy]]
+
+=item *    [[bans|Channel#wiki-bans]]
+
+=item *    [[ban_get_mask $nick, $ban_type|Channel#wiki-ban_get_mask_$nick,_$ban_type]]
+
+=item *    [[banlist_add $ban, $nick, $time|Channel#wiki-banlist_add_$ban,_$nick,_$time]]
+
+=item *    [[banlist_remove $ban|Channel#wiki-banlist_remove_$ban]]
+
+=item *    [[nick_insert $nick, $op, $voice, $send_massjoin|Channel#wiki-nick_insert_$nick,_$op,_$voice,_$send_massjoin]]
+
+=item *    [[nick_remove $nick|Channel#wiki-nick_remove_$nick]]
+
+=item *    [[nick_find $nick|Channel#wiki-nick_find_$nick]]
+
+=item *    [[nick_find_mask $mask|Channel#wiki-nick_find_mask_$mask]]
+
+=item *    [[nicks|Channel#wiki-nicks]]
+
+=back
+
+=back
+
+=for html <h2>[[Irc::Channel|Irc::Channel]]</h2>
+
+=begin text
+
+=h2 [[Irc::Channel|Irc::Channel]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Irc::Channel#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Irc::Channel#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Chatnet|Chatnet]]</h2>
+
+=begin text
+
+=h2 [[Chatnet|Chatnet]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Chatnet#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Chatnet#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Irc::Client|Client]] (Proxy)</h2>
+
+=begin text
+
+=h2 [[Irc::Client|Client]] (Proxy)
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Client#wiki-ATTRIBUTES]]
+
+=back
+
+=for html <h2>[[Command|Command]]</h2>
+
+=begin text
+
+=h2 [[Command|Command]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Command#wiki-ATTRIBUTES]]
+
+=back
+
+=for html <h2>[[Irc::Dcc|Dcc]]</h2>
+
+=begin text
+
+=h2 [[Irc::Dcc|Dcc]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Dcc#wiki-ATTRIBUTES]]
+
+=over
+
+=item *    [[Dcc|Dcc#wiki-Dcc-]]
+
+=item *    [[Dcc::Chat-|Dcc#wiki-Dcc-Chat-]]
+
+=item *    [[Dcc::Get-|Dcc#wiki-Dcc-Get-]]
+
+=item *    [[Dcc::Send-|Dcc#wiki-Dcc-Send-]]
+
+=back
+
+=item *    [[METHODS|Dcc#wiki-METHODS]]
+
+=over
+
+=item *    [[destroy|Dcc#wiki-destroy]]
+
+=item *    [[chat_send $data|Dcc#wiki-chat_send_$data]]
+
+=item *    [[ctcp_message $target, $notice, $msg|Dcc#wiki-ctcp_message_$target,_$notice,_$msg]]
+
+=item *    [[close|Dcc#wiki-close]]
+
+=item *    [[init_rec|Dcc#wiki-init_rec]]
+
+=item *    [[reject|Dcc#wiki-reject]]
+
+=back
+
+=back
+
+=for html <h2>[[Formats|Formats]]</h2>
+
+=begin text
+
+=h2 [[Formats|Formats]]
+
+=end text
+
+=over 4
+
+=item *    [[COLOURS|Formats#wiki-COLOURS]]
+
+=over
+
+=item *       [[Local Colours|Formats#wiki-Local_Colours]]
+
+=item *       [[Colourising Text in IRC Messages|Formats#wiki-Colourising_Text_in_IRC_Messages]]
+
+=back
+
+=item *    [[VARIABLE SYNTAX|Formats#wiki-VARIABLE_SYNTAX]]
+
+=over
+
+=item *       [[Some Examples:|Formats#wiki-Some_Examples]]
+
+=back
+
+=item *    [[ALIAS AND FORMAT TEMPLATE ARGUMENTS|Formats#wiki-ALIAS_AND_FORMAT_TEMPLATE_ARGUMENTS]]
+
+=item *    [[EXPANDOS (SPECIAL VARIABLES)|Formats#wiki-EXPANDOS_(SPECIAL_VARIABLES)]]
+
+=back
+
+=for html <h2>[[Guide|Guide]]</h2>
+
+=begin text
+
+=h2 [[Guide|Guide]]
+
+=end text
+
+=over 4
+
+=item *    [[DESCRIPTION|Guide#wiki-DESCRIPTION]]
+
+=item *    [[LOADING AND UNLOADING SCRIPTS|Guide#wiki-LOADING_AND_UNLOADING_SCRIPTS]]
+
+=over
+
+=item *       [[File Locations|Guide#wiki-File_Locations]]
+
+=over
+
+=item *          [[Autorunning Scripts|Guide#wiki-Autorunning_Scripts]]
+
+=back
+
+=item *       [[Testing|Guide#wiki-Testing]]
+
+=item *       [[Loading|Guide#wiki-Loading]]
+
+=item *       [[Unloading|Guide#wiki-Unloading]]
+
+=back
+
+=item *    [[ANATOMY OF A SCRIPT|Guide#wiki-ANATOMY_OF_A_SCRIPT]]
+
+=over
+
+=item *       [[Preamble|Guide#wiki-Preamble]]
+
+=over
+
+=item *          [[Accessing Script Metadata From Outside Irssi|Guide#wiki-Accessing_Script_Metadata_From_Outside_Irssi]]
+
+=back
+
+=item *    [[COMMONLY SCRIPTED TASKS|Guide#wiki-COMMONLY_SCRIPTED_TASKS]]
+
+=over
+
+=item *       [[Modifying an input line before sending|Guide#wiki-Modifying_an_input_line_before_sending]]
+
+=item *       [[Responding to a public message|Guide#wiki-Responding_to_a_public_message]]
+
+=item *       [[Responding to a private message|Guide#wiki-Responding_to_a_private_message]]
+
+=back
+
+=item *    [[USEFUL THINGS|Guide#wiki-USEFUL_THINGS]]
+
+=over
+
+=item *       [[Fun With Window(item) Contents|Guide#wiki-Fun_With_Window(item)_Contents]]
+
+=over
+
+=item *          [[Inserting Lines|Guide#wiki-Inserting_Lines]]
+
+=item *          [[Removing Lines|Guide#wiki-Removing_Lines]]
+
+=back
+
+=item *       [[Dealing with Blocking IO|Guide#wiki-Dealing_with_Blocking_IO]]
+
+=item *       [[Getting the Response Value of a Remote Command|Guide#wiki-Getting_the_Response_Value_of_a_Remote_Command]]
+
+=item *       [[Getting the Response Value of a Local Command|Guide#wiki-Getting_the_Response_Value_of_a_Local_Command]]
+
+=over
+
+=item *          [[Making Parsing Easier|Guide#wiki-Making_Parsing_Easier]]
+
+=back
+
+=item *    [[COMMUNICATING WITH OTHER SCRIPTS|Guide#wiki-COMMUNICATING_WITH_OTHER_SCRIPTS]]
+
+=over
+
+=item *       [[Using Signals|Guide#wiki-Using_Signals]]
+
+=item *       [[Using Functions|Guide#wiki-Using_Functions]]
+
+=over
+
+=item *          [[Checking if a script is loaded|Guide#wiki-Checking_if_a_script_is_loaded]]
+
+=item *          [[Calling Functions in Other Scripts|Guide#wiki-Calling_Functions_in_Other_Scripts]]
+
+=back
+
+=item *    [[If In Doubt, Dump!|Guide#wiki-If_In_Doubt,_Dump!]]
+
+=item *    [[Making Scripts Look Native|Guide#wiki-Making_Scripts_Look_Native]]
+
+=over
+
+=item *       [[Provide Help|Guide#wiki-Provide_Help]]
+
+=item *       [[Use Tab Completion|Guide#wiki-Use_Tab_Completion]]
+
+=item *       [[Use Settings for Customisation|Guide#wiki-Use_Settings_for_Customisation]]
+
+=over
+
+=item *          [[Detecting Changes in Settings|Guide#wiki-Detecting_Changes_in_Settings]]
+
+=back
+
+=item *       [[Use Subcommands to Group Script Functionality|Guide#wiki-Use_Subcommands_to_Group_Script_Functionality]]
+
+=item *       [[Use Existing Formats for Consistency|Guide#wiki-Use_Existing_Formats_for_Consistency]]
+
+=item *       [[Creating a new Statusbar Item|Guide#wiki-Creating_a_new_Statusbar_Item]]
+
+=item *       [[Creating a new Expando|Guide#wiki-Creating_a_new_Expando]]
+
+=back
+
+=item *    [[THANKS|Guide#wiki-THANKS]]
+
+=back
+
+=back
+
+=back
+
+=back
+
+=for html <h2>[[Irc::Server|Irc::Server]]</h2>
+
+=begin text
+
+=h2 [[Irc::Server|Irc::Server]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Irc::Server#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Irc::Server#wiki-METHODS]]
+
+=over
+
+=item *       [[Event Redirection|Irc::Server#wiki-Event_Redirection]]
+
+=item *       [[Netsplits|Irc::Server#wiki-Netsplits]]
+
+=item *       [[Misc|Irc::Server#wiki-Misc]]
+
+=item *       [[Sending Raw Data|Irc::Server#wiki-Sending_Raw_Data]]
+
+=back
+
+=back
+
+=for html <h2>[[Server|Server]]</h2>
+
+=begin text
+
+=h2 [[Server|Server]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Server#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Server#wiki-METHODS]]
+
+=over
+
+=item *       [[channels|Server#wiki-channels]]
+
+=item *       [[channels_join $channels, $automatic|Server#wiki-channels_join_$channels,_$automatic]]
+
+=item *       [[queries|Server#wiki-queries]]
+
+=item *       [[print $channel, $str, $level|Server#wiki-print_$channel,_$str,_$level]]
+
+=item *       [[command $string|Server#wiki-command_$string]]
+
+=item *       [[Connect::connect|Server#wiki-Connect::connect]]
+
+=item *       [[disconnect|Server#wiki-disconnect]]
+
+=item *       [[isnickflag $flag|Server#wiki-isnickflag_$flag]]
+
+=item *       [[ischannel $data|Server#wiki-ischannel_$data]]
+
+=item *       [[get_nick_flags|Server#wiki-get_nick_flags]]
+
+=item *       [[send_message $target, $msg, $target_type|Server#wiki-send_message_$target,_$msg,_$target_type]]
+
+=item *       [[netsplit_find $nick, $address|Server#wiki-netsplit_find_$nick,_$address]]
+
+=item *       [[netsplit_find_channel $nick, $address, $channel|Server#wiki-netsplit_find_channel_$nick,_$address,_$channel]]
+
+=item *       [[dcc_ctcp_message $target, $notice, $msg|Server#wiki-dcc_ctcp_message_$target,_$notice,_$msg]]
+
+=item *       [[channel_find $channel|Server#wiki-channel_find_$channel]]
+
+=item *       [[ignore_check $nick, $host, $channel, $text, $level|Server#wiki-ignore_check_$nick,_$host,_$channel,_$text,_$level]]
+
+=item *       [[nicks_get_same $nick|Server#wiki-nicks_get_same_$nick]]
+
+=back
+
+=item *    [[TODO|Server#wiki-TODO]]
+
+=back
+
+=for html <h2>[[Ignore|Ignore]]</h2>
+
+=begin text
+
+=h2 [[Ignore|Ignore]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Ignore#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Ignore#wiki-METHODS]]
+
+=item *    [[add_rec|Ignore#wiki-add_rec]]
+
+=item *    [[update_rec|Ignore#wiki-update_rec]]
+
+=back
+
+=for html <h2>[[Internals|Internals]]</h2>
+
+=begin text
+
+=h2 [[Internals|Internals]]
+
+=end text
+
+=over 4
+
+=item *    [[Code Organisation|Internals#wiki-Code_Organisation]]
+
+=over
+
+=item *       [[Design Hierarchy|Internals#wiki-Design_Hierarchy]]
+
+=item *       [[Filesystem Layout|Internals#wiki-Filesystem_Layout]]
+
+=back
+
+=item *    [[Mainloop|Internals#wiki-Mainloop]]
+
+=item *    [[Signals, And Their Handling|Internals#wiki-Signals,_And_Their_Handling]]
+
+=over
+
+=item *       [[A Simplified Description|Internals#wiki-A_Simplified_Description]]
+
+=item *       [[The Gory Details|Internals#wiki-The_Gory_Details]]
+
+=item *       [[Adding Signals|Internals#wiki-Adding_Signals]]
+
+=item *       [[notes|Internals#wiki-notes]]
+
+=back
+
+=item *    [[Curses and Terminals|Internals#wiki-Curses_and_Terminals]]
+
+=item *    [[Input Processing (keybindings, etc)|Internals#wiki-Input_Processing_(keybindings,_etc)]]
+
+=over
+
+=item *       [[Reading Keystrokes|Internals#wiki-Reading_Keystrokes]]
+
+=back
+
+=item *    [[INPUT HANDLING|Internals#wiki-INPUT_HANDLING]]
+
+=over
+
+=item *       [[gui-readline.c|Internals#wiki-gui-readline.c]]
+
+=item *       [[keyboard.h|Internals#wiki-keyboard.h]]
+
+=item *       [[keyboard.c|Internals#wiki-keyboard.c]]
+
+=item *       [[Handling Key-Bindings.|Internals#wiki-Handling_Key-Bindings.]]
+
+=back
+
+=item *    [[History (inc. window level history)|Internals#wiki-History_(inc._window_level_history)]]
+
+=item *    [[Window Management|Internals#wiki-Window_Management]]
+
+=item *    [[Formats, Abstracts, and Themes|Internals#wiki-Formats,_Abstracts,_and_Themes]]
+
+=over
+
+=item *       [[Colors:|Internals#wiki-Colors:]]
+
+=item *       [[Formats.c|Internals#wiki-Formats.c]]
+
+=item *       [[gui-printtext.c|Internals#wiki-gui-printtext.c]]
+
+=back
+
+=item *    [[Perl Scripting Support|Internals#wiki-Perl_Scripting_Support]]
+
+=over
+
+=item *       [[Message Levels|Internals#wiki-Message_Levels]]
+
+=back
+
+=item *    [[fe-text|Internals#wiki-fe-text]]
+
+=over
+
+=item *       [[term-curses.c|Internals#wiki-term-curses.c]]
+
+=item *       [[term.h|Internals#wiki-term.h]]
+
+=item *       [[term-terminfo.c|Internals#wiki-term-terminfo.c]]
+
+=item *       [[terminfo-core.c|Internals#wiki-terminfo-core.c]]
+
+=item *       [[terminfo-core.h|Internals#wiki-terminfo-core.h]]
+
+=back
+
+=item *    [[Hacking on the Perl API|Internals#wiki-Hacking_on_the_Perl_API]]
+
+=back
+
+=for html <h2>[[Irc|Irc]]</h2>
+
+=begin text
+
+=h2 [[Irc|Irc]]
+
+=end text
+
+=over 4
+
+=item *    [[TODO|Irc#wiki-TODO]]
+
+=item *    [[METHODS|Irc#wiki-METHODS]]
+
+=item *    [[Accessors|Irc#wiki-Accessors]]
+
+=over
+
+=item *       [[dccs|Irc#wiki-dccs]]
+
+=back
+
+=back
+
+=for html <h2>[[Irssi|Irssi]]</h2>
+
+=begin text
+
+=h2 [[Irssi|Irssi]]
+
+=end text
+
+=over 4
+
+=item *    [[DESCRIPTION|Irssi#wiki-DESCRIPTION]]
+
+=item *    [[EXPORTS|Irssi#wiki-EXPORTS]]
+
+=item *    [[METHODS|Irssi#wiki-METHODS]]
+
+=over
+
+=item *       [[Accessors|Irssi#wiki-Accessors]]
+
+=item *       [[File-associated Accessors|Irssi#wiki-File-associated_Accessors]]
+
+=item *       [[Signals|Irssi#wiki-Signals]]
+
+=over
+
+=item *          [[Handling Signals|Irssi#wiki-Handling_Signals]]
+
+=back
+
+=item *       [[Controlling Signal Propagation|Irssi#wiki-Controlling_Signal_Propagation]]
+
+=item *       [[Registering New Signals|Irssi#wiki-Registering_New_Signals]]
+
+=back
+
+=item *    [[Commands|Irssi#wiki-Commands]]
+
+=over
+
+=item *       [[Registering Commands|Irssi#wiki-Registering_Commands]]
+
+=item *       [[Invoking Commands|Irssi#wiki-Invoking_Commands]]
+
+=item *       [[Parsing Command Arguments|Irssi#wiki-Parsing_Command_Arguments]]
+
+=back
+
+=item *    [[Settings|Irssi#wiki-Settings]]
+
+=over
+
+=item *       [[Creating New Settings|Irssi#wiki-Creating_New_Settings]]
+
+=item *       [[Retrieving Settings|Irssi#wiki-Retrieving_Settings]]
+
+=item *       [[Modifying Settings|Irssi#wiki-Modifying_Settings]]
+
+=item *       [[IO and Process Management|Irssi#wiki-IO_and_Process_Management]]
+
+=item *       [[Message Levels|Irssi#wiki-Message_Levels]]
+
+=item *       [[Themes|Irssi#wiki-Themes]]
+
+=item *       [[Expandos|Irssi#wiki-Expandos]]
+
+=item *       [[Text GUI|Irssi#wiki-Text_GUI]]
+
+=over
+
+=item *          [[Getting the Input Field Contents|Irssi#wiki-Getting_the_Input_Field_Contents]]
+
+=back
+
+=item *       [[Channels|Irssi#wiki-Channels]]
+
+=item *       [[Ignores|Irssi#wiki-Ignores]]
+
+=item *       [[Logging|Irssi#wiki-Logging]]
+
+=item *       [[Raw Logging|Irssi#wiki-Raw_Logging]]
+
+=item *       [[Chat-Nets|Irssi#wiki-Chat-Nets]]
+
+=item *       [[Status Bars|Irssi#wiki-Status_Bars]]
+
+=back
+
+=back
+
+=for html <h2>[[TextUI::Line|Line]]</h2>
+
+=begin text
+
+=h2 [[TextUI::Line|Line]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Line#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Line#wiki-METHODS]]
+
+=over
+
+=item *    [[get_text|Line#wiki-get_text]]
+
+=item *    [[next|Line#wiki-next]]
+
+=item *    [[prev|Line#wiki-prev]]
+
+=back
+
+=back
+
+=for html <h2>[[TextUI::LineCache|LineCache]]</h2>
+
+=begin text
+
+=h2 [[TextUI::LineCache|LineCache]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|LineCache#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|LineCache#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[TextUI::LineInfo|LineInfo]]</h2>
+
+=begin text
+
+=h2 [[TextUI::LineInfo|LineInfo]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|LineInfo#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|LineInfo#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Log|Log]]</h2>
+
+=begin text
+
+=h2 [[Log|Log]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Log#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Log#wiki-METHODS]]
+
+=over
+
+=item *    [[update|Log#wiki-update]]
+
+=item *    [[close|Log#wiki-close]]
+
+=item *    [[start_logging|Log#wiki-start_logging]]
+
+=item *    [[stop_logging|Log#wiki-stop_logging]]
+
+=item *    [[item_add $type, $name, $server|Log#wiki-item_add_$type,_$name,_$server]]
+
+=item *    [[item_destroy $item|Log#wiki-item_destroy_$item]]
+
+=item *    [[item_find $type, $item, $server|Log#wiki-item_find_$type,_$item,_$server]]
+
+=item *    [[write_rec|Log#wiki-write_rec]]
+
+=back
+
+=back
+
+=for html <h2>[[Logitem|Logitem]]</h2>
+
+=begin text
+
+=h2 [[Logitem|Logitem]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Logitem#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Logitem#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[TextUI::MainWindow|MainWindow]]</h2>
+
+=begin text
+
+=h2 [[TextUI::MainWindow|MainWindow]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|MainWindow#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|MainWindow#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Module|Module]]</h2>
+
+=begin text
+
+=h2 [[Module|Module]]
+
+=end text
+
+=over 4
+
+=item *    [[Writing your own Module|Module#wiki-Writing_your_own_Module]]
+
+=back
+
+=for html <h2>[[Nick|Nick]]</h2>
+
+=begin text
+
+=h2 [[Nick|Nick]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Nick#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Nick#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Notifylist|Notifylist]]</h2>
+
+=begin text
+
+=h2 [[Irc::Notifylist|Notifylist]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Notifylist#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Notifylist#wiki-METHODS]]
+
+=over
+
+=item *    [[ircnets_match $ircnet|Notifylist#wiki-ircnets_match_$ircnet]]
+
+=back
+
+=back
+
+=for html <h2>[[UI::Process|Process]]</h2>
+
+=begin text
+
+=h2 [[UI::Process|Process]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Process#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Process#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Query|Query]]</h2>
+
+=begin text
+
+=h2 [[Query|Query]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Query#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Query#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[Rawlog|Rawlog]]</h2>
+
+=begin text
+
+=h2 [[Rawlog|Rawlog]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Rawlog#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Rawlog#wiki-METHODS]]
+
+=over
+
+=item *       [[destroy|Rawlog#wiki-destroy]]
+
+=item *       [[get_lines|Rawlog#wiki-get_lines]]
+
+=item *       [[open $filename|Rawlog#wiki-open_$filename]]
+
+=item *       [[close|Rawlog#wiki-close]]
+
+=item *       [[save $filename|Rawlog#wiki-save_$filename]]
+
+=item *       [[input $str|Rawlog#wiki-input_$str]]
+
+=item *       [[output $str|Rawlog#wiki-output_$str]]
+
+=item *       [[redirect $str|Rawlog#wiki-redirect_$str]]
+
+=back
+
+=back
+
+=for html <h2>[[Reconnect|Reconnect]]</h2>
+
+=begin text
+
+=h2 [[Reconnect|Reconnect]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Reconnect#wiki-ATTRIBUTES]]
+
+=back
+
+=for html <h2>[[Script|Script]]</h2>
+
+=begin text
+
+=h2 [[Script|Script]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Script#wiki-ATTRIBUTES]]
+
+=over
+
+=item *       [[Sample Object Contents|Script#wiki-Sample_Object_Contents]]
+
+=back
+
+=item *    [[METHODS|Script#wiki-METHODS]]
+
+=back
+
+
+=for html <h2>[[Signals|Signals]]</h2>
+
+=begin text
+
+=h2 [[Signals|Signals]]
+
+=end text
+
+=over 4
+
+=item *    [[DESCRIPTION|Signals#wiki-DESCRIPTION]]
+
+=item *    [[GOALS|Signals#wiki-GOALS]]
+
+=item *    [[USING SIGNALS|Signals#wiki-USING_SIGNALS]]
+
+=item *    [[SIGNAL TYPES|Signals#wiki-SIGNAL_TYPES]]
+
+=item *    [[SIGNAL DEFINITIONS|Signals#wiki-SIGNAL_DEFINITIONS]]
+
+=item *    [[Core|Signals#wiki-Core]]
+
+=over
+
+=item *       [[chat-protocols.c|Signals#wiki-chat-protocols.c]]
+
+=item *       [[channels.c|Signals#wiki-channels.c]]
+
+=item *       [[chatnets.c|Signals#wiki-chatnets.c]]
+
+=item *       [[commands.c|Signals#wiki-commands.c]]
+
+=item *       [[ignore.c|Signals#wiki-ignore.c]]
+
+=item *       [[log.c|Signals#wiki-log.c]]
+
+=item *       [[modules.c|Signals#wiki-modules.c]]
+
+=item *       [[nicklist.c|Signals#wiki-nicklist.c]]
+
+=item *       [[pidwait.c|Signals#wiki-pidwait.c]]
+
+=item *       [[queries.c|Signals#wiki-queries.c]]
+
+=item *       [[rawlog.c|Signals#wiki-rawlog.c]]
+
+=item *       [[server.c|Signals#wiki-server.c]]
+
+=item *       [[settings.c|Signals#wiki-settings.c]]
+
+=back
+
+=item *    [[IRC Core|Signals#wiki-IRC_Core]]
+
+=over
+
+=item *       [[bans.c|Signals#wiki-bans.c]]
+
+=item *       [[channels, nicklist|Signals#wiki-channels,_nicklist]]
+
+=item *       [[ctcp.c|Signals#wiki-ctcp.c]]
+
+=item *       [[irc-log.c|Signals#wiki-irc-log.c]]
+
+=item *       [[irc-nicklist.c|Signals#wiki-irc-nicklist.c]]
+
+=item *       [[irc-servers.c|Signals#wiki-irc-servers.c]]
+
+=item *       [[irc.c|Signals#wiki-irc.c]]
+
+=item *       [[lag.c|Signals#wiki-lag.c]]
+
+=item *       [[massjoin.c|Signals#wiki-massjoin.c]]
+
+=item *       [[mode-lists.c|Signals#wiki-mode-lists.c]]
+
+=item *       [[modes.c|Signals#wiki-modes.c]]
+
+=item *       [[netsplit.c|Signals#wiki-netsplit.c]]
+
+=back
+
+=item *    [[IRC Modules|Signals#wiki-IRC_Modules]]
+
+=over
+
+=item *       [[dcc*.c|Signals#wiki-dcc*.c]]
+
+=item *       [[autoignore.c|Signals#wiki-autoignore.c]]
+
+=item *       [[flood.c|Signals#wiki-flood.c]]
+
+=item *       [[notifylist.c|Signals#wiki-notifylist.c]]
+
+=item *       [[proxy/listen.c|Signals#wiki-proxy/listen.c]]
+
+=back
+
+=item *    [[Display (FE) Common|Signals#wiki-Display_(FE)_Common]]
+
+=over
+
+=item *       [[completion.c|Signals#wiki-completion.c]]
+
+=item *       [[fe-common-core.c|Signals#wiki-fe-common-core.c]]
+
+=item *       [[fe-exec.c|Signals#wiki-fe-exec.c]]
+
+=item *       [[fe-messages.c|Signals#wiki-fe-messages.c]]
+
+=item *       [[keyboard.c|Signals#wiki-keyboard.c]]
+
+=item *       [[printtext.c|Signals#wiki-printtext.c]]
+
+=item *       [[themes.c|Signals#wiki-themes.c]]
+
+=item *       [[window-activity.c|Signals#wiki-window-activity.c]]
+
+=item *       [[window-items.c|Signals#wiki-window-items.c]]
+
+=item *       [[windows.c|Signals#wiki-windows.c]]
+
+=back
+
+=item *    [[Display (FE) IRC|Signals#wiki-Display_(FE)_IRC]]
+
+=over
+
+=item *       [[fe-events.c|Signals#wiki-fe-events.c]]
+
+=item *       [[fe-irc-messages.c|Signals#wiki-fe-irc-messages.c]]
+
+=item *       [[fe-modes.c|Signals#wiki-fe-modes.c]]
+
+=item *       [[dcc/fe-dcc-chat-messages.c|Signals#wiki-dcc/fe-dcc-chat-messages.c]]
+
+=back
+
+=item *    [[Display (FE) Text|Signals#wiki-Display_(FE)_Text]]
+
+=over
+
+=item *       [[gui-readline.c|Signals#wiki-gui-readline.c]]
+
+=item *       [[gui-printtext.c|Signals#wiki-gui-printtext.c]]
+
+=back
+
+=item *    [[Perl Scripting|Signals#wiki-Perl_Scripting]]
+
+=back
+
+=for html <h2>[[TextUI::StatusbarItem|StatusbarItem]]</h2>
+
+=begin text
+
+=h2 [[TextUI::StatusbarItem|StatusbarItem]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|StatusbarItem#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|StatusbarItem#wiki-METHODS]]
+
+=over
+
+=item *       [[default_handler $item, $get_size_only, $str, $data, $escape_vars|StatusbarItem#wiki-default_handler_$item,_$get_size_only,_$str,_$data,_$escape_vars]]
+
+=back
+
+=back
+
+=for html <h2>[[TextUI::TextBufferView|TextBufferView]]</h2>
+
+=begin text
+
+=h2 [[TextUI::TextBufferView|TextBufferView]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|TextBufferView#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|TextBufferView#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[UI::TextDest|TextDest]]</h2>
+
+=begin text
+
+=h2 [[UI::TextDest|TextDest]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|TextDest#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|TextDest#wiki-METHODS]]
+
+=over
+
+=item *       [[Irssi::UI::TextDest::print|TextDest#wiki-Irssi::UI::TextDest::print]]
+
+=back
+
+=back
+
+=for html <h2>[[TextUI|TextUI]]</h2>
+
+=begin text
+
+=h2 [[TextUI|TextUI]]
+
+=end text
+
+=over 4
+
+=back
+
+=for html <h2>[[TextUI::Textbuffer|Textbuffer]]</h2>
+
+=begin text
+
+=h2 [[TextUI::Textbuffer|Textbuffer]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Textbuffer#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Textbuffer#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[UI::Theme|Theme]]</h2>
+
+=begin text
+
+=h2 [[UI::Theme|Theme]]
+
+=end text
+
+=over 4
+
+=item *    [[format_expand $theme, $format, $flags|Theme#wiki-format_expand_$theme,_$format,_$flags]]
+
+=item *    [[get_format $theme, $module, $tag|Theme#wiki-get_format_$theme,_$module,_$tag]]
+
+=item *    [[Loading and Testing|Theme#wiki-Loading_and_Testing]]
+
+=item *    [[TEMPLATES|Theme#wiki-TEMPLATES]]
+
+=item *    [[COLOURS|Theme#wiki-COLOURS]]
+
+=back
+
+=for html <h2>[[UI|UI]]</h2>
+
+=begin text
+
+=h2 [[UI|UI]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|UI#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|UI#wiki-METHODS]]
+
+=back
+
+=for html <h2>[[UI::Window|UI::Window]]</h2>
+
+=begin text
+
+=h2 [[UI::Window|UI::Window]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|UI::Window#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|UI::Window#wiki-METHODS]]
+
+=over
+
+=item *       [[Printing and Formatting|UI::Window#wiki-Printing_and_Formatting]]
+
+=item *       [[Window Management|UI::Window#wiki-Window_Management]]
+
+=item *       [[Window Item Management|UI::Window#wiki-Window_Item_Management]]
+
+=back
+
+=back
+
+=for html <h2>[[Windowitem|Windowitem]]</h2>
+
+=begin text
+
+=h2 [[Windowitem|Windowitem]]
+
+=end text
+
+=over 4
+
+=item *    [[ATTRIBUTES|Windowitem#wiki-ATTRIBUTES]]
+
+=item *    [[METHODS|Windowitem#wiki-METHODS]]
+
+=over
+
+=item *       [[print $str, $level|Windowitem#wiki-print_$str,_$level]]
+
+=item *       [[printformat $level, $str, @args|Windowitem#wiki-printformat_$level,_$str,_@args]]
+
+=item *       [[command $string|Windowitem#wiki-command_$str]]
+
+=item *       [[set_active|Windowitem#wiki-set_active]]
+
+=item *       [[change_server $server|Windowitem#wiki-change_server_$server]]
+
+=item *       [[is_active|Windowitem#wiki-is_active]]
+
+=item *       [[get_dcc $item|Windowitem#wiki-get_dcc_$item]]
+
+=item *       [[window|Windowitem#wiki-window]]
+
+=item *       [[window_create $automatic|Windowitem#wiki-window_create_$automatic]]
+
+=item *       [[activity $data_level $hilight_colour|Windowitem#wiki-activity_$data_level_$hilight_colour]]
+
+=item *       [[parse_special $str, $data, $flags|Windowitem#wiki-parse_special_$str,_$data,_$flags]]
+
+=back
+
+=back
+
+=for html <h2>[[Annotated Themes and Formats List|complete_themes]]</h2>
+
+=begin text
+
+=h2 [[Annotated Themes and Formats List|complete_themes]]
+
+=end text
+
+=over 4
+
+=item *    [[Introduction|complete_themes#wiki-Introduction]]
+
+=item *    [[Misc|complete_themes#wiki-Misc]]
+
+=item *    [[Replacements|complete_themes#wiki-Replacements]]
+
+=item *    [[Abstracts|complete_themes#wiki-Abstracts]]
+
+=item *    [[Formats|complete_themes#wiki-Formats]]
+
+=over
+
+=item *       [[fe-common/irc/dcc|complete_themes#wiki-fe-common/irc/dcc]]
+
+=item *       [[fe-common/irc/notifylist|complete_themes#wiki-fe-common/irc/notifylist]]
+
+=item *       [[fe-common/core|complete_themes#wiki-fe-common/core]]
+
+=item *       [[fe-text|complete_themes#wiki-fe-text]]
+
+=item *       [[fe-common/perl|complete_themes#wiki-fe-common/perl]]
+
+=item *       [[fe-common/irc|complete_themes#wiki-fe-common/irc]]
+
+=back
+
+=back
+
+=for html <h2>[[headers|headers]]</h2>
+
+=begin text
+
+=h2 [[headers|headers]]
+
+=end text
+
