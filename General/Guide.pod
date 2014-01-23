@@ -2,53 +2,142 @@
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | </small>
 
- <small>[[home]] | </small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[DESCRIPTION|Guide#wiki-DESCRIPTION]]<br />
-&nbsp;&nbsp;&nbsp;[[LOADING AND UNLOADING SCRIPTS|Guide#wiki-LOADING_AND_UNLOADING_SCRIPTS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[File Locations|Guide#wiki-File_Locations]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Autorunning Scripts|Guide#wiki-Autorunning_Scripts]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Testing|Guide#wiki-Testing]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Loading|Guide#wiki-Loading]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Unloading|Guide#wiki-Unloading]]<br />
-&nbsp;&nbsp;&nbsp;[[ANATOMY OF A SCRIPT|Guide#wiki-ANATOMY_OF_A_SCRIPT]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Preamble|Guide#wiki-Preamble]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Accessing Script Metadata From Outside Irssi|Guide#wiki-Accessing_Script_Metadata_From_Outside_Irssi]]<br />
-&nbsp;&nbsp;&nbsp;[[COMMONLY SCRIPTED TASKS|Guide#wiki-COMMONLY_SCRIPTED_TASKS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Modifying an input line before sending|Guide#wiki-Modifying_an_input_line_before_sending]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Responding to a public message|Guide#wiki-Responding_to_a_public_message]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Responding to a private message|Guide#wiki-Responding_to_a_private_message]]<br />
-&nbsp;&nbsp;&nbsp;[[USEFUL THINGS|Guide#wiki-USEFUL_THINGS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Fun With Window(item) Contents|Guide#wiki-Fun_With_Window(item)_Contents]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Inserting Lines|Guide#wiki-Inserting_Lines]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Removing Lines|Guide#wiki-Removing_Lines]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Dealing with Blocking IO|Guide#wiki-Dealing_with_Blocking_IO]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Remote Command|Guide#wiki-Getting_the_Response_Value_of_a_Remote_Command]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Getting the Response Value of a Local Command|Guide#wiki-Getting_the_Response_Value_of_a_Local_Command]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Making Parsing Easier|Guide#wiki-Making_Parsing_Easier]]<br />
-&nbsp;&nbsp;&nbsp;[[COMMUNICATING WITH OTHER SCRIPTS|Guide#wiki-COMMUNICATING_WITH_OTHER_SCRIPTS]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Signals|Guide#wiki-Using_Signals]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Using Functions|Guide#wiki-Using_Functions]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Checking if a script is loaded|Guide#wiki-Checking_if_a_script_is_loaded]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Calling Functions in Other Scripts|Guide#wiki-Calling_Functions_in_Other_Scripts]]<br />
-&nbsp;&nbsp;&nbsp;[[If In Doubt, Dump!|Guide#wiki-If_In_Doubt,_Dump!]]<br />
-&nbsp;&nbsp;&nbsp;[[Making Scripts Look Native|Guide#wiki-Making_Scripts_Look_Native]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Provide Help|Guide#wiki-Provide_Help]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Tab Completion|Guide#wiki-Use_Tab_Completion]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Settings for Customisation|Guide#wiki-Use_Settings_for_Customisation]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Detecting Changes in Settings|Guide#wiki-Detecting_Changes_in_Settings]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Subcommands to Group Script Functionality|Guide#wiki-Use_Subcommands_to_Group_Script_Functionality]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Use Existing Formats for Consistency|Guide#wiki-Use_Existing_Formats_for_Consistency]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Statusbar Item|Guide#wiki-Creating_a_new_Statusbar_Item]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Creating a new Expando|Guide#wiki-Creating_a_new_Expando]]<br />
-&nbsp;&nbsp;&nbsp;[[THANKS|Guide#wiki-THANKS]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<DESCRIPTION|/DESCRIPTION>
+
+=item *    L<LOADING AND UNLOADING SCRIPTS|/LOADING AND UNLOADING SCRIPTS>
+
+=over
+
+=item *       L<File Locations|/File Locations>
+
+=over
+
+=item *          L<Autorunning Scripts|/Autorunning Scripts>
+
+=back
+
+=item *       L<Testing|/Testing>
+
+=item *       L<Loading|/Loading>
+
+=item *       L<Unloading|/Unloading>
+
+=back
+
+=item *    L<ANATOMY OF A SCRIPT|/ANATOMY OF A SCRIPT>
+
+=over
+
+=item *       L<Preamble|/Preamble>
+
+=over
+
+=item *          L<Accessing Script Metadata From Outside Irssi|/Accessing Script Metadata From Outside Irssi>
+
+=back
+
+=item *    L<COMMONLY SCRIPTED TASKS|/COMMONLY SCRIPTED TASKS>
+
+=over
+
+=item *       L<Modifying an input line before sending|/Modifying an input line before sending>
+
+=item *       L<Responding to a public message|/Responding to a public message>
+
+=item *       L<Responding to a private message|/Responding to a private message>
+
+=back
+
+=item *    L<USEFUL THINGS|/USEFUL THINGS>
+
+=over
+
+=item *       L<Fun With Window(item) Contents|/Fun With Window(item) Contents>
+
+=over
+
+=item *          L<Inserting Lines|/Inserting Lines>
+
+=item *          L<Removing Lines|/Removing Lines>
+
+=back
+
+=item *       L<Dealing with Blocking IO|/Dealing with Blocking IO>
+
+=item *       L<Getting the Response Value of a Remote Command|/Getting the Response Value of a Remote Command>
+
+=item *       L<Getting the Response Value of a Local Command|/Getting the Response Value of a Local Command>
+
+=over
+
+=item *          L<Making Parsing Easier|/Making Parsing Easier>
+
+=back
+
+=item *    L<COMMUNICATING WITH OTHER SCRIPTS|/COMMUNICATING WITH OTHER SCRIPTS>
+
+=over
+
+=item *       L<Using Signals|/Using Signals>
+
+=item *       L<Using Functions|/Using Functions>
+
+=over
+
+=item *          L<Checking if a script is loaded|/Checking if a script is loaded>
+
+=item *          L<Calling Functions in Other Scripts|/Calling Functions in Other Scripts>
+
+=back
+
+=item *    L<If In Doubt, Dump!|/If In Doubt, Dump!>
+
+=item *    L<Making Scripts Look Native|/Making Scripts Look Native>
+
+=over
+
+=item *       L<Provide Help|/Provide Help>
+
+=item *       L<Use Tab Completion|/Use Tab Completion>
+
+=item *       L<Use Settings for Customisation|/Use Settings for Customisation>
+
+=over
+
+=item *          L<Detecting Changes in Settings|/Detecting Changes in Settings>
+
+=back
+
+=item *       L<Use Subcommands to Group Script Functionality|/Use Subcommands to Group Script Functionality>
+
+=item *       L<Use Existing Formats for Consistency|/Use Existing Formats for Consistency>
+
+=item *       L<Creating a new Statusbar Item|/Creating a new Statusbar Item>
+
+=item *       L<Creating a new Expando|/Creating a new Expando>
+
+=back
+
+=item *    L<THANKS|/THANKS>
+
+
+
+=back
+
+=back
+
+=back
+
+=back
+
+=for html </small>
 
 
 X<end header>
