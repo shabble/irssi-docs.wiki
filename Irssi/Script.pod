@@ -4,18 +4,29 @@
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Script#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Sample Object Contents|Script#wiki-Sample_Object_Contents]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Script#wiki-METHODS]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=over
+
+=item *       L<Sample Object Contents|/Sample Object Contents>
+
+=back
+
+=item *    L<METHODS|/METHODS>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
