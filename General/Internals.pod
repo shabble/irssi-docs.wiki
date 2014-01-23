@@ -451,29 +451,29 @@ above.  The value must be negative in order for the char to be printed.
 
 ```c
 
-typedef struct _KEYBOARD_REC KEYBOARD_REC;
-typedef struct _KEYINFO_REC KEYINFO_REC;
-typedef struct _KEY_REC KEY_REC;
-
-struct _KEYINFO_REC {
+ typedef struct _KEYBOARD_REC KEYBOARD_REC;
+ typedef struct _KEYINFO_REC KEYINFO_REC;
+ typedef struct _KEY_REC KEY_REC; 
+ 
+ struct _KEYINFO_REC {
 	char *id;
 	char *description;
-
+ 
 	GSList *keys, *default_keys;
-};
-
-struct _KEY_REC {
+ };
+ 
+ struct _KEY_REC {
 	KEYINFO_REC *info;
-
+ 
 	char *key;
 	char *data;
-};
-
-struct _KEYBOARD_REC {
+ };
+ 
+ struct _KEYBOARD_REC {
      char *name;
      char *key_state; /* the ongoing key combo */
      void *gui_data; /* GUI specific data sent in "key pressed" signal */
-};
+ };
 
 ```
 
