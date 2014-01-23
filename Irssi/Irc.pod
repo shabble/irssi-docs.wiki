@@ -4,19 +4,31 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]]</small>
 
- <small>[[home]] | [[Irssi]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[TODO|Irc#wiki-TODO]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Irc#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[Accessors|Irc#wiki-Accessors]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dccs|Irc#wiki-dccs]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<TODO|/TODO>
+
+=item *    L<METHODS|/METHODS>
+
+=item *    L<Accessors|/Accessors>
+
+=over
+
+=item *       L<dccs|/dccs>
+
+
+
+=back
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
