@@ -23,7 +23,7 @@ X<begin header>
 
 X<end header>
 
-Irssi loadable modules are quite different from [[scripts|Script]], in that they
+Irssi loadable modules are quite different from [[scripts|Guide]], in that they
 require compilation and are much less likely to be available "as-is" for your
 particular setup.  They are typically supplied as source code, which must be
 compiled before loading.
@@ -38,11 +38,15 @@ They are generally used to provide scripting support in other languages, such as
 
 =item
 
-[[irssi-lua|https://github.com/ahf/irssi-lua]][[img/external_link.png]]
+L<irssi-lua|https://github.com/ahf/irssi-lua>[[img/external_link.png]]
 
 =item
 
-[[irssi-python|http://svn.irssi.org/repos/irssi-python/]][[img/external_link.png]]
+L<irssi-python|https://github.com/downloads/danielrichman/irssi_rstatus/irssi-python-ac.tar.gz>[[img/external_link.png]] (see L<Building and installing irssi-python|https://github.com/danielrichman/irssi_rstatus#building-and-installing-irssi-python>[[img/external_link.png]])
+
+=item
+
+L<irssi-tcl|https://github.com/horgh/irssi-tcl>[[img/external_link.png]]
 
 =back
 
