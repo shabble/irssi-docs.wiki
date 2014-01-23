@@ -4,73 +4,159 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | </small>
 
- <small>[[home]] | </small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[DESCRIPTION|Signals#wiki-DESCRIPTION]]<br />
-&nbsp;&nbsp;&nbsp;[[GOALS|Signals#wiki-GOALS]]<br />
-&nbsp;&nbsp;&nbsp;[[USING SIGNALS|Signals#wiki-USING_SIGNALS]]<br />
-&nbsp;&nbsp;&nbsp;[[SIGNAL TYPES|Signals#wiki-SIGNAL_TYPES]]<br />
-&nbsp;&nbsp;&nbsp;[[SIGNAL DEFINITIONS|Signals#wiki-SIGNAL_DEFINITIONS]]<br />
-&nbsp;&nbsp;&nbsp;[[Core|Signals#wiki-Core]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chat-protocols.c|Signals#wiki-chat-protocols.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels.c|Signals#wiki-channels.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[chatnets.c|Signals#wiki-chatnets.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[commands.c|Signals#wiki-commands.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ignore.c|Signals#wiki-ignore.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[log.c|Signals#wiki-log.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[modules.c|Signals#wiki-modules.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[nicklist.c|Signals#wiki-nicklist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[pidwait.c|Signals#wiki-pidwait.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[queries.c|Signals#wiki-queries.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[rawlog.c|Signals#wiki-rawlog.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[server.c|Signals#wiki-server.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[settings.c|Signals#wiki-settings.c]]<br />
-&nbsp;&nbsp;&nbsp;[[IRC Core|Signals#wiki-IRC_Core]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[bans.c|Signals#wiki-bans.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[channels|Signals#wiki-channels]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[ctcp.c|Signals#wiki-ctcp.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-log.c|Signals#wiki-irc-log.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-nicklist.c|Signals#wiki-irc-nicklist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc-servers.c|Signals#wiki-irc-servers.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[irc.c|Signals#wiki-irc.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[lag.c|Signals#wiki-lag.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[massjoin.c|Signals#wiki-massjoin.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[mode-lists.c|Signals#wiki-mode-lists.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[modes.c|Signals#wiki-modes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[netsplit.c|Signals#wiki-netsplit.c]]<br />
-&nbsp;&nbsp;&nbsp;[[IRC Modules|Signals#wiki-IRC_Modules]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc*.c|Signals#wiki-dcc*.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[autoignore.c|Signals#wiki-autoignore.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[flood.c|Signals#wiki-flood.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[notifylist.c|Signals#wiki-notifylist.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[proxy/listen.c|Signals#wiki-proxy/listen.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) Common|Signals#wiki-Display_(FE)_Common]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[completion.c|Signals#wiki-completion.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-common-core.c|Signals#wiki-fe-common-core.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-exec.c|Signals#wiki-fe-exec.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-messages.c|Signals#wiki-fe-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[keyboard.c|Signals#wiki-keyboard.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[printtext.c|Signals#wiki-printtext.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[themes.c|Signals#wiki-themes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window-activity.c|Signals#wiki-window-activity.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[window-items.c|Signals#wiki-window-items.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[windows.c|Signals#wiki-windows.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) IRC|Signals#wiki-Display_(FE)_IRC]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-events.c|Signals#wiki-fe-events.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-irc-messages.c|Signals#wiki-fe-irc-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[fe-modes.c|Signals#wiki-fe-modes.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[dcc/fe-dcc-chat-messages.c|Signals#wiki-dcc/fe-dcc-chat-messages.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Display (FE) Text|Signals#wiki-Display_(FE)_Text]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-readline.c|Signals#wiki-gui-readline.c]]<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[gui-printtext.c|Signals#wiki-gui-printtext.c]]<br />
-&nbsp;&nbsp;&nbsp;[[Perl Scripting|Signals#wiki-Perl_Scripting]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<DESCRIPTION|/DESCRIPTION>
+
+=item *    L<GOALS|/GOALS>
+
+=item *    L<USING SIGNALS|/USING SIGNALS>
+
+=item *    L<SIGNAL TYPES|/SIGNAL TYPES>
+
+=item *    L<SIGNAL DEFINITIONS|/SIGNAL DEFINITIONS>
+
+=item *    L<Core|/Core>
+
+=over
+
+=item *       L<chat-protocols.c|/chat-protocols.c>
+
+=item *       L<channels.c|/channels.c>
+
+=item *       L<chatnets.c|/chatnets.c>
+
+=item *       L<commands.c|/commands.c>
+
+=item *       L<ignore.c|/ignore.c>
+
+=item *       L<log.c|/log.c>
+
+=item *       L<modules.c|/modules.c>
+
+=item *       L<nicklist.c|/nicklist.c>
+
+=item *       L<pidwait.c|/pidwait.c>
+
+=item *       L<queries.c|/queries.c>
+
+=item *       L<rawlog.c|/rawlog.c>
+
+=item *       L<server.c|/server.c>
+
+=item *       L<settings.c|/settings.c>
+
+=back
+
+=item *    L<IRC Core|/IRC Core>
+
+=over
+
+=item *       L<bans.c|/bans.c>
+
+=item *       L<channels|/channels>
+
+=item *       L<ctcp.c|/ctcp.c>
+
+=item *       L<irc-log.c|/irc-log.c>
+
+=item *       L<irc-nicklist.c|/irc-nicklist.c>
+
+=item *       L<irc-servers.c|/irc-servers.c>
+
+=item *       L<irc.c|/irc.c>
+
+=item *       L<lag.c|/lag.c>
+
+=item *       L<massjoin.c|/massjoin.c>
+
+=item *       L<mode-lists.c|/mode-lists.c>
+
+=item *       L<modes.c|/modes.c>
+
+=item *       L<netsplit.c|/netsplit.c>
+
+=back
+
+=item *    L<IRC Modules|/IRC Modules>
+
+=over
+
+=item *       L<dcc*.c|/dcc*.c>
+
+=item *       L<autoignore.c|/autoignore.c>
+
+=item *       L<flood.c|/flood.c>
+
+=item *       L<notifylist.c|/notifylist.c>
+
+=item *       L<proxy/listen.c|/proxy/listen.c>
+
+=back
+
+=item *    L<Display (FE) Common|/Display (FE) Common>
+
+=over
+
+=item *       L<completion.c|/completion.c>
+
+=item *       L<fe-common-core.c|/fe-common-core.c>
+
+=item *       L<fe-exec.c|/fe-exec.c>
+
+=item *       L<fe-messages.c|/fe-messages.c>
+
+=item *       L<keyboard.c|/keyboard.c>
+
+=item *       L<printtext.c|/printtext.c>
+
+=item *       L<themes.c|/themes.c>
+
+=item *       L<window-activity.c|/window-activity.c>
+
+=item *       L<window-items.c|/window-items.c>
+
+=item *       L<windows.c|/windows.c>
+
+=back
+
+=item *    L<Display (FE) IRC|/Display (FE) IRC>
+
+=over
+
+=item *       L<fe-events.c|/fe-events.c>
+
+=item *       L<fe-irc-messages.c|/fe-irc-messages.c>
+
+=item *       L<fe-modes.c|/fe-modes.c>
+
+=item *       L<dcc/fe-dcc-chat-messages.c|/dcc/fe-dcc-chat-messages.c>
+
+=back
+
+=item *    L<Display (FE) Text|/Display (FE) Text>
+
+=over
+
+=item *       L<gui-readline.c|/gui-readline.c>
+
+=item *       L<gui-printtext.c|/gui-printtext.c>
+
+=back
+
+=item *    L<Perl Scripting|/Perl Scripting>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
