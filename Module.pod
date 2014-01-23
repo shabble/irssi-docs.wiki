@@ -4,16 +4,21 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | </small>
 
- <small>[[home]] | </small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[Writing your own Module|Module#wiki-Writing_your_own_Module]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<Writing your own Module|/Writing your own Module>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
