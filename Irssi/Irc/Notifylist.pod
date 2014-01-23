@@ -4,18 +4,25 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Notifylist#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Notifylist#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[ircnets_match $ircnet|Notifylist#wiki-ircnets_match_$ircnet]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=item *    L<ircnets_match $ircnet|/ircnets_match $ircnet>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
