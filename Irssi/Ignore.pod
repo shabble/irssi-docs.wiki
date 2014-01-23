@@ -4,19 +4,31 @@ __END__
 
 X<begin header>
 
-=begin html
 
- <small>[[home]] | [[Irssi]]</small>
+=for html <small>[[home]] | [[Irssi]]</small>
 
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Ignore#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Ignore#wiki-METHODS]]<br />
-&nbsp;&nbsp;&nbsp;[[add_rec|Ignore#wiki-add_rec]]<br />
-&nbsp;&nbsp;&nbsp;[[update_rec|Ignore#wiki-update_rec]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+=over
+
+=item *    L<add_rec|/add_rec>
+
+=item *    L<update_rec|/update_rec>
+
+=back
+
+
+
+=back
+
+=for html </small>
 
 
 X<end header>
