@@ -26,7 +26,7 @@
    * [[Irssi::Window|Window]]
    * [[Irssi::Windowitem|Windowitem]]
 
-=head2 Class Hierarchy
+## Class Hierarchy
 
          Windowitem
           ^      ^
