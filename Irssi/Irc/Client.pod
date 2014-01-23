@@ -4,16 +4,21 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[Irc]]</small>
 
- <small>[[home]] | [[Irssi]] | [[Irc]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Client#wiki-ATTRIBUTES]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
