@@ -103,7 +103,7 @@ significant role in the rendering of window items, such as status bars.
 
 
 Abstracts are difficult to work with in a running Irssi instance.  The functions
-that operate on them like [[get_format()|theme#wiki-get_format_$theme_$module_$tag]] explicitly
+that operate on them like [[get_format()|theme#wiki-get_format_$theme,_$module,_$tag]] explicitly
 prevent scripts from *TODO: use things outside package*.
 
 ## Formats
