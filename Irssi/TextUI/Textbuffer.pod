@@ -4,17 +4,23 @@ __END__
 
 X<begin header>
 
-=begin html
+=for html <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
 
- <small>[[home]] | [[Irssi]] | [[TextUI]]</small>
-
-<hr />
-
-&nbsp;&nbsp;&nbsp;[[ATTRIBUTES|Textbuffer#wiki-ATTRIBUTES]]<br />
-&nbsp;&nbsp;&nbsp;[[METHODS|Textbuffer#wiki-METHODS]]<br />
+=for html <hr /><small>
 
 
-=end html
+=over
+
+=item *    L<ATTRIBUTES|/ATTRIBUTES>
+
+=item *    L<METHODS|/METHODS>
+
+
+
+=back
+
+=for html </small>
+
 
 
 X<end header>
