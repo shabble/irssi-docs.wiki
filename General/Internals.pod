@@ -910,32 +910,40 @@ of indirection and abstraction, initialises the curses and terminfo structures.
 
 =head3 F<term-curses.c>
 
-term_init()
-  try: { term_init_int()
-            init_curses()
-              initscr() actually starts Ncurses.
-              Then a bunch of other init functions.  Many wrapped in #defines
-               presumably determined at ./configure time.
-                 start_color() called if they're enabled.
+```c
 
-       } -- if init_curses fails, term_init returns false. Irssi then doesn't start.
-  term_common_init()
+ term_init()
+   try: { term_init_int()
+             init_curses()
+               initscr() actually starts Ncurses.
+               Then a bunch of other init functions.  Many wrapped in #defines
+                presumably determined at ./configure time.
+                  start_color() called if they're enabled.
+ 
+        } -- if init_curses fails, term_init returns false. Irssi then doesn't start.
+   term_common_init()
+
+```
 
 B<TODO:> meaning of HAVE_NCURSES_USE_DEFAULT_COLORS
 [[http://linux.die.net/man/3/use_default_colors]] - primarily used for things
 that don't draw over the whole of the screen, but Irssi generally does. Hmm.
 
 after C<use_default_colors()>,
-it loops over i .. COLOR_PAIRS (a define somewhere in curses header?),
+it loops over C<i .. COLOR_PAIRS> (a define somewhere in curses header?),
  calling C<init_pair()>
 
 Actually:
 
+```c
+
 	char ansi_tab[8] = { 0, 4, 2, 6, 1, 5, 3, 7 };
     init_pair(num, ansi_tab[num & 7], num <= 7 ? -1 : ansi_tab[num >> 3]);
 
-Where num is the pair ID, ansi_tab[ (num & 0b0111) ] is foreground, and
-the background is either -1, or ansi_tab[ num / 8 ].
+```
+
+Where num is the pair ID, C<ansi_tab[ (num & 0b0111) ]> is foreground, and
+the background is either -1, or C<ansi_tab[ num / 8 ]>.
 
 color pair 63 is special, being 0, -1
 
@@ -962,13 +970,13 @@ Window dimensions are set.
 
 C<term_common_init()> is called:
 
- This mostly handles the 'lookandfeel' settings regarding colours, some charset
- config, and binds the /resize and redraw commands.  It also installs a
- SIGWINCH (window size change) handler if available.
+This mostly handles the 'lookandfeel' settings regarding colours, some charset
+config, and binds the /resize and redraw commands.  It also installs a
+SIGWINCH (window size change) handler if available.
 
- The handler marks irssi as 'dirty', and also resize-dirty. Oddly, the same way
- as the /resize and /redraw commands work. (presumably as a nudge if SIGWINCH
- isn't handled properly by your system)
+The handler marks irssi as 'dirty', and also resize-dirty. Oddly, the same way
+as the /resize and /redraw commands work. (presumably as a nudge if SIGWINCH
+isn't handled properly by your system)
 
 
 Oddly, term-curses.c doesn't even seem to get built (on my system).
@@ -993,7 +1001,7 @@ terminfo_core_init().
 
 =head3 F<terminfo-core.c>
 
-F<terminfo_core_init()>
+C<terminfo_core_init()>
 
 stores the current TERM_REC struct, and restores it on deinit().
 then allocates a new one, and connects it up to STDIN/OUT.
@@ -1022,12 +1030,12 @@ macro.
 
 ```c
 
-typedef struct {
-    const char *ti_name; /* terminfo name */
-	const char *tc_name; /* termcap name */
-	int type;
-	unsigned int offset;
-} TERMINFO_REC;
+ typedef struct {
+     const char *ti_name; /* terminfo name */
+	 const char *tc_name; /* termcap name */
+	 int type;
+	 unsigned int offset;
+ } TERMINFO_REC;
 
 ```
 
@@ -1055,21 +1063,27 @@ then a similar arrangement is used here:
 
 The ansitab values are only used if colours are force enabled however.
 
-term->set_fg and term->set_bg are mapped to _set_fg and _set_bg
+C<term-E<gt>set_fg> and C<term-E<gt>set_bg> are mapped to C<_set_fg> and C<_set_bg>
 respectively.
 
 These functions use:
 
-tput(tparm(term->TI_fg[color % term->TI_colors]))
+```c
+
+ tput(tparm(term->TI_fg[color % term->TI_colors]))
+
+```
 
 tput is defined as a macro:
 
 ```c
+
     #define tput(s) tputs(s, 0, term_putchar)
     inline static int term_putchar(int c)
     {
             return fputc(c, current_term->out);
     }
+
 ```
 
 C<tparm()> may be a terminfo [[function|http://linux.die.net/man/3/tparm]], or
@@ -1084,7 +1098,7 @@ If term has TI_setf, then TI_fg is packed with TI_colors.
 Finally, if forced, TI_fg is packed wth 8 ansi escape-sequence mappings,
 of the form '\e[%dm', using  ansi_table[x] + 30
 
-(see http://rtfm.etla.org/xterm/ctlseq.html)
+(see L<http://invisible-island.net/xterm/ctlseqs/ctlseqs.html>)
 
 The same thing is done iwth the background colours, first trying setab, then setb,
 then (optionally) forcing '\e[%dm', using ansi_table[x] + 40.
@@ -1097,17 +1111,17 @@ struct _TERM_REC is a huge struct:
 
 ```c
 
-struct _TERM_REC {
+ struct _TERM_REC {
         /* Functions */
 	void (*move)(TERM_REC *term, int x, int y);
 	void (*move_relative)(TERM_REC *term, int oldx, int oldy, int x, int y);
 	void (*set_cursor_visible)(TERM_REC *term, int set);
 	void (*scroll)(TERM_REC *term, int y1, int y2, int count);
-
+ 
         void (*clear)(TERM_REC *term);
 	void (*clrtoeol)(TERM_REC *term);
 	void (*repeat)(TERM_REC *term, char chr, int count);
-
+ 
 	void (*set_fg)(TERM_REC *term, int color);
 	void (*set_bg)(TERM_REC *term, int color);
 	void (*set_normal)(TERM_REC *term);
@@ -1115,37 +1129,37 @@ struct _TERM_REC {
 	void (*set_bold)(TERM_REC *term);
 	void (*set_uline)(TERM_REC *term, int set);
 	void (*set_standout)(TERM_REC *term, int set);
-
+ 
         void (*beep)(TERM_REC *term);
-
-#ifndef HAVE_TERMINFO
+ 
+ #ifndef HAVE_TERMINFO
 	char buffer1[1024], buffer2[1024];
-#endif
+ #endif
 	FILE *in, *out;
 	struct termios tio, old_tio;
-
+ 
         /* Terminal size */
         int width, height;
-
+ 
         /* Cursor movement */
 	const char *TI_smcup, *TI_rmcup, *TI_cup;
 	const char *TI_hpa, *TI_vpa, *TI_cub1, *TI_cuf1;
         const char *TI_civis, *TI_cnorm;
-
+ 
 	/* Scrolling */
 	const char *TI_csr, *TI_wind;
 	const char *TI_ri, *TI_rin, *TI_ind, *TI_indn;
 	const char *TI_il, *TI_il1, *TI_dl, *TI_dl1;
-
+ 
 	/* Clearing screen */
 	const char *TI_clear, *TI_ed; /* + *TI_dl, *TI_dl1; */
-
+ 
         /* Clearing to end of line */
 	const char *TI_el;
-
+ 
 	/* Repeating character */
 	const char *TI_rep;
-
+ 
 	/* Colors */
 	int TI_colors; /* numbers of colors in TI_fg[] and TI_bg[] */
 	const char *TI_sgr0; /* turn off all attributes */
@@ -1153,13 +1167,14 @@ struct _TERM_REC {
         const char *TI_smso, *TI_rmso; /* standout on/off */
         const char *TI_bold, *TI_blink;
 	const char *TI_setaf, *TI_setab, *TI_setf, *TI_setb;
-
+ 
         /* Colors - generated and dynamically allocated */
 	char **TI_fg, **TI_bg, *TI_normal;
-
+ 
 	/* Beep */
         char *TI_bel;
-};
+ };
+
 ```
 
 B<NOTE:>
@@ -1185,8 +1200,8 @@ Ensure that you have the following entry:
 
 ```perl
 
-MODULE = Irssi::blah::YourPackage PACKAGE = Irssi::Some::Namespace
-PROTOTYPES: ENABLE
+ MODULE = Irssi::blah::YourPackage PACKAGE = Irssi::Some::Namespace
+ PROTOTYPES: ENABLE
 
 ```
 
@@ -1201,7 +1216,9 @@ Probably under C<blah_sources>.
 Find the C<BOOT:> entry, and add
 
 ```perl
-irssi_boot(BLAH__YourPackage);
+
+ irssi_boot(BLAH__YourPackage);
+
 ```
 
 =item recompile
