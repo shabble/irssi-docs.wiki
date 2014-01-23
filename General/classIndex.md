@@ -28,9 +28,11 @@
 
 =head2 Class Hierarchy
 
-       Windowitem
-        ^      ^
-    Channel    Query         Server          Nick
-       ^          ^            ^               ^
- Irc::Channel  Irc::Query  Irc::Server     Irc::Nick
+         Windowitem
+          ^      ^
+      Channel    Query         Server          Nick
+         ^          ^            ^               ^
+    Irc::Channel  Irc::Query  Irc::Server     Irc::Nick
+    .
+
 
