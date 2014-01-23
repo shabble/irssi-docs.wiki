@@ -644,21 +644,23 @@ C<format_send_to_gui()>
 =head3 F<gui-printtext.c>
 
 ```c
-static void sig_gui_print_text(WINDOW_REC *window, void *fgcolor,
-			       void *bgcolor, void *pflags,
-			       char *str, TEXT_DEST_REC *dest);
+
+ static void sig_gui_print_text(WINDOW_REC *window, void *fgcolor,
+			        void *bgcolor, void *pflags,
+			        char *str, TEXT_DEST_REC *dest);
 ```
 
 Yeah, looks like it.  Need to analyse what the colors, pflags are here.
 
 ``c
-	int fg, bg, flags, attr;
 
+	int fg, bg, flags, attr;
+ 
 	flags = GPOINTER_TO_INT(pflags);
 	fg = GPOINTER_TO_INT(fgcolor);
 	bg = GPOINTER_TO_INT(bgcolor);
 	get_colors(flags, &fg, &bg, &attr);
-
+ 
 	attr |= fg >= 0 ? fg : ATTR_RESETFG;
 	attr |= bg >= 0 ? (bg << 4) : ATTR_RESETBG;
 	term_set_extended_color(root_window, fg, bg);
@@ -672,13 +674,13 @@ be responsible (at least in part) for mIRC color decoding.
 C<sig_gui_print_text()> only prints if the window argument is null, otherwise it
 is handled by:
 
-C<textbuffer_line_add_colors(view->buffer, &insert_after, fg, bg, flags)>
+C<textbuffer_line_add_colors(view-E<gt>buffer, &insert_after, fg, bg, flags)>
 
 TODO: Why?
 
 F<fe-text/textbuffer.c>
 
-C<textbuffer_line_add_colors(view->buffer, &insert_after, fg, bg, flags)>
+C<textbuffer_line_add_colors(view-E<gt>buffer, &insert_after, fg, bg, flags)>
 
 adds a bunch of enums about attribute flags to a data buffer, then
 passes it off to C<textbuffer_insert()>
@@ -705,33 +707,36 @@ There is also
 
 C<get_ansi_color()> in formats.c
 
+```c
 
+ term_set_color(TERM_REC *win, int color):
+ 
+ fg = color & 0x0f
+ bg = (color & 0xf0) >> 4
+ 
+ flags:
+ #define ATTR_RESETFG	0x0100
+ #define ATTR_RESETBG	0x0200
+ #define ATTR_BOLD   	0x0400
+ #define ATTR_BLINK      0x0800
+ #define ATTR_UNDERLINE	0x1000
+ #define ATTR_REVERSE	0x2000
 
-
-term_set_color(TERM_REC *win, int color):
-
-fg = color & 0x0f
-bg = (color & 0xf0) >> 4
-
-flags:
-#define ATTR_RESETFG	0x0100
-#define ATTR_RESETBG	0x0200
-#define ATTR_BOLD   	0x0400
-#define ATTR_BLINK      0x0800
-#define ATTR_UNDERLINE	0x1000
-#define ATTR_REVERSE	0x2000
-
-
+```
 
 New API:
 
-term_set_extended_color(TERM_REC *window, fg, bg).
+```c
+
+ term_set_extended_color(TERM_REC *window, fg, bg).
+
+```
 
 Both fg and bg are signed ints.  -1 is default.
 low byte (fg & 0xFF) is 256-mode colour.
 Additional
 
-
+```c
 
     case 'X':
     {
@@ -741,19 +746,19 @@ Additional
         strncpy(num_chars, buf + 1, 3);
         num_chars[3] = '\0';
         fprintf(stderr, "got esc code X '%s'\n", num_chars);
-
+ 
         int i;
         for (i = 0; i < 4; i++) {
             if (num_chars[i] > '9' || num_chars[i] < '0') {
                 num_chars[i] = '\0';
             }
         }
-
+ 
         chars_consumed = strlen(num_chars);
-
+ 
         int col_num = atoi(num_chars);
         fprintf(stderr, "got esc code X num: %d\n", col_num);
-
+ 
         // do stuff with number here.
         /* g_string_append_c(out, 4); */
 		/* g_string_append_c(out, FORMAT_STYLE_MONOSPACE); */
@@ -763,7 +768,7 @@ Additional
         fprintf(stderr, "got esc code x\n");
         break;
 
-
+```
 
 
 
