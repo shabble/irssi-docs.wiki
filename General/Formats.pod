@@ -73,6 +73,7 @@ Irssi's colors that you can use in text formats, hilights, etc:
    %w      %W       %7      white            bold white       white
 
    %XAB            %xAB     Color from extended plane (A=1-7, B=0-Z)
+   %ZAABBCC    %zAABBCC     HTML color (in hex notation)
 
    %n      %N               Changes the color to "default color", removing
                             all other coloring and formatting. %N is always
