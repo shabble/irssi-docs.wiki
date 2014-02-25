@@ -46,7 +46,7 @@ in Signalling, it is -1 (24bit flag: off)
 
 =head3 TextBuffer encoding
 
-GUI_PRINT flags are then converted into the TexBuffer encoding.
+GUI_PRINT flags are then converted into the TextBuffer encoding.
 
 TextBuffer stores all control codes as "commands", encoding is \0 + command(1 byte) + command args (optional), these are interleaved in the text. It covers some of ^D encoding and has special commands not possible with ^D: copy raw memory pointer continuation
 
