@@ -85,6 +85,7 @@ Irssi's colors that you can use in text formats, hilights, etc:
 
    %F                       Blinking on/off (think: flash)
    %U                       Underline on/off
+   %I                       Italic on/off
    %8                       Reverse on/off
    %9      %_               Bold on/off
    %:                       Insert newline
