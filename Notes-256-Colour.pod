@@ -26,7 +26,7 @@ advantage: the message length remains 3 bytes.
 
 to implement true colour encoding, altering the message length is unavoidable. to save space (bytes) we ignore that it becomes invalid utf8. (invalid utf8 was in use already before, to signal "default" colour.)
 
-The encoding must extend to 5 bytes: ^D + r + g + b + remainder. We face same difficulty as above that we cannot use (char)r/g/b to format the colour, so we have to make sure it starts above control codes. Those are marked in the remainder part. (cf. format_24bit_color)
+The encoding must extend to 6 bytes: ^D + # + r + g + b + remainder. We face same difficulty as above that we cannot use (char)r/g/b to format the colour, so we have to make sure it starts above control codes. Those are marked in the remainder part. (cf. format_24bit_color)
 
 =head3 ANSI Encoding
 
