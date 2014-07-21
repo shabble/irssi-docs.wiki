@@ -28,3 +28,4 @@ You can also try:
 * [[http://juerd.nl/site.plp/irssi]][[img/external_link.png]]
 * [[http://mauke.dyndns.org/stuff/irssi/lib/IrssiX/]][[img/external_link.png]]
 * [[http://anti.teamidiot.de/static/nei/*/Code/Irssi/]][[img/external_link.png]]
+* [[http://billnye.blinkenshell.org/irssi/]][[img/external_link.png]]
