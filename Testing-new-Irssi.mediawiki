@@ -1,0 +1,252 @@
+Canonical document can be found at http://irssi-docs.wikispaces.com/Testing-new-Irssi
+
+=Testing new Irssi= 
+Hi and thanks for your interest in Irssi 0.8.17. To make it better, please try it.
+''Please contribute to this wiki post if you can.''
+
+
+If you haven't installed the new Irssi yet and need help in doing so, check below in the <a href="#Compiling__Installing">Compiling</a> section.
+
+==Verifying the colours== 
+Once you've launched the new Irssi, you can use <tt>/cubes</tt> to review the colours. The output should look like this:
+<br/><img src="http://irssi-docs.wikispaces.com/file/view/irssi-cubes.png/517968564/514x328/irssi-cubes.png" width="514" height="328" /><br/>
+If you don't have the <tt>/cubes</tt> script yet, because you want to continue using your old config, you can go to
+http://anti.teamidiot.de/static/nei/*/Code/Irssi/ , open the file cubes-alias.txt and copy&paste the content (as one single line) into your Irssi window. Then you will have it.
+
+if you have any colour mismatches, refer to the <a href="#Colour_Issues>troubleshooting</a> section below.
+
+Now how to use the colours? For use in chat with other people, you will want to look at the 99 mIRC colours. These can be input with Ctrl+C followed by the number, example:
+<tt>Ctrl+C 52hello</tt> to write "hello" in red. Background can be specified after a comma, e.g. <tt>Ctrl+C 52,08</tt> to write in red on yellow. '''Do note,''' many channels filter out colours by using the channel mode <tt>+c</tt>. That means, if you send colours, others won't receive them (the server will remove them from your message before delivering it to others)
+
+The upper half of the pane is mostly useful for Script and Theme authors (or if you want to modify your own theme, for example altering some status bar background colours). These codes can be used by prefixing them with <tt>%x</tt> or <TT>%X</TT> inside the theme, or simply by prefixing them with <tt>X</tt> in the nickcolor_expando script. Also see [[Formats|the formats page]] for more details.
+==Testing true colours== 
+Irssi can support true colour display, however this also requires support in the terminal. Suckless' [http://st.suckless.org/ st Terminal] has support for it, as have Gnome-Terminal based apps starting with Gnome 3.12 and KDE Konsole. '''Neither''' screen nor tmux support it last time I checked. To test the true colours, you can use the following command:
+
+<tt>/exec - wget -qO- http://anti.teamidiot.de/static/nei/banner.ans</tt>
+
+You also need to <tt>/set colors_ansi_24bit on</tt> to tell Irssi that your terminal will support these codes. If it works, it should look like this:
+<br/><img src="http://anti.teamidiot.de/static/nei/banner.png" width="499" height="298" /><br/>
+If you disable the setting, Irssi will try to approximate the colours with 256 colours instead.
+
+In case your terminal does not support true colour codes, it might result in the most weird effects, possibly including blinking texts etc. You can always turn off the <tt>colors_ansi_24bit</tt> setting again in that case.
+
+If your Irssi doesn't know this setting, check the <a href="#Using_true_colours_24bit_colours>compiling</a> section.
+
+Inside themes, the 24bit colours are likewise accessible by prefixing the HTML-style hex colour with <TT>%Z</TT> or <TT>%z</TT> instead of <tt>#</tt>, for example <tt>%Zff3a2c</tt> to print some orange text.
+==Using italics== 
+Italics is another "new" text attribute that can be used in chats in two ways: Either by using the mIRC-style <tt>Ctrl+]</tt> shortcut to add this formatting code (this may again be removed by the server when channel mode <tt>+c</tt> is enabled), or by surrounding the <tt>/word/</tt> with slashes. To enable the <tt>//</tt> syntax, you need to do <tt>/set emphasis_italics on</tt>
+
+Example:
+<br/><img src="http://irssi-docs.wikispaces.com/file/view/irssi-italics.png/517970390/435x217/irssi-italics.png" width="435" height="217" /><br/>
+Italics is not supported by all terminals. Some terminals may support it, but it is not correctly specified in their terminfo. In that case <a href="#Italics_problems>Troubleshooting</a> may help. Inside themes, italics can be used with the <TT>%I</TT> format
+
+==Testing the rewrite of buffer history features== 
+Irssi's API to change the buffer content has been restored (albeit differently than originally). There are four scripts on
+http://anti.teamidiot.de/static/nei/*/Code/Irssi/ to demonstrate this new abilities:
+* <tt>dim_nicks</tt> can change the colour of nicks after they have left the channel (useful if you <tt>/ignore * PARTS QUITS</tt> to see if someone is still there)
+** Configure the colour with <tt>/set dim_nicks_color</tt>
+** To use italics (if supported by terminal), set it to: <TT>%I$*%I</TT>
+* <tt>hideshow</tt> can remove (hide) and restore lines that you want to hide, for example JOINS/PARTS/QUITS. It can optionally work together with a modified <tt>recentdepart</tt> script to act as a "smart filter" of only hiding ''some'' joins/parts.
+** To enable it, <tt>/set hideshow_level JOINS PARTS QUITS</tt> and toggle the hiddden lines with <tt>/toggle hideshow_hide</tt>
+** <b>Or</b> load <tt>recentdepart</tt> and <tt>/set recdep_use_hideshow ON</tt> to only hide lines that recentdepart would hide, instead of ignoring them
+** (Make sure you <tt>/unignore</tt> a previous ignore rule if you want to try hiding instead)
+* <tt>trackbar-soliton</tt> on that page has been modified to dynamically change the trackbar width if you change your window size (to match the full screen width)
+* <tt>typofix</tt> is a just slightly updated port of the typofix script, which allows Irssi to ''apply'' corrections if someone uses a Perl-style <tt>s//</tt> replacement command to correct a mistake in his last line (sometimes seen on geek IRC channels)
+
+==New way to ignore activity notification== 
+<tt>/ignore</tt> now adds a new switch <TT>NO_ACT</TT> that can be used to ignore activity notifications (it does not ignore the message)
+This can be used to better control which events should notify you, in addition to the <tt>activity_hide_level</tt> and <tt>activity_hide_targets</tt> settings.
+''TODO: add more details and a nice example here!''
+
+==Splitting of long messages== 
+if you had previously used one of the <tt>splitlong</tt> scripts to automatically split up long messages (instead of them silently getting truncated for receivers), that functionality is now built into Irssi
+
+=Pretty scripts / themes= 
+===Themes=== 
+The first 256 colour Irssi theme was done by [http://myrtti.fi Myrtti] . You can get it at
+http://myrtti.fi/irssi/roses2014.theme
+<br/><img src="https://farm6.staticflickr.com/5590/14845473006_d65d51e631.jpg" caption="Roses2014 by Myrtti" link="https://flic.kr/p/oBQVV9" /><br/>
+
+===Nick colouring script for 256 colours=== 
+There is a nick colouring script for 256-colour Irssi on
+http://anti.teamidiot.de/static/nei/*/Code/Irssi/ called nickcolor_expando.pl You can use it together with nm2.pl to replace your old nm.pl Installation (if you want dynamically right aligned nicks), or you can use it standalone by doing
+
+<code>
+/format pubmsg {pubmsgnick $2 {pubnick $nickcolor$0}}$1
+</code>
+
+as noted in the instructions when you view the script with a plain text viewer of your choice.
+
+You should configure a set of colours that you want to use, for '''example''' by doing the following. This is just an example, please choose your own colours with the help of <tt>/cubes</tt> and <tt>/neatcolor colors</tt>
+
+<tt>/neatcolor colors add r X66 R X67 X6L X37 X3D X36 X4C X46 X5C X56 X6J X47 X5D X6K X6D X57 X6E X5E X4E X4K X4J X5J X4D X3C X4I y X4O X26 X2D X2C X3I X3O X2J X3P X3J X16 X1C X2I X1I X1O X1P g G X1D X1J X1Q X2R X2K X3K X3Q X2Q X2P X17 X1E X1L X1K X1R X1S c X1M X1N X1T C X28 X2E X18 X1F X19 X1G X1A X1B X1H X2N X2H B X3H X3N X2M X2G X2A X2F X2L X3L X3F X4M X3M X3G X29 X11 X12 X23 X25 X24 X13 X14 b X15 X2B X4N X22 M X45 X5B X6A X5A X5H X3B X4H X3A X4G X39 X4F X5L X5N X21 X53 X52 X34 X35 X55 X65 X6B X4B X4A X48 X5G X6H X5M X6M X6N X38 X54 X51 X69 X68 X59 X5F X6F X58 X49 X6G X27 X3E X4L</tt>
+
+nickcolor_expando can further be extended with colorize_nicks to colour nicks inside the message texts.
+
+<br/><img src="http://anti.teamidiot.de/static/nei/nicklist.png" width="480" height="330" /><br/>
+=Compiling / Installing= 
+''To be extended... maybe by you?''
+Most distributions won't have a irssi 0.8.17-rc2 package yet, so you may need to compile Irssi yourself. On some shells or servers where you only have a user account, compiling '''might still be possible'''. It depends on whether they have a compiler and the Perl development files installed (it should work on most *BSD installations)
+
+Most distributions can automatically install the prerequisites needed to build a program that had been packaged before, so please run these commands as admin:
+<br/><tt>yum install yum-utils; yum-builddep irssi</tt>
+<br/><tt>apt-get build-dep irssi</tt>
+<br/><tt>zypper si -d irssi</tt>
+
+If you only have user level access on some server/shell, you can still try to unpack the rc2 tarball and see if it can be configured/compiled there. You can also '''prepare such a tarball yourself''' from git sources if you have a local Linux box with root access.
+==Distribution packages== 
+On SuSE, you can go to [http://software.opensuse.org/package/irssi-snapshot their software page] and click on Unstable / 1-click-install to try the new Irssi
+
+Debian <tt>experimental</tt> users will also find irssi by doing
+<br/><tt>apt-get -t experimental install irssi</tt>
+==Compiling from Git== 
+If you can, try the latest and greatest Irssi from Git. This will require you have the <tt>git</tt> program installed. You can install git as Admin with <tt>yum install git</tt>, <tt>zypper in git</tt>, <tt>apt-get install git</tt> depending on your distribution.
+To create the configure script, you will also need to have the GNU autotools and lynx present.
+Here are some recipes to install it:
+<br/><tt>apt-get install build-essential automake autoconf libtool lynx</tt>
+<br/><tt>yum install automake autoconf libtool lynx</tt>
+<br/><tt>zypper in automake autoconf libtool lynx</tt>
+
+Next, download the Irssi sources from git by doing
+<br/><tt>git clone https://github.com/irssi/irssi.git</tt>
+
+Then, change into the irssi directory by doing
+<br/><tt>cd irssi</tt>
+
+Now you need to create the configure script, this is done by running
+<br/><tt>./autogen.sh</tt>
+
+Now it should be possible to compile irssi with <tt>make && sudo make install</tt>
+
+===Using true colours (24bit colours)=== 
+If you want to enable true colour support, run <tt>./configure --enable-true-color</tt> before doing <tt>make</tt>
+
+===Scripting (Perl) doesn't work=== 
+If Perl scripting isn't available in your self-compiled irssi, you may need to install the perl development files:
+<br/><tt>apt-get install libperl-dev</tt>
+
+===Preparing a tarball from git=== 
+Just run
+<br/><tt>make dist</tt>
+to create a tar ball that you '''might''' be able to unpack and compile on a shared host, if it has the C compiler and glib files installed (but not git/autotools/etc.)
+
+===Sample ./configure output:=== 
+<pre>
+Building text frontend ........... : yes, using terminfo
+Building irssi bot ............... : no
+Building irssi proxy ............. : no
+Building with module support ..... : yes
+Building with Perl support ....... : module
+Perl library directory ........... : /usr/lib/perl5/x86_64-linux-thread-multi
+Install prefix ................... : /usr/local
+
+Building with IPv6 support ....... : yes
+Building with SSL support ........ : yes
+Building with 64bit DCC support .. : yes
+Building with garbage collector .. : no
+Building with DANE support ....... : no
+Building with true color support.. : yes
+
+If there are any problems, read the INSTALL file.
+</pre>
+
+
+==Using the rc2 tarball== 
+might be slightly easier. After downloading [http://irssi.org/files/irssi-0.8.17-rc2.tar.gz irssi-0.8.17-rc2.tar.gz] , you can unpack it with
+
+<br/><tt>tar xzvf irssi-0.8.17-rc2.tar.gz</tt>
+then
+<br/><tt>cd irssi-0.8.17-rc2</tt>
+and run <tt>./configure</tt> followed by <tt>make</tt> and <tt>sudo make install</tt>
+
+If your system is missing some files and you don't have root access, that is often too involved to solve I'm afraid ''If you have any good tips, please add them here!''
+
+===User directory Install (for example on shared host)=== 
+you can use the command
+<br/><tt>./configure --prefix=$HOME</tt>
+
+followed by <tt>make && make install</tt> to install Irssi into your <tt>~/bin</tt> directory. This may be useful if you don't have root access or prefer a user level install over a system wide install.
+
+===Running the new Irssi after successful install=== 
+normally, <tt>/usr/local/bin</tt> is in your path, so just type <tt>irssi</tt> to get you started. To upgrade irssi to the new binary, you can use
+
+<br/><tt>/upgrade /usr/local/bin/irssi</tt>
+
+If you installed to your home folder, use <tt>/upgrade /home/youruser/bin/irssi</tt> instead.
+
+Note: SSL will get disconnected on <tt>/upgrade</tt>
+
+=Troubleshooting= 
+Terminal capabilities are specified using a function called Terminfo. This is a very arcane and confusing concept and I'm really sorry if you have to deal with it. Irssi will consult terminfo to find out about the number of colours (8/16/256) supported by your terminal as well as reverse and italics support and a few other things like background colours for status bars (that's why wrong TERM can cause colour bleed)
+==Colour Issues== 
+''To be extended... maybe by you?''
+Colour issues are mostly caused by wrong TERM values. please <tt>echo $TERM</tt> on your shell before you start Irssi, it should '''end with''' <tt>-256color</tt>. Examples: xterm-256color, gnome-256color, rxvt-unicode-256color, screen-256color.
+Inside screen or tmux, TERM '''must''' be <tt>screen-256color</tt>. However, it is also important that TERM is correct '''before''' you attach to your tmux or screen!
+
+Another setting that can conflict with colours is <tt>mirc_blink_fix</tt>. You must <tt>/set mirc_blink_fix off</tt> or otherwise background colours are '''limited to 8'''
+
+
+===PuTTY=== 
+under your profile preferences, go to:
+Settings -> Connection > Data > Terminal-type string
+and set it to <tt>putty-256color</tt> (or <tt>xterm-256color</tt>.
+<br/><img src="http://blog.sanctum.geek.nz/wp-content/uploads/2012/12/putty-term-setting.png" /><br/>
+
+===The original XTerm=== 
+add to your <tt>~/.Xresources</tt>:
+<tt>xterm.termName: xterm-256color</tt>
+and run <tt>xrdb -merge ~/.Xresources</tt>
+
+===Gnome Terminal and variants*=== 
+<span>*</span> '''sakura, gnome terminator, Lilyterm, ROXTerm, evilvte, gnome termit, termite, tilda, stjerm, tinyterm, gtkterm, ...'''
+Unfortunately there is a bug in these terminals so they can't be configured. The gnome-terminal and lubvte developer states in [https://bugzilla.gnome.org/show_bug.cgi?id=115750 this bug report] that it is not necessary to be able to configure this variable in the terminal. That's why a lot of ugly hacks have been developed. They are usually something like this, in your <tt>~/.bashrc</tt>
+<pre>
+if [ "$TERM" = xterm -a "$COLORTERM" = gnome-terminal ]; then
+   TERM=vte-256color
+fi
+</pre>
+This is '''NOT''' the suggested way to configure <TT>$TERM</TT> properly, but you may have no choice if you want to use a terminal which does not offer configurability of this variable.
+
+===GNU Screen specific=== 
+add this line to your <tt>~/.screenrc</tt>:
+<code>
+term screen-256color
+</code>
+
+===tmux specific=== 
+use this command in your <tt>~/.tmux.conf</tt>
+<tt>set -g default-terminal "screen-256color"</tt>
+
+==Italics problems== 
+''To be extended... maybe by you?''
+
+Although some terminals may support italics, sometimes it is not correctly written down in their terminfos. <tt>xterm</tt> supports italics starting with version 307, but its terminfo might still be outdated on the '''server''' if you are using it through <tt>ssh</tt>. To update the terminfo, download [http://invisible-island.net/xterm/ xterm] and copy the "terminfo" file inside the archive to your server. Then run
+<tt>tic -x ./terminfo</tt> on it to install the updated terminfos.
+
+Most annoyingly, the <tt>screen</tt> terminfo incorrectly encodes italics as reverse, and does not encode italics at all. This causes issues with <tt>tmux</tt>. Please search the tmux [http://sourceforge.net/p/tmux/tmux-code/ci/master/tree/FAQ FAQ] for "italics" and follow the instructions there (it also involves editing and recompiling the terminfo file with <tt>tic</tt>)
+
+===Checking if your TERMINAL supports italics=== 
+use this bash command:
+<br/><tt>printf '\e&#91;3m%s\e&#91;23m\n' testing</tt>
+
+if you get italic ''testing'' -- congrats, your term can display italics. If not :-( switch to another terminal
+
+===Confirming if TERMINFO supports italics=== 
+use this bash command:
+<br/><tt>tput sitm; echo testing; tput ritm</tt>
+
+if you get italic ''testing'' -- congrats, your terminfo also knows that your TERM can display italics. If not :-( you may need to fix it up.
+Manual way:
+<br/><tt>infocmp -x -1 > myterminfo</tt>
+
+open the file with your favourite editor
+add the two lines:
+<br/><tt> ritm=\E&#91;23m, </tt>
+<br/><tt> sitm=\E&#91;3m, </tt>
+
+into the proper places
+save and recompile with
+<br/><tt>tic -x ./myterminfo</tt>
+
+=Question & Answer section= 
+''Please add your questions here...''
