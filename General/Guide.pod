@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 =head1 Guide To Irssi Scripting.
 
 X<begin header>
