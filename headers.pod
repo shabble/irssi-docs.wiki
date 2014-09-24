@@ -70,13 +70,11 @@ Juerd <juerd@juerd.nl>
 
 =over 4
 
-=item [[The other proposal|http://strugglers.net/~dgl/irssi.html]]
+=item * [[The official Irssi site|http://irssi.org/]]
 
-=item [[The official Irssi site|http://irssi.org/]]
+=item * [[Home of this document|http://juerd.nl/irssi/]]
 
-=item [[Home of this document|http://juerd.nl/irssi/]]
-
-=item [[Huge Irssi script archive|http://scripts.irssi.de/]]
+=item * [[Irssi script archive|http://scripts.irssi.org/]]
 
 =back
 
