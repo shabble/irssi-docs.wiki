@@ -258,7 +258,7 @@ usage, but there is always the change of it going wrong.
 
 Should you find yourself in this situation, the only real option is to use an
 actual command, via the
-C<[[command_bind|Irssi#wiki-command_bind_$cmd,_$func,_$category]]> function.  This is
+[[<tt>command_bind</tt>|Irssi#wiki-command_bind]] function.  This is
 around the point it starts becoming worth writing a script, rather than ad-hoc
 commandline-pokery, however.
 
@@ -345,7 +345,7 @@ The C<use vars qw($VERSION %IRSSI)> defines two global variables, which are then
 set below to the appropriate values. As described in the comment above, the
 C<our $VERSION = '0.1';> form is preferred.
 
-C<use Irssi> tells the script to make the various [[Irssi]] support functions
+C<use Irssi> tells the script to make the various [[I&zwnj;rssi|Irssi]] support functions
 available.  Additional parameters passed here as a list with C<qw/.../> or
 C<('...', '...', ...)> can be used to import functions into the current script
 namespace.
@@ -675,7 +675,7 @@ To get around this, the format is temporarily altered to a parse-friendly versio
 the data printed, and then the format reverted.
 
 The current format template can be extracted from the theme object via
-C<[[Irssi::current_theme->get_format($module, $tag)|theme#wiki-get_format]]>.
+[[<tt>Irssi::current_theme-&gt;get_format($module, $tag)</tt>|theme#wiki-get_format]].
 
 The link above gives a list of the possible modules. The C<$tag> variable is the
 name of the format itself, such as C<chansetup_header> or C<script_not_loaded>.
@@ -737,8 +737,8 @@ During registration, a list of the parameters must also be specified.  Once spec
 it cannot be changed without restarting Irssi, so be warned.
 
 After registration, your script can simply listen for signals with
-[[Irssi::signal_add|Irssi#wiki-signal_add_$sig_name,_$func]], or generate them for
-others to handle with [[Irssi::signal_emit|Irssi#wiki-signal_emit_$sig_name,_@params]]
+[[Irssi::signal_add|Irssi#wiki-signal_add]], or generate them for
+others to handle with [[Irssi::signal_emit|Irssi#wiki-signal_emit]]
 
 For example:
 
@@ -943,7 +943,7 @@ A much better alternative is to use Irssi's inbuilt settings mechanism to allow
 users to set these parameters from within Irssi, as well as to C</SAVE> their
 settings for subsequent invocations.
 
-See [[Irssi#wiki-Settings]] for the full details of what setting data-types are
+See [[Irssi/Settings|Irssi#wiki-Settings]] for the full details of what setting data-types are
 available.
 
 =head4 Detecting Changes in Settings
@@ -993,7 +993,7 @@ optionally prepended with a C<+> or C<->, and C<size> - a type representing a
 number of bytes, typically in the form of a number followed by a suffix
 such as "g[bytes]" or "k[bytes]".
 
-See [[Irssi#wiki-Settings]] for more comprehensive information.
+See [[Irssi/Settings|Irssi#wiki-Settings]] for more comprehensive information.
 
 =head3 Use Subcommands to Group Script Functionality
 
@@ -1036,7 +1036,7 @@ The following example demonstrates how to use subcommands from within a script:
 =head3 Use Existing Formats for Consistency
 
 Unfortunately, the C<printformat()> functions provided in the
-[[Irssi|irssi]], [[Irssi::Server|iserver]], [[Irssi::UI::Window]], and
+[[I&zwnj;rssi|Irssi]], [[Irssi::Server|Server]], [[Irssi::UI::Window|UI::Window]], and
 [[Irssi::Windowitem|windowitem]] objects are written in such a way that
 they can only access formats created by the scripts that contain them.
 
