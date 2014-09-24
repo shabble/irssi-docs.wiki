@@ -2,7 +2,7 @@
 
 These have been extracted automatically from the Irssi source via L<a script|https://github.com/shabble/irssi-docs/blob/master/parse_xsfuncs.pl>
 and may not be 100% accurate or useful.  In most cases, useful ones have been
-documented elsewhere on this wiki, try starting at [[Irssi]].
+documented elsewhere on this wiki, try starting at [[I&zwnj;rssi|Irssi]].
 
 Functions marked with a C<*> prefix, especially the C<*::(de)?init> funcions,
 are unlikely to be of any use in normal scripting, and will probably remain
