@@ -146,7 +146,7 @@ X<end header>
      like DCC and flood protect)
 
 
-See L<http://irssi.org/documentation/design> [[../img/external_link.png]] for additional details
+See L<http://irssi.org/documentation/design> [[img/external_link.png]] for additional details
 
 =head3 Filesystem Layout
 
@@ -175,7 +175,7 @@ See L<http://irssi.org/documentation/design> [[../img/external_link.png]] for ad
 
 =end text
 
-[[../img/module-hierarchy.png]]
+[[https://cloud.githubusercontent.com/assets/5665186/4388261/f5157ebe-43e8-11e4-8786-47ddfb75343b.png]]
 
 Irssi is designed to be somewhat modular, so that different frontends can be
 attached to the IRC client bits for people who like shiney windows, and suchlike.
