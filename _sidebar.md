@@ -1,7 +1,7 @@
 ## Useful Links
 
 * [[Home]]
-* [[Irssi]]
+* [[I&zwnj;rssi|Irssi]]
 * [[Class Index|classindex]]
 * [[Signals]]
 * [[Formats]]
