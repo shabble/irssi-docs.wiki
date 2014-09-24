@@ -23,3 +23,157 @@
 =item * [[Irssi Settings|http://irssi.org/documentation/settings]][[img/external_link.png]]
 
 =back
+
+=head3 Navigation
+
+=over
+
+=item Informational
+
+=over
+
+=item * [[Home]]
+
+=item * [[Guide]]
+
+=item * [[headers]]
+
+=item * [[I&zwnj;rssi|Irssi]]
+
+=item * [[Signals]]
+
+=item * [[Theme]]
+
+=item * [[complete_themes]]
+
+=item * [[Formats]]
+
+=item * [[Internals]]
+
+=item * [[Module]]
+
+=item * [[Contributions]]
+
+=item * [[xsfuncs_args]]
+
+=item * [[all_signals]]
+
+=item * [[Class Index|classIndex]]
+
+=item * [[Usage]]
+
+=back
+
+
+=item Other
+
+=over
+
+=item * [[Config]]
+
+=item * [[InputSystem]]
+
+=item * [[Notes-256-Colour]]
+
+=item * [[UIOverview]]
+
+=back
+
+
+=item [[I&zwnj;rssi|Irssi]]
+
+=over
+
+=item * [[Channel]]
+
+=item * [[Chatnet]]
+
+=item * [[Command]]
+
+=item * [[Ignore]]
+
+=item * [[Irc]]
+
+=item * [[Log]]
+
+=item * [[Logitem]]
+
+=item * [[Nick]]
+
+=item * [[Query]]
+
+=item * [[Rawlog]]
+
+=item * [[Reconnect]]
+
+=item * [[Script]]
+
+=item * [[Server]]
+
+=item * [[TextUI]]
+
+=item * [[UI]]
+
+=item * [[Windowitem]]
+
+=back
+
+
+=item [[Irssi::Irc|Irc]]
+
+=over
+
+=item * [[Ban]]
+
+=item * [[Client]]
+
+=item * [[Dcc]]
+
+=item * [[Channel|Irc::Channel]]
+
+=item * [[Server|Irc::Server]]
+
+=item * [[Notifylist]]
+
+=back
+
+
+=item [[Irssi::UI|UI]]
+
+=over
+
+=item * [[Process]]
+
+=item * [[TextDest]]
+
+=item * [[Theme]]
+
+=item * [[Server|UI::Server]]
+
+=item * [[Window|UI::Window]]
+
+=back
+
+
+=item [[Irssi::TextUI|TextUI]]
+
+=over
+
+=item * [[Line]]
+
+=item * [[LineCache]]
+
+=item * [[LineInfo]]
+
+=item * [[MainWindow]]
+
+=item * [[StatusbarItem]]
+
+=item * [[TextBuffer]]
+
+=item * [[TextBufferView]]
+
+=back
+
+
+=back
