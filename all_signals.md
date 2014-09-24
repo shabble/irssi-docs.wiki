@@ -17,6 +17,7 @@ signals.
 * `"channel created"`
 * `"channel destroyed"`
 * `"channel joined"`
+* `"channel mode changed"`
 * `"channel rejoin new"`
 * `"channel sync"`
 * `"channel wholist"`
