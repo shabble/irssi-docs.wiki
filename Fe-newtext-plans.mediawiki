@@ -1,0 +1,18 @@
+=Plans for the fe-text rewrite= 
+* change the core theme engine to keep around the format and arguments
+** cache the presentation
+* keep a reference to the data structures around in {{print text}}
+** make it possible to reference the time value
+** make {{TextDest}} editable
+* reference the data in the {{LineInfo}} records
+** supports better querying when rewriting the TextBuffer history
+** nick, target, etc. would still be accessible
+* rewrite the {{MainWindows}} and reparenting code
+** but keep the TextBufferView intact
+** easier to implement vertical splits
+* rewrite the terminal drawing engine
+** also get rid of curses altogether
+* teach the theme / format engine new tricks
+** $[$variable]0 -- variable alignment
+** ${[-10]$0$1} -- compound alignment
+** ${($0,$1)expando} -- variable passing to expandos?
