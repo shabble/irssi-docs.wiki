@@ -1,4 +1,3 @@
-
 =head1 NAME
 
 Irssi header specification
@@ -6,12 +5,11 @@ Irssi header specification
 =head1 SYNOPSIS
 
     use strict;
-    use vars qw($VERSION %IRSSI);
 
     # header begins here
     use Irssi 20020120.0250 ();
-    $VERSION = "123";
-    %IRSSI = (
+    our $VERSION = "123";
+    our %IRSSI = (
         authors     => "J. Doe, A. U. Thor",
 	contact     => "jdoe\@user.org, a.u.thor\@a.galaxy.far.away",
         name        => "Foo",
@@ -26,7 +24,7 @@ Irssi header specification
 
 =head1 DESCRIPTION
 
-This module and sample implementation defina a standardized header format for
+This module and sample implementation define a standardized header format for
 Irssi scripts.  Another header format was already proposed, but I thought it
 would be better if Irssi could use the data, and the info was completely
 perl-executable. Also, i wanted $VERSION to be parsed in the same fashion it is
