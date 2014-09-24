@@ -43,7 +43,7 @@ a wiki, in the hope other people will contribute.
 =head2 Where to Start
 
 Currently, the best place to get started is by reading the [[Guide]] page, or
-beginning with the [[Irssi]] module document which contains much of the scripting
+beginning with the [[I&zwnj;rssi|Irssi]] module document which contains much of the scripting
 functionality and links to other items.
 
 For those who are looking for documentation on [[Signals]], an annotated list is
@@ -81,7 +81,7 @@ style code snippets.
 
 =head3 API Documents
 
-Those looking for the API may with start with the [[Irssi]] article, whose
+Those looking for the API may with start with the [[I&zwnj;rssi|Irssi]] article, whose
 namespace contains much of the scripting API, and has links to nearly all
 of the other objects it refers to.
 
