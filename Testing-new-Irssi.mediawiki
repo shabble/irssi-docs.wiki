@@ -1,4 +1,3 @@
-Canonical document can be found at http://irssi-docs.wikispaces.com/Testing-new-Irssi
 
 =Testing new Irssi= 
 Hi and thanks for your interest in Irssi 0.8.17. To make it better, please try it.
@@ -9,7 +8,7 @@ If you haven't installed the new Irssi yet and need help in doing so, check belo
 
 ==Verifying the colours== 
 Once you've launched the new Irssi, you can use <tt>/cubes</tt> to review the colours. The output should look like this:
-<br/><img src="http://irssi-docs.wikispaces.com/file/view/irssi-cubes.png/517968564/514x328/irssi-cubes.png" width="514" height="328" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387271/d2491b60-43da-11e4-8316-15a2e84b0873.png" width="514" height="328" /><br/>
 If you don't have the <tt>/cubes</tt> script yet, because you want to continue using your old config, you can go to
 http://anti.teamidiot.de/static/nei/*/Code/Irssi/ , open the file cubes-alias.txt and copy&paste the content (as one single line) into your Irssi window. Then you will have it.
 
@@ -25,7 +24,7 @@ Irssi can support true colour display, however this also requires support in the
 <tt>/exec - wget -qO- http://anti.teamidiot.de/static/nei/banner.ans</tt>
 
 You also need to <tt>/set colors_ansi_24bit on</tt> to tell Irssi that your terminal will support these codes. If it works, it should look like this:
-<br/><img src="http://anti.teamidiot.de/static/nei/banner.png" width="499" height="298" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387267/d2401f24-43da-11e4-8753-666ea552580a.png" width="499" height="298" /><br/>
 If you disable the setting, Irssi will try to approximate the colours with 256 colours instead.
 
 In case your terminal does not support true colour codes, it might result in the most weird effects, possibly including blinking texts etc. You can always turn off the <tt>colors_ansi_24bit</tt> setting again in that case.
@@ -37,7 +36,7 @@ Inside themes, the 24bit colours are likewise accessible by prefixing the HTML-s
 Italics is another "new" text attribute that can be used in chats in two ways: Either by using the mIRC-style <tt>Ctrl+]</tt> shortcut to add this formatting code (this may again be removed by the server when channel mode <tt>+c</tt> is enabled), or by surrounding the <tt>/word/</tt> with slashes. To enable the <tt>//</tt> syntax, you need to do <tt>/set emphasis_italics on</tt>
 
 Example:
-<br/><img src="http://irssi-docs.wikispaces.com/file/view/irssi-italics.png/517970390/435x217/irssi-italics.png" width="435" height="217" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387269/d243f6c6-43da-11e4-98b4-b5a9553b371c.png" width="435" height="217" /><br/>
 Italics is not supported by all terminals. Some terminals may support it, but it is not correctly specified in their terminfo. In that case <a href="#Italics_problems>Troubleshooting</a> may help. Inside themes, italics can be used with the <TT>%I</TT> format
 
 ==Testing the rewrite of buffer history features== 
@@ -65,7 +64,7 @@ if you had previously used one of the <tt>splitlong</tt> scripts to automaticall
 ===Themes=== 
 The first 256 colour Irssi theme was done by [http://myrtti.fi Myrtti] . You can get it at
 http://myrtti.fi/irssi/roses2014.theme
-<br/><img src="https://farm6.staticflickr.com/5590/14845473006_d65d51e631.jpg" caption="Roses2014 by Myrtti" link="https://flic.kr/p/oBQVV9" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387270/d24911ce-43da-11e4-8d59-f3a14c95d790.jpg" caption="Roses2014 by Myrtti" link="https://flic.kr/p/oBQVV9" /><br/>
 
 ===Nick colouring script for 256 colours=== 
 There is a nick colouring script for 256-colour Irssi on
@@ -83,7 +82,7 @@ You should configure a set of colours that you want to use, for '''example''' by
 
 nickcolor_expando can further be extended with colorize_nicks to colour nicks inside the message texts.
 
-<br/><img src="http://anti.teamidiot.de/static/nei/nicklist.png" width="480" height="330" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387268/d241f650-43da-11e4-9b66-db1f2decfd6b.png" width="480" height="330" /><br/>
 =Compiling / Installing= 
 ''To be extended... maybe by you?''
 Most distributions won't have a irssi 0.8.17-rc2 package yet, so you may need to compile Irssi yourself. On some shells or servers where you only have a user account, compiling '''might still be possible'''. It depends on whether they have a compiler and the Perl development files installed (it should work on most *BSD installations)
@@ -190,7 +189,7 @@ Another setting that can conflict with colours is <tt>mirc_blink_fix</tt>. You m
 under your profile preferences, go to:
 Settings -> Connection > Data > Terminal-type string
 and set it to <tt>putty-256color</tt> (or <tt>xterm-256color</tt>.
-<br/><img src="http://blog.sanctum.geek.nz/wp-content/uploads/2012/12/putty-term-setting.png" /><br/>
+<br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387266/d20fc950-43da-11e4-865b-02ffa7cb9573.png" /><br/>
 
 ===The original XTerm=== 
 add to your <tt>~/.Xresources</tt>:
