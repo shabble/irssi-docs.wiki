@@ -26,22 +26,26 @@ changes made by the user loading your theme.
 
 =head2 Misc
 
+```perl
+# default foreground color (%N) - -1 is the "default terminal color"
+default_color = "-1";
 
-  # default foreground color (%N) - -1 is the "default terminal color"
-  default_color = "-1";
-
-  # print timestamp/servertag at the end of line, not at beginning
-  info_eol = "false";
+# print timestamp/servertag at the end of line, not at beginning
+info_eol = "false";
+```
 
 =head2 Replacements
 
-  # these characters are automatically replaced with specified color
-  # (dark grey by default)
-  replaces = { "[]=" = "%K$*%n"; };
+```perl
+# these characters are automatically replaced with specified color
+# (dark grey by default)
+replaces = { "[]=" = "%K$*%n"; };
+```
 
 =head2 Abstracts
 
-  abstracts = {
+```perl
+abstracts = {
 
   ##
   ## generic
@@ -281,15 +285,19 @@ changes made by the user loading your theme.
   sb_act_hilight = "%M$*";
   # hilight with specified color, $0 = color, $1 = text
   sb_act_hilight_color = "$0$1-%n";
-  };
+};
+```
+
 
 =head2 Formats
+
 
 =head3 C<fe-common/irc/dcc>
 
 =for html <a name="fe-common-irc-dcc" />
 
-  formats = {
+```perl
+formats = {
   "fe-common/irc/dcc" = {
     own_dcc = "{dccownmsg dcc {dccownnick $1}}$2";
     own_dcc_action = "{dccownaction_target $0 $1}$2";
@@ -339,11 +347,13 @@ changes made by the user loading your theme.
     dcc_server_started = "{dcc  DCC SERVER started on port {hilight $0}}";
     dcc_server_closed = "{dcc  DCC SERVER on port {hilight $0} closed}";
   };
+```
 
 =head3 C<fe-common/irc/notifylist>
 
 =for html <a name="fe-common-irc-notifylist" />
 
+```perl
   "fe-common/irc/notifylist" = {
     notify_join = "{nick $0} [$1@$2] [{hilight $3}] has joined to $4";
     notify_part = "{nick $0} has left $4";
@@ -354,11 +364,13 @@ changes made by the user loading your theme.
     notify_list = "$0: $1 $2";
     notify_list_empty = "The notify list is empty";
   };
+```
 
 =head3 C<fe-common/core>
 
 =for html <a name="fe-common-core" />
 
+```perl
   "fe-common/core" = {
     line_start = "{line_start}";
     line_start_irssi = "{line_start}{hilight Irssi:} ";
@@ -569,9 +581,11 @@ changes made by the user loading your theme.
     completion_line = "%#$[10]0 $[!40]1 $2";
     completion_footer = "";
   };
+```
 
 =head3 C<fe-text>
 
+```perl
   "fe-text" = {
     lastlog_too_long = "/LASTLOG would print $0 lines. If you really want to print all these lines use -force option.";
     lastlog_count = "{hilight Lastlog}: $0 lines";
@@ -610,11 +624,13 @@ changes made by the user loading your theme.
     paste_warning = "Pasting $0 lines to $1. Press Ctrl-K if you wish to do this or Ctrl-C to cancel.";
     paste_prompt = "Hit Ctrl-K to paste, Ctrl-C to abort?";
   };
+```
 
 =head3 C<fe-common/perl>
 
 =for html <a name="fe-common-perl" />
 
+```perl
   "fe-common/perl" = {
     script_not_found = "Script {hilight $0} not found";
     script_not_loaded = "Script {hilight $0} is not loaded";
@@ -626,11 +642,13 @@ changes made by the user loading your theme.
     script_list_footer = "";
     script_error = "{error Error in script {hilight $0}:}";
   };
+```
 
 =head3 C<fe-common/irc>
 
 =for html <a name="fe-common-irc" />
 
+```perl
   "fe-common/irc" = {
     netsplit = "{netsplit Netsplit} {server $0} <-> {server $1} quits: $2";
     netsplit_more = "{netsplit Netsplit} {server $0} <-> {server $1} quits: $2 (+$3 more, use /NETSPLIT to show all of them)";
@@ -738,3 +756,4 @@ changes made by the user loading your theme.
     accept_list = "Accepted users: {hilight $0}";
   };
 };
+```
