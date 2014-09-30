@@ -1,4 +1,3 @@
-
 =Testing new Irssi= 
 Hi and thanks for your interest in Irssi 0.8.17. To make it better, please try it.
 ''Please contribute to this wiki post if you can.''
@@ -100,10 +99,10 @@ Debian <tt>experimental</tt> users will also find irssi by doing
 <br/><tt>apt-get -t experimental install irssi</tt>
 ==Compiling from Git== 
 If you can, try the latest and greatest Irssi from Git. This will require you have the <tt>git</tt> program installed. You can install git as Admin with <tt>yum install git</tt>, <tt>zypper in git</tt>, <tt>apt-get install git</tt> depending on your distribution.
-To create the configure script, you will also need to have the GNU autotools and lynx present.
+To create the configure script, you will also need to have the GNU autotools and lynx present. On Red Hat systems, you may need to add perl-core as well.
 Here are some recipes to install it:
 <br/><tt>apt-get install build-essential automake autoconf libtool lynx</tt>
-<br/><tt>yum install automake autoconf libtool lynx</tt>
+<br/><tt>yum install automake autoconf libtool lynx perl-core</tt>
 <br/><tt>zypper in automake autoconf libtool lynx</tt>
 
 Next, download the Irssi sources from git by doing
