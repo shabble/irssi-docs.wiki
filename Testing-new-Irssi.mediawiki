@@ -84,14 +84,14 @@ nickcolor_expando can further be extended with colorize_nicks to colour nicks in
 <br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387268/d241f650-43da-11e4-9b66-db1f2decfd6b.png" width="480" height="330" /><br/>
 =Compiling / Installing= 
 ''To be extended... maybe by you?''
-Most distributions won't have a irssi 0.8.17-rc2 package yet, so you may need to compile Irssi yourself. On some shells or servers where you only have a user account, compiling '''might still be possible'''. It depends on whether they have a compiler and the Perl development files installed (it should work on most *BSD installations)
+Most distributions won't have a irssi 0.8.17 package yet, so you may need to compile Irssi yourself. On some shells or servers where you only have a user account, compiling '''might still be possible'''. It depends on whether they have a compiler and the Perl development files installed (it should work on most *BSD installations)
 
 Most distributions can automatically install the prerequisites needed to build a program that had been packaged before, so please run these commands as admin:
 <br/><tt>yum install yum-utils; yum-builddep irssi</tt>
 <br/><tt>apt-get build-dep irssi</tt>
 <br/><tt>zypper si -d irssi</tt>
 
-If you only have user level access on some server/shell, you can still try to unpack the rc2 tarball and see if it can be configured/compiled there. You can also '''prepare such a tarball yourself''' from git sources if you have a local Linux box with root access.
+If you only have user level access on some server/shell, you can still try to unpack the irssi 0.8.17 tarball and see if it can be configured/compiled there. You can also '''prepare such a tarball yourself''' from git sources if you have a local Linux box with root access.
 ==Distribution packages== 
 On SuSE, you can go to [http://software.opensuse.org/package/irssi-snapshot their software page] and click on Unstable / 1-click-install to try the new Irssi
 
@@ -149,12 +149,12 @@ If there are any problems, read the INSTALL file.
 </pre>
 
 
-==Using the rc2 tarball== 
-might be slightly easier. After downloading [http://irssi.org/files/irssi-0.8.17-rc2.tar.gz irssi-0.8.17-rc2.tar.gz] , you can unpack it with
+==Using the tarball== 
+might be slightly easier. After downloading [http://irssi.org/files/irssi-0.8.17.tar.gz irssi-0.8.17.tar.gz] , you can unpack it with
 
-<br/><tt>tar xzvf irssi-0.8.17-rc2.tar.gz</tt>
+<br/><tt>tar xzvf irssi-0.8.17.tar.gz</tt>
 then
-<br/><tt>cd irssi-0.8.17-rc2</tt>
+<br/><tt>cd irssi-0.8.17</tt>
 and run <tt>./configure</tt> followed by <tt>make</tt> and <tt>sudo make install</tt>
 
 If your system is missing some files and you don't have root access, that is often too involved to solve I'm afraid ''If you have any good tips, please add them here!''
