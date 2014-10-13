@@ -97,6 +97,17 @@ On SuSE, you can go to [http://software.opensuse.org/package/irssi-snapshot thei
 
 Debian <tt>experimental</tt> users will also find irssi by doing
 <br/><tt>apt-get -t experimental install irssi</tt>
+
+Arch Linux has updated package as well
+
+There are Fedora 21 Packages in the Fedora build system
+
+Solaris OpenCSW is already up to date as well
+==Unofficial packages==
+There are unofficial Ubuntu/Debian/Suse packages available on http://download.opensuse.org/repositories/home:/ailin_nemui:/irssi/
+
+Cygwin builds are available on https://github.com/coreb1te/irssi-for-windows
+
 ==Compiling from Git== 
 If you can, try the latest and greatest Irssi from Git. This will require you have the <tt>git</tt> program installed. You can install git as Admin with <tt>yum install git</tt>, <tt>zypper in git</tt>, <tt>apt-get install git</tt> depending on your distribution.
 To create the configure script, you will also need to have the GNU autotools and lynx present. On Red Hat systems, you may need to add perl-core as well.
