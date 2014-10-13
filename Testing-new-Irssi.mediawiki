@@ -45,7 +45,7 @@ http://anti.teamidiot.de/static/nei/*/Code/Irssi/ to demonstrate this new abilit
 ** Configure the colour with <tt>/set dim_nicks_color</tt>
 ** To use italics (if supported by terminal), set it to: <TT>%I$*%I</TT>
 * <tt>hideshow</tt> can remove (hide) and restore lines that you want to hide, for example JOINS/PARTS/QUITS. It can optionally work together with a modified <tt>recentdepart</tt> script to act as a "smart filter" of only hiding ''some'' joins/parts.
-** To enable it, <tt>/set hideshow_level JOINS PARTS QUITS</tt> and toggle the hiddden lines with <tt>/toggle hideshow_hide</tt>
+** To enable it, <tt>/set hideshow_level JOINS PARTS QUITS</tt> and toggle the hidden lines with <tt>/toggle hideshow_hide</tt>
 ** <b>Or</b> load <tt>recentdepart</tt> and <tt>/set recdep_use_hideshow ON</tt> to only hide lines that recentdepart would hide, instead of ignoring them
 ** (Make sure you <tt>/unignore</tt> a previous ignore rule if you want to try hiding instead)
 * <tt>trackbar-soliton</tt> on that page has been modified to dynamically change the trackbar width if you change your window size (to match the full screen width)
