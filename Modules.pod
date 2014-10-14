@@ -1,0 +1,55 @@
+=pod
+
+=head1 Protocol Modules
+
+=over
+
+=item * IRC (built-in)
+
+=item * [[ICB|https://github.com/jperkin/irssi-icb]]
+
+=item * [[SILC|http://www.silcnet.org/]]
+
+=item * [[XMPP|http://cybione.org/~irssi-xmpp/]] (Jabber)
+
+=item * [[PSYC|https://github.com/electric-blue/irssyc]], see [[http://psyc.eu/]]
+
+=item * [[Quassel|https://github.com/phhusson/quassel-irssi]], see [[http://quassel-irc.org/]]
+
+=back
+
+=head1 Functionality Enhancement
+
+=over
+
+=item * [[OTR|https://github.com/cryptodotis/irssi-otr]] message encryption
+
+=item * [[FiSH|https://github.com/falsovsky/FiSH-irssi]] encryption
+
+=back
+
+=head1 Scripting Languages
+
+=over
+
+=item * [[Python|https://github.com/downloads/danielrichman/irssi_rstatus/irssi-python-ac.tar.gz]], also see [[irssi_rstatus|https://github.com/danielrichman/irssi_rstatus#building-and-installing-irssi-python]]
+
+=item * [[TCL|https://github.com/horgh/irssi-tcl]]
+
+=item * [[JavaScript|http://anti.teamidiot.de/static/nei/*/Code/Irssi/irssi-gjs.tar]] (unfinished but working)
+
+=item * [[Lua|https://github.com/ahf/irssi-lua]] (useless infancy)
+
+=back
+
+=head1 Front-end Modules
+
+=over
+
+=item * GTK Front-end: [[xirssi|http://svn.irssi.org/repos/xirssi/]] (unmaintained)
+
+=item * HTML5 Proxy client: [[teddy|http://anti.teamidiot.de/static/nei/*/Code/Irssi/teddy.tar.gz]] based on [[Glowing Bear|http://www.glowing-bear.org/]]
+
+=item * proxy: built-in IRC BNC
+
+=back
