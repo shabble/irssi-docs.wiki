@@ -26,6 +26,8 @@
 
 =item * [[FiSH|https://github.com/falsovsky/FiSH-irssi]] encryption
 
+=item * some small modules on [[http://www.elho.net/irc/irssi/]]
+
 =back
 
 =head1 Scripting Languages
