@@ -50,8 +50,6 @@
 
 =item * GTK Front-end: [[xirssi|http://svn.irssi.org/repos/xirssi/]] (unmaintained)
 
-=item * HTML5 Proxy client: [[teddy|http://anti.teamidiot.de/static/nei/*/Code/Irssi/teddy.tar.gz]] based on [[Glowing Bear|http://www.glowing-bear.org/]]
-
 =item * proxy: built-in IRC BNC
 
 =back
