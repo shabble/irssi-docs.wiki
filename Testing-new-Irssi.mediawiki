@@ -95,8 +95,9 @@ If you only have user level access on some server/shell, you can still try to un
 ==Distribution packages== 
 On SuSE, you can go to [http://software.opensuse.org/package/irssi-snapshot their software page] and click on Unstable / 1-click-install to try the new Irssi
 
-Debian <tt>experimental</tt> users will also find irssi by doing
-<br/><tt>apt-get -t experimental install irssi</tt>
+Debian <tt>unstable</tt> users will also find irssi by doing
+<br/><tt>apt-get install irssi</tt><br/>
+Backports for stable are expected to be done by next week.
 
 Arch Linux has updated package as well
 
