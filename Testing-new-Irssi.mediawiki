@@ -39,7 +39,7 @@ Example:
 Italics is not supported by all terminals. Some terminals may support it, but it is not correctly specified in their terminfo. In that case <a href="#Italics_problems>Troubleshooting</a> may help. Inside themes, italics can be used with the <TT>%I</TT> format
 
 ==Testing the rewrite of buffer history features== 
-Irssi's API to change the buffer content has been restored (albeit differently than originally). There are four scripts on
+Irssi's API to change the buffer content has been restored (albeit differently than originally). There are some scripts on
 http://anti.teamidiot.de/static/nei/*/Code/Irssi/ to demonstrate this new abilities:
 * <tt>dim_nicks</tt> can change the colour of nicks after they have left the channel (useful if you <tt>/ignore * PARTS QUITS</tt> to see if someone is still there)
 ** Configure the colour with <tt>/set dim_nicks_color</tt>
@@ -49,7 +49,6 @@ http://anti.teamidiot.de/static/nei/*/Code/Irssi/ to demonstrate this new abilit
 ** <b>Or</b> load <tt>recentdepart</tt> and <tt>/set recdep_use_hideshow ON</tt> to only hide lines that recentdepart would hide, instead of ignoring them
 ** (Make sure you <tt>/unignore</tt> a previous ignore rule if you want to try hiding instead)
 * <tt>trackbar-soliton</tt> on that page has been modified to dynamically change the trackbar width if you change your window size (to match the full screen width)
-* <tt>typofix</tt> is a just slightly updated port of the typofix script, which allows Irssi to ''apply'' corrections if someone uses a Perl-style <tt>s//</tt> replacement command to correct a mistake in his last line (sometimes seen on geek IRC channels)
 
 ==New way to ignore activity notification== 
 <tt>/ignore</tt> now adds a new switch <TT>NO_ACT</TT> that can be used to ignore activity notifications (it does not ignore the message)
