@@ -1117,7 +1117,7 @@ background colors as blinking.</pre> </blockquote>
 			</div>
 			<blockquote class="explanation">
 			<p>
-				    If a person has no chanel modes, prefix their nickname with a
+				    If a person has no channel modes, prefix their nickname with a
 				    blank space.  This keeps nicknames of normal people aligned with
 				    those of voiced, half-opped, and opped people.
 			</p>
