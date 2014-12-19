@@ -18,7 +18,7 @@ Now how to use the colours? For use in chat with other people, you will want to 
 
 The upper half of the pane is mostly useful for Script and Theme authors (or if you want to modify your own theme, for example altering some status bar background colours). These codes can be used by prefixing them with <tt>%x</tt> or <TT>%X</TT> inside the theme, or simply by prefixing them with <tt>X</tt> in the nickcolor_expando script. Also see [[Formats|the formats page]] for more details.
 ==Testing true colours== 
-Irssi can support true colour display, however this also requires support in the terminal. Suckless' [http://st.suckless.org/ st Terminal] has support for it, as have Gnome-Terminal based apps starting with Gnome 3.12 and KDE Konsole. '''Neither''' screen nor tmux support it last time I checked. To test the true colours, you can use the following command:
+Irssi can support true colour display, however this also requires support in the terminal. Suckless' [http://st.suckless.org/ st Terminal] has support for it, as have Gnome-Terminal based apps starting with Gnome 3.12 and KDE Konsole. '''Neither''' screen nor tmux support it last time I checked. dtach should work fine. To test the true colours, you can use the following command:
 
 <tt>/exec - wget -qO- http://anti.teamidiot.de/static/nei/banner.ans</tt>
 
