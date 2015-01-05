@@ -22,6 +22,20 @@
 *** finish javascript module
 *** complete? python by porting it to that
 
+===Nei's issues list===
+* Overhaul Networking code, IPv6, TOR, Proxies
+* Separate Client Core from IRC Core
+* (Rewrite) Text FrontEnd
+** Vertical elements
+** Dynamic themeing
+** Line meta-data
+** Proper “$expandos” (like ircII)
+** Multiple windows (like ircII)
+* Maintaining Python / XMPP, XMPP+OTR?
+* Integrate more protocols?
+* Make Irssi a viewer client to itself
+
+
 ==Things dg may work on== 
 [rather random grab bag]
 * Perl cleanups
