@@ -48,7 +48,7 @@
 
 =over
 
-=item * GTK Front-end: [[xirssi|http://svn.irssi.org/repos/xirssi/]] (unmaintained)
+=item * GTK Front-end: [[xirssi|https://github.com/irssi-import/xirssi]] (unmaintained)
 
 =item * proxy: built-in IRC BNC
 
