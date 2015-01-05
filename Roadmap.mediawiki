@@ -9,7 +9,8 @@
 
 ==ahf talked about== 
 * cleaning up headers
-* merge OTR into core
+* merge OTR into core [[ahf/native-otr|https://github.com/ahf/irssi/tree/native-otr]]
+* maybe the proxied connections to server [[#148|https://github.com/irssi/irssi/pull/148#issuecomment-58787971]]
 * stable api for irssi 0.9
 
 
@@ -20,21 +21,15 @@
 * not so long term
 ** rewrite the script api using yaml description + generator code (like swig but not so horrible)
 *** port perl to that
-*** finish javascript module
+*** finish javascript module [[irssi-gjs|http://anti.teamidiot.de/static/nei/*/Code/Irssi/irssi-gjs.tar]]
 *** complete? python by porting it to that
 
 ===Nei's issues list===
 * Overhaul Networking code, IPv6, TOR, Proxies
 * Separate Client Core from IRC Core
-* (Rewrite) Text FrontEnd
-** Vertical elements
-** Dynamic themeing
-** Line meta-data
-** Proper “$expandos” (like ircII)
-** Multiple windows (like ircII)
 * Maintaining Python / XMPP, XMPP+OTR?
-* Integrate more protocols?
-* Make Irssi a viewer client to itself
+* Integrate more protocols / [[Modules]]?
+* Make Irssi a viewer client to itself [[Teddy|https://github.com/ailin-nemui/teddy/wiki]]
 
 
 ==Things dg may work on== 
