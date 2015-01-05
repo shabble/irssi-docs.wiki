@@ -9,6 +9,7 @@
 
 ==ahf talked about== 
 * cleaning up headers
+* merge OTR into core
 * stable api for irssi 0.9
 
 
