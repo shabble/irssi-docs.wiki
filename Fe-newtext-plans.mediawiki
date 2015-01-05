@@ -16,3 +16,10 @@
 ** $[$variable]0 -- variable alignment
 ** ${[-10]$0$1} -- compound alignment
 ** ${($0,$1)expando} -- variable passing to expandos?
+
+==Issues==
+* Vertical elements
+* Dynamic themeing
+* Line meta-data
+* Proper “$expandos” (like ircII)
+* Multiple windows (like ircII)
