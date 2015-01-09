@@ -34,7 +34,7 @@
 
 =over
 
-=item * [[Python|https://github.com/downloads/danielrichman/irssi_rstatus/irssi-python-ac.tar.gz]], also see [[irssi_rstatus|https://github.com/danielrichman/irssi_rstatus#building-and-installing-irssi-python]]
+=item * [[Python|https://github.com/irssi-import/irssi-python]], also see [[irssi_rstatus|https://github.com/danielrichman/irssi_rstatus#building-and-installing-irssi-python]]
 
 =item * [[TCL|https://github.com/horgh/irssi-tcl]]
 
