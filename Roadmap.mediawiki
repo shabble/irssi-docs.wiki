@@ -24,7 +24,7 @@
 *** finish javascript module [[irssi-gjs|http://anti.teamidiot.de/static/nei/*/Code/Irssi/irssi-gjs.tar]]
 *** complete? python by porting it to that
 
-===Nei's issues list===
+==General Irssi issues list==
 * Overhaul Networking code, IPv6, TOR, Proxies
 * Separate Client Core from IRC Core
 * Maintaining Python / XMPP, XMPP+OTR?
