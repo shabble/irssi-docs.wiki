@@ -116,8 +116,7 @@ and may not be 100% up to date.
 
 =over
 
-=item * L<http://scripts.irssi.org/>[[img/external_link.png]] - A huge collection of
-pre-written scripts that may already do what you need.
+=item * [[Finding Irssi Scripts|Usage#finding-scripts]]
 
 =item * L<Juerd's Scripting Tutorial|http://juerd.nl/site.plp/irssiscripttut>
 [[img/external_link.png]] -- Maybe a little out-of-date now, but still contains
