@@ -29,3 +29,4 @@ You can also try:
 * [[https://github.com/mauke/irssix-modules]][[img/external_link.png]]
 * [[http://anti.teamidiot.de/static/nei/*/Code/Irssi/]][[img/external_link.png]]
 * [[http://billnye.blinkenshell.org/irssi/]][[img/external_link.png]]
+* [[https://github.com/rfreebern/irssi-revolving-door]][[img/external_link.png]]
