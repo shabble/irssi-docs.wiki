@@ -16,6 +16,8 @@
 
 =item * [[Quassel|https://github.com/phhusson/quassel-irssi]], see [[http://quassel-irc.org/]]
 
+=item * [[RobustIRC|https://github.com/robustirc/irssi-robustirc]], see [[http://robustirc.net/]]
+
 =back
 
 =head1 Functionality Enhancement
