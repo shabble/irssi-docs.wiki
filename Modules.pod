@@ -10,7 +10,7 @@
 
 =item * [[SILC|http://www.silcnet.org/]]
 
-=item * [[XMPP|http://cybione.org/~irssi-xmpp/]] (Jabber)
+=item * [[XMPP|https://github.com/cdidier/irssi-xmpp/network]] (Jabber), see [[http://cybione.org/~irssi-xmpp/]]
 
 =item * [[PSYC|https://github.com/electric-blue/irssyc]], see [[http://psyc.eu/]]
 
