@@ -28,6 +28,18 @@
 
 =over
 
+=over
+
+=item * [[Modules]]
+
+=item * [[Testing new Irssi|Irssi 0.8.17]]
+
+=back
+
+=back
+
+=over
+
 =item Informational
 
 =over
@@ -61,6 +73,8 @@
 =item * [[Class Index|classIndex]]
 
 =item * [[Usage]]
+
+=item * [[Roadmap]]
 
 =back
 
