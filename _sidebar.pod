@@ -18,9 +18,9 @@
 
 =item * [[Irssi Scripts|Usage#finding-scripts]]
 
-=item * [[Irssi Website|http://irssi.org]][[img/external_link.png]]
+=item * [[Irssi Website|http://irssi-import.github.io]][[img/external_link.png]]
 
-=item * [[Irssi Settings|http://irssi.org/documentation/settings]][[img/external_link.png]]
+=item * [[Irssi Settings|http://irssi-import.github.io/documentation/settings]][[img/external_link.png]]
 
 =back
 
