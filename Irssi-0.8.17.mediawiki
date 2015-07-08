@@ -106,7 +106,7 @@ Solaris OpenCSW is already up to date as well
 ==Unofficial packages==
 There are unofficial Ubuntu/Debian/Suse packages available on http://download.opensuse.org/repositories/home:/ailin_nemui:/irssi/
 
-Cygwin builds are available on https://github.com/coreb1te/irssi-for-windows
+Cygwin builds are available on https://github.com/quuiqueee/irssi-for-windows
 
 ==Compiling from Git== 
 If you can, try the latest and greatest Irssi from Git. This will require you have the <tt>git</tt> program installed. You can install git as Admin with <tt>yum install git</tt>, <tt>zypper in git</tt>, <tt>apt-get install git</tt> depending on your distribution.
