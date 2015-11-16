@@ -70,7 +70,7 @@ Irssi's colors that you can use in text formats, hilights, etc:
    %m      %M       %5      magenta          bright magenta   magenta
    %p      %P               magenta (think: purple)
    %c      %C       %6      cyan             bright cyan      cyan
-   %w      %W       %7      white            white            light grey
+   %w      %W       %7      light grey       white            light grey
 
    %XAB            %xAB     Color from extended plane (A=1-7, B=0-Z)
    %ZAABBCC    %zAABBCC     HTML color (in hex notation)
