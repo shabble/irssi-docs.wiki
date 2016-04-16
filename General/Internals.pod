@@ -146,7 +146,7 @@ X<end header>
      like DCC and flood protect)
 
 
-See L<http://irssi.org/documentation/design> [[img/external_link.png]] for additional details
+See L<http://irssi.org/documentation/design>[[img/external_link.png]] for additional details
 
 =head3 Filesystem Layout
 
@@ -199,19 +199,18 @@ contains the program entry-point, which consists of calling C<*_init()> on just
 about every other module, parsing some commandline options, and then starting up
 the mainloop.
 
-Irssi is built on [[GLib|http://library.gnome.org/devel/glib/stable/]], and
+Irssi is built on L<[[GLib|http://library.gnome.org/devel/glib/stable/]]>, and
 runs in an event-driven sort of way, using the GLib loop to handle IO Polling
 and timers.
 
-[[MainLoop
-Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]
+L<[[MainLoop Docs|http://library.gnome.org/devel/glib/stable/glib-The-Main-Event-Loop.html]]>
 The main-loop locks the terminal with a simple semaphore-like construct,
 executes one iteration of the GLib event loop, and then unlocks the terminal.
 
 A C<SIGHUP> handler is installed to re-read the config file, which is checked next.
 
 Finally,
-C<[[dirty_check()|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L112]]>
+[[dirty_check()|https://github.com/shabble/irssi/blob/links/src/fe-text/irssi.c#L112]]
 determines if the terminal has been resized, or if a full screen update is
 needed.
 
@@ -407,9 +406,9 @@ F<gui-readline.c>, and performs the following tasks:
 =item * Converts the numeric keystroke value into a string.
 
 =item * Passes the key-string to either
-C<[[keyboard.c:key_pressed()|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c#L556]]>
+F<[[keyboard.c:key_pressed()|https://github.com/shabble/irssi/blob/links/src/fe-common/core/keyboard.c#L556]]>
 or
-C<[[gui-entry.c:gui_entry_insert_char()|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-entry.c#L488]]>
+F<[[gui-entry.c:gui_entry_insert_char()|https://github.com/shabble/irssi/blob/links/src/fe-text/gui-entry.c#L488]]>
 depending on the value of C<escape_next_key>
 
 B<Note:> C<gui_entry_insert_char()> gets called anyway, if  C<key_pressed()> returns E<gt> 0
