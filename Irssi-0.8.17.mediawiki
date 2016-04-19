@@ -260,4 +260,8 @@ save and recompile with
 =Question & Answer section= 
 I have hilights that i created with 0.8.15 and seem sane enough, but the same hilight rules don't work with 0.8.17.  For example, matching `/hilight -word -priority 9 -color %m -actcolor %m -regexp \b(word1|word2)_*\b` in the text ''my word1 test'' works in 0.8.15 but not in 0.8.17.  Is there something different in how we need to define our rules for 0.8.17 to make them work?
 
+- works for me just fine. 
+
 ''Please add your questions here...''
+
+Issues should be reported to https://github.com/irssi/irssi/issues
