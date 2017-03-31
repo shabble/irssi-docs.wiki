@@ -1,5 +1,3 @@
-__END__
-
 =pod
 
 =head1 The (Unofficial) Irssi Scripting Documentation Wiki
@@ -148,4 +146,5 @@ a lot of useful information about getting started with scripting.
 =item * L<http://wouter.coekaerts.be/site/irssi/irssi>[[img/external_link.png]]
 
 =back
-
+ 
+=cut
