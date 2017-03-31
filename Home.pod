@@ -1,3 +1,5 @@
+__END__
+
 =pod
 
 =head1 The (Unofficial) Irssi Scripting Documentation Wiki
