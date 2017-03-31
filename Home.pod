@@ -1,3 +1,5 @@
+=pod
+
 =head1 The (Unofficial) Irssi Scripting Documentation Wiki
 
 This wiki is primarily aimed at B<scripting> information. If you are looking to
