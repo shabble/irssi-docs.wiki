@@ -124,7 +124,7 @@ In the list below, '#' means a number as MIRC color code):
 
 To reset a mode set it again:
 
-   <Ctrl-C>3<Ctrl-V>FOO<Ctrl-V>BAR
+   E<lt>Ctrl-CE<gt>3E<lt>Ctrl-VE<gt>FOOE<lt>Ctrl-VE<gt>BAR
 
 creates black on green FOO followed by a green on black BAR
 
