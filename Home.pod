@@ -120,7 +120,7 @@ and may not be 100% up to date.
 [[img/external_link.png]] -- Maybe a little out-of-date now, but still contains
 a lot of useful information about getting started with scripting.
 
-=item * L<List of IRC Numeric Event Codes|http://www.alien.net.au/irc/irc2numerics.html>
+=item * L<List of IRC Numeric Event Codes|http://defs.ircdocs.horse/defs/numerics.html>
 [[img/external_link.png]]
 
 =item * L<Official Irssi Documentation|http://irssi.org/documentation>[[img/external_link.png]]
