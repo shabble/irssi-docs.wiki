@@ -236,7 +236,7 @@ Most annoyingly, the <tt>screen</tt> terminfo incorrectly encodes italics as rev
 
 ===Checking if your TERMINAL supports italics=== 
 use this bash command:
-<br/><tt>printf '\e&#91;3m%s\e&#91;23m\n' testing</tt>
+<br/><tt>printf '\e[3m%s\e[23m\n' testing</tt>
 
 if you get italic ''testing'' -- congrats, your term can display italics. If not :-( switch to another terminal
 
@@ -250,8 +250,8 @@ Manual way:
 
 open the file with your favourite editor
 add the two lines:
-<br/><tt> ritm=\E&#91;23m, </tt>
-<br/><tt> sitm=\E&#91;3m, </tt>
+<br/><tt> ritm=\E[23m, </tt>
+<br/><tt> sitm=\E[3m, </tt>
 
 into the proper places
 save and recompile with
