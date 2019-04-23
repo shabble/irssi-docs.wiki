@@ -8,8 +8,7 @@ If you haven't installed the new Irssi yet and need help in doing so, check belo
 ==Verifying the colours== 
 Once you've launched the new Irssi, you can use <tt>/cubes</tt> to review the colours. The output should look like this:
 <br/><img src="https://cloud.githubusercontent.com/assets/5665186/4387271/d2491b60-43da-11e4-8316-15a2e84b0873.png" width="514" height="328" /><br/>
-If you don't have the <tt>/cubes</tt> script yet, because you want to continue using your old config, you can go to
-http://anti.teamidiot.de/static/nei/*/Code/Irssi/ , download the cubes.pl script and install it according to the instructions on https://scripts.irssi.org ("View manual instructions.")
+If you don't have the <tt>/cubes</tt> script yet, go to https://scripts.irssi.org 
 
 if you have any colour mismatches, refer to the <a href="#Colour_Issues>troubleshooting</a> section below.
 
