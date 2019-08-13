@@ -27,7 +27,7 @@ First, you have to log in with Username & Password, register them in Irssi:
 
 Next, you have to register the TLS Certificate Key you created above:
 ```
-/server modify -tls -tls_verify -tls_cert ~/.irssi/freenode.pem chat.freenode.net 6697
+/server modify -tls_verify -tls_cert ~/.irssi/freenode.pem chat.freenode.net 6697
 ```
 
 Now, connect to Freenode ( with User & Pass )
