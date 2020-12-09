@@ -3,6 +3,7 @@
 1.3
 
 * Fix /hilight -line/-word not working with new code
+* module autoloader (for /load perl)
 * Add more IRCv3 stuff
 * Even better: Ship with ssl verification on
 
