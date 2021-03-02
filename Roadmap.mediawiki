@@ -6,12 +6,18 @@
 * module autoloader (for /load perl)
 * Add more IRCv3 stuff
 * Even better: Ship with ssl verification on
+* add colour rendering API (e.g. for expandos)
 
 maybe
 
+* automatic redraw on /format
+* script autoloader (replaces autorun folder)
 * starttls
 * edit lines
 * variable/dynamic expandos (with arguments, e.g. dim_nicks) 
+* expando context (password supplier)
+* stop window collapsing
+* layout code?
 
 Backport meson to 1.2.3?
 
