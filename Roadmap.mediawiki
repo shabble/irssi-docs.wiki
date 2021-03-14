@@ -6,7 +6,7 @@
 * module autoloader (for /load perl)
 * Add more IRCv3 stuff
 * Even better: Ship with ssl verification on
-* add colour rendering API (e.g. for expandos)
+* <s>add colour rendering API (e.g. for expandos)</s>
 
 maybe
 
