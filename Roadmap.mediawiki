@@ -3,7 +3,7 @@
 1.3
 
 * Fix /hilight -line/-word not working with new code
-* module autoloader (for /load perl)
+* <s>module autoloader (for /load perl)</s>
 * Add more IRCv3 stuff
 * Even better: Ship with ssl verification on
 * <s>add colour rendering API (e.g. for expandos)</s>
