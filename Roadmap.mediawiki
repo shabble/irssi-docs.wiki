@@ -3,16 +3,17 @@
 1.3
 
 * Fix /hilight -line/-word not working with new code
+* Improve account chase
 * <s>module autoloader (for /load perl)</s>
 * Add more IRCv3 stuff
-* Even better: Ship with ssl verification on
+* <s>Even better: Ship with ssl verification on</s>
 * <s>add colour rendering API (e.g. for expandos)</s>
 
 maybe
 
 * automatic redraw on /format
 * script autoloader (replaces autorun folder)
-* starttls
+* <s>starttls</s>
 * edit lines
 * variable/dynamic expandos (with arguments, e.g. dim_nicks) 
 * expando context (password supplier)
