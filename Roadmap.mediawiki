@@ -8,6 +8,7 @@
 * Add more IRCv3 stuff
 * <s>Even better: Ship with ssl verification on</s>
 * <s>add colour rendering API (e.g. for expandos)</s>
+* server outgoing signal?
 
 maybe
 
