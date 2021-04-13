@@ -21,7 +21,6 @@ maybe
 * stop window collapsing
 * layout code?
 
-Backport meson to 1.2.3?
 
 ==General Irssi issues list==
 Help needed/wanted
