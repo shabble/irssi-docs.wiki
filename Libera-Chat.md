@@ -1,0 +1,22 @@
+# Libera Chat
+
+We are happy to inform you that we have an official #irssi IRC support channel on the [Libera Chat](https://libera.chat) network.
+
+## Adding the new network
+
+To join us there for lurking or assistance, follow these steps:
+
+    /network add LiberaChat
+    /server add -network LiberaChat -tls -tls_verify irc.libera.chat 6697
+    /connect LiberaChat
+    /join #irssi
+
+## Configure SASL (automated log-in)
+
+Once you have [registered your nick](https://libera.chat/guides/registration), you can set up SASL authentication (automated log-in) like this (replace *fred* and *foobar* with your values):
+
+<pre>/network modify -sasl_username <ins><del>fred</del></ins> -sasl_password <ins><del>foobar</del></ins> -sasl_mechanism PLAIN LiberaChat</pre>
+
+It will be used the next time you <code>/connect</code> (/reconnect is **not** enough)
+
+If you would like to use **Certificate Fingerprint based authentication** instead of password, follow the guide on [liberachat_certfp](liberachat_certfp)
