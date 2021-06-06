@@ -11,6 +11,10 @@ To join us there for lurking or assistance, follow these steps:
     /connect LiberaChat
     /join #irssi
 
+We also have `@irssi/user/<accountname>` cloaks available for channel
+regulars, just let us know if you're interested and we will gladly
+forward the request.
+
 ## Configure SASL (automated log-in)
 
 Once you have [registered your nick](https://libera.chat/guides/registration), you can set up SASL authentication (automated log-in) like this (replace *fred* and *foobar* with your values):
