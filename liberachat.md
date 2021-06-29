@@ -15,6 +15,13 @@ We also have `@irssi/user/<accountname>` cloaks available for channel
 regulars, just let us know if you're interested and we will gladly
 forward the request.
 
+
+### Auto-connect
+
+if you want to connect automatically to Libera Chat each time you open Irssi, run (or repeat) the `/server add` command with the `-auto` option:
+
+<pre>/server add <ins>-auto</ins> -network LiberaChat -tls -tls_verify irc.libera.chat 6697</pre>
+
 ## Configure SASL (automated log-in)
 
 Once you have [registered your nick](https://libera.chat/guides/registration), you can set up SASL authentication (automated log-in) like this (replace *fred* and *foobar* with your values):
