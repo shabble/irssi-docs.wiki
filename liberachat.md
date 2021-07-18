@@ -24,9 +24,9 @@ if you want to connect automatically to Libera Chat each time you open Irssi, ru
 
 ## Configure SASL (automated log-in)
 
-Once you have [registered your nick](https://libera.chat/guides/registration), you can set up SASL authentication (automated log-in) like this (replace *fred* and *foobar* with your values):
+Once you have [registered your nick](https://libera.chat/guides/registration), you can set up SASL authentication (automated log-in) like this (replace *AzureDiamond* and *hunter2* with your values):
 
-<pre>/network modify -sasl_username <ins><del>fred</del></ins> -sasl_password <ins><del>foobar</del></ins> -sasl_mechanism PLAIN LiberaChat</pre>
+<pre>/network modify -sasl_username <ins><del>AzureDiamond</del></ins> -sasl_password <ins><del>hunter2</del></ins> -sasl_mechanism PLAIN LiberaChat</pre>
 
 It will be used the next time you <code>/connect</code> (/reconnect is **not** enough)
 
