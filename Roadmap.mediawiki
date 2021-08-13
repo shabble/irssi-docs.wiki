@@ -5,7 +5,7 @@
 * <s>Fix /hilight -line/-word not working with new code</s>
 * <s>make GString accessible from Perl?</s>
 * Improve account chase / unable to send messages during netjoin/sync
-* server outgoing signal?
+* <s>server outgoing signal?</s>
 * <s>module autoloader (for /load perl)</s>
 * account-tag architecture/core support?
 * log server-time?
