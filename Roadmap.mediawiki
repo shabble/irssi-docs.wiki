@@ -16,6 +16,7 @@
 
 maybe
 
+* Colour bleed?
 * Add more IRCv3 stuff
 * automatic redraw on /format
 * script autoloader (replaces autorun folder)
