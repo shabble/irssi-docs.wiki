@@ -8,7 +8,7 @@
 * <s>server outgoing signal?</s>
 * <s>module autoloader (for /load perl)</s>
 * account-tag architecture/core support?
-* log server-time?
+* <s>log server-time?</s>
 * <s>Add more IRCv3 stuff</s>
 * <s>Even better: Ship with ssl verification on</s>
 * fix bugs with ssl by default
