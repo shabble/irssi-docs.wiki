@@ -3,7 +3,7 @@
 1.3
 
 * <s>Fix /hilight -line/-word not working with new code</s>
-* make GString accessible from Perl?
+* <s>make GString accessible from Perl?</s>
 * Improve account chase / unable to send messages during netjoin/sync
 * server outgoing signal?
 * <s>module autoloader (for /load perl)</s>
