@@ -7,21 +7,22 @@
 * Improve account chase / unable to send messages during netjoin/sync
 * <s>server outgoing signal?</s>
 * <s>module autoloader (for /load perl)</s>
-* account-tag architecture/core support?
+
 * <s>log server-time?</s>
 * <s>Add more IRCv3 stuff</s>
 * <s>Even better: Ship with ssl verification on</s>
 * fix bugs with ssl by default
 * fix server modify?
 * <s>add colour rendering API (e.g. for expandos)</s>
+* <s>starttls</s>
 
-maybe
+1.4
 
+* account-tag architecture/core support?
 * Colour bleed?
 * Add more IRCv3 stuff
 * automatic redraw on /format
 * script autoloader (replaces autorun folder)
-* <s>starttls</s>
 * edit lines
 * variable/dynamic expandos (with arguments, e.g. dim_nicks) 
 * expando context (password supplier)
