@@ -28,6 +28,7 @@
 * expando context (password supplier)
 * stop window collapsing
 * layout code?
+* websocket?
 
 
 ==General Irssi issues list==
