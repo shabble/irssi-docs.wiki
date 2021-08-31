@@ -11,8 +11,8 @@
 * <s>log server-time?</s>
 * <s>Add more IRCv3 stuff</s>
 * <s>Even better: Ship with ssl verification on</s>
-* fix bugs with ssl by default
-* fix server modify?
+* <s>fix bugs with ssl by default</s>?
+* <s>fix server modify?</s>?
 * <s>add colour rendering API (e.g. for expandos)</s>
 * <s>starttls</s>
 
