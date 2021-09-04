@@ -43,7 +43,7 @@ You can find the full change log below.
 
 - /IGNORE ... NOHILIGHT can be used to ignore some hilights
 
-- irc_op_public messages should now trigge hilights
+- irc_op_public messages should now trigger hilights
 
   However, you can also try the script http://anti.teamidiot.de/static/nei/*/Code/Irssi/no_opmsg.pl to get rid of this message type when you are frequently using +mz channels on Libera.Chat
 
