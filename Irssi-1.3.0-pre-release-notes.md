@@ -152,7 +152,7 @@ You can find the full change log below.
 - Add support for IRCv3 invite-notify ([#1094](https://github.com/irssi/irssi/issues/1094 "show invites of other users when provided"))
 - Add support for receiving IRCv3 message-tags ([#576](https://github.com/irssi/irssi/issues/576 "Minimal message-tags handling - just skip the @ part"), [#1090](https://github.com/irssi/irssi/issues/1090 "incoming irc message tags support"))
 - Add support for sending IRCv3 message-tags ([#1092](https://github.com/irssi/irssi/issues/1092 "sending of tag messages and customisable maximum irc message length"))
-- Add support for the oragono.io/maxline-2 CAP to increase IRC protocol line length ([#1092](https://github.com/irssi/irssi/issues/1092 "sending of tag messages and customisable maximum irc message length"))
+- <s>Add support for the oragono.io/maxline-2 CAP to increase IRC protocol line length ([#1092](https://github.com/irssi/irssi/issues/1092 "sending of tag messages and customisable maximum irc message length"))</s>
 - Enable the znc.in/self-message CAP by default ([#1123](https://github.com/irssi/irssi/issues/1123 "enable self-message support"))
 - Add support for IRCv3 away-notify. /SET away_notify_public to enable ([#1099](https://github.com/irssi/irssi/issues/1099 "support cap away-notify"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
 - Add support for IRCv3 chghost ([#1096](https://github.com/irssi/irssi/issues/1096 "add chghost capability support"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
