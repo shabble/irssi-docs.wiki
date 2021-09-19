@@ -3,7 +3,7 @@ Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz.asc
 
 ## Proposed features for Irssi 1.3.0
 
-There have been 555 commits since Irssi 1.2.0.
+There have been 560 commits since Irssi 1.2.0.
 
 All fixes of Irssi 1.2.3 are also included in Irssi 1.3.0.
 
