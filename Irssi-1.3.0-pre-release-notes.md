@@ -1,5 +1,6 @@
 Download: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz  
-Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz.asc
+Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz.asc  
+Binary test package for openSUSE/Debian 11/Fedora 34: https://software.opensuse.org/download.html?project=home:ailin_nemui:irssi-an&package=irssi-an
 
 ## Proposed features for Irssi 1.3.0
 
