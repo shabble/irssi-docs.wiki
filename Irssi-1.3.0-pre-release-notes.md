@@ -34,7 +34,7 @@ You can find the full change log below.
 
 - Accounts are tracked with WHOX on join
 
-- There is a script for using IRCv3 account-tag at http://anti.teamidiot.de/static/nei/*/Code/Irssi/account_expando.pl  -- it should be able to completely replace Freenode's identify-msg (using account-tag, WHOX, and extended-join)
+- There is a script for using IRCv3 account-tag at http://anti.teamidiot.de/static/nei/*/Code/Irssi/account_expando.pl  -- it should be able to completely replace old' Freenode's identify-msg (using account-tag, WHOX, and extended-join)
 
 - TLS connections now default to certificate verification
 
