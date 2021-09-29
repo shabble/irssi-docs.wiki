@@ -1,5 +1,5 @@
-Download: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz  
-Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre5.tar.xz.asc  
+Download: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre6.tar.xz  
+Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre6.tar.xz.asc  
 Binary test package for openSUSE/Debian 11/Fedora 34: https://software.opensuse.org/download.html?project=home:ailin_nemui:irssi-an&package=irssi-an
 
 ## Proposed features for Irssi 1.3.0
@@ -157,7 +157,6 @@ You can find the full change log below.
 - Enable the znc.in/self-message CAP by default ([#1123](https://github.com/irssi/irssi/issues/1123 "enable self-message support"))
 - Add support for IRCv3 away-notify. /SET away_notify_public to enable ([#1099](https://github.com/irssi/irssi/issues/1099 "support cap away-notify"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
 - Add support for IRCv3 chghost ([#1096](https://github.com/irssi/irssi/issues/1096 "add chghost capability support"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
-- Add support for IRCv3 account-notify.
 - Add support for IRCv3 server-time. /SET show_server_time to enable ([#1108](https://github.com/irssi/irssi/issues/1108 "implement server-time"))
 - Add support for logging IRCv3 server-time. /SET log_server_time to disable ([#1318](https://github.com/irssi/irssi/issues/1318 "When connecting to ZNC show_server_time=on shows a different timestamp in client vs in logs"), [an#16](https://github.com/ailin-nemui/irssi/issues/16 "add a log_server_time setting"))
 - Add IRCv3 features to signals.txt ([#1111](https://github.com/irssi/irssi/issues/1111 "add various new message events to signals.txt"))
