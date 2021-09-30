@@ -4,7 +4,7 @@ Binary test package for openSUSE/Debian 11/Fedora 34: https://software.opensuse.
 
 ## Proposed features for Irssi 1.3.0
 
-There have been 560 commits since Irssi 1.2.0.
+There have been 565 commits since Irssi 1.2.0.
 
 All fixes of Irssi 1.2.3 are also included in Irssi 1.3.0.
 
