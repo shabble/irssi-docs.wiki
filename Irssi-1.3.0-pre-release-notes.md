@@ -157,6 +157,8 @@ You can find the full change log below.
 - Enable the znc.in/self-message CAP by default ([#1123](https://github.com/irssi/irssi/issues/1123 "enable self-message support"))
 - Add support for IRCv3 away-notify. /SET away_notify_public to enable ([#1099](https://github.com/irssi/irssi/issues/1099 "support cap away-notify"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
 - Add support for IRCv3 chghost ([#1096](https://github.com/irssi/irssi/issues/1096 "add chghost capability support"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
+
+  For servers with broken chghost implementation that fill the status window with host changed messages, one may add "quote cap req -chghost" to the -autosendcmd or, if the host change messages are entirely undesired, "/format -delete host_changed"
 - Add support for IRCv3 server-time. /SET show_server_time to enable ([#1108](https://github.com/irssi/irssi/issues/1108 "implement server-time"))
 - Add support for logging IRCv3 server-time. /SET log_server_time to disable ([#1318](https://github.com/irssi/irssi/issues/1318 "When connecting to ZNC show_server_time=on shows a different timestamp in client vs in logs"), [an#16](https://github.com/ailin-nemui/irssi/issues/16 "add a log_server_time setting"))
 - Add IRCv3 features to signals.txt ([#1111](https://github.com/irssi/irssi/issues/1111 "add various new message events to signals.txt"))
