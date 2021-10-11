@@ -1,5 +1,5 @@
-Download: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre6.tar.xz  
-Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre6.tar.xz.asc  
+Download: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre7.tar.xz  
+Signature: http://anti.teamidiot.de/static/nei/irssi-1.3.0-pre7.tar.xz.asc  
 Binary test package for openSUSE/Debian 11/Fedora 34: https://software.opensuse.org/download.html?project=home:ailin_nemui:irssi-an&package=irssi-an
 
 ## Proposed features for Irssi 1.3.0
@@ -58,9 +58,9 @@ You can find the full change log below.
 
 - Some function names were corrected, module authors please take note.
 
-### Full Change Log
+## Full Change Log
 
-#### Changes
+### Changes
 
 - /SET resolve_reverse_lookup setting was removed ([#1135](https://github.com/irssi/irssi/issues/1135 "Remove resolve_reverse_lookup setting"))
 - Irssi will try to connect on IPv4 if IPv6 connection failed ([#1146](https://github.com/irssi/irssi/issues/1146 "Reconnect retry IPv4 on IPv6 failure ")). By Shivaram Lingamneni
@@ -131,7 +131,7 @@ You can find the full change log below.
   
   If multi-version compatibility is desired, module authors can find an example of backwards compatible code in cdidier/irssi-xmpp#55
 
-#### Additions
+### Additions
 
 - Add MSGLEVEL_HIDDEN to Perl ([#1044](https://github.com/irssi/irssi/issues/1044 "Make MSGLEVEL_HIDDEN accessible from scripts"))
 - Add $view->set_hidden_level and $view->remove_lines_by_level to Perl ([#1026](https://github.com/irssi/irssi/issues/1026 "add access to set hidden_level from perl"))
@@ -157,7 +157,7 @@ You can find the full change log below.
 - Enable the znc.in/self-message CAP by default ([#1123](https://github.com/irssi/irssi/issues/1123 "enable self-message support"))
 - Add support for IRCv3 away-notify. /SET away_notify_public to enable ([#1099](https://github.com/irssi/irssi/issues/1099 "support cap away-notify"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
 - Add support for IRCv3 chghost ([#1096](https://github.com/irssi/irssi/issues/1096 "add chghost capability support"), [GL#33](https://gitlab.com/irssi/irssi/issues/33), [#1105](https://github.com/irssi/irssi/issues/1105 "fix crashes when nick is missing"))
-
+  
   For servers with broken chghost implementation that fill the status window with host changed messages, one may add "quote cap req -chghost" to the -autosendcmd or, if the host change messages are entirely undesired, "/format -delete host_changed"
 - Add support for IRCv3 server-time. /SET show_server_time to enable ([#1108](https://github.com/irssi/irssi/issues/1108 "implement server-time"))
 - Add support for logging IRCv3 server-time. /SET log_server_time to disable ([#1318](https://github.com/irssi/irssi/issues/1318 "When connecting to ZNC show_server_time=on shows a different timestamp in client vs in logs"), [an#16](https://github.com/ailin-nemui/irssi/issues/16 "add a log_server_time setting"))
@@ -179,9 +179,9 @@ You can find the full change log below.
 - Do not beep on hidden lines with /SET beep_msg_level ... -HIDDEN ([#1259](https://github.com/irssi/irssi/issues/1259 "do not beep on hidden lines with /set beep_msg_level ... -hidden"))
 - Added /CS, /MS, /NS, and /OS aliases to the default config ([#1316](https://github.com/irssi/irssi/issues/1316 "Add aliases for ns, ms, os, cs shorthand commands supported by many servers to message services easily")). By Mathis Beer
 - Allow -tls_ca{file,path} '' to unset an argument ([#730](https://github.com/irssi/irssi/issues/730 "-tls_capath and -tls_cafile imply -tls_verify, break -notls_verify and -notls"), [#1060](https://github.com/irssi/irssi/issues/1060 "disable tls when using -notls"), [an#30](https://github.com/ailin-nemui/irssi/issues/30 "Allow -tls_ca{file,path} '' to unset an argument"))
-- Add a "server outgoing modify" signal to intercept outgoing messages ([#1148](https://github.com/irssi/irssi/issues/1148 "Add a ''server outgoing'' signal mirroring ''server incoming''"), [#1151](https://github.com/irssi/irssi/issues/1151 "Add a ''server outgoing'' signal mirroring ''server incoming''"), [an#15](https://github.com/ailin-nemui/irssi/issues/15 "Add a ''server outgoing modify'' signal to intercept outgoing messages")). Original by JustAnotherArchivist
+- Add a "server outgoing modify" signal to intercept outgoing messages ([#1148](https://github.com/irssi/irssi/issues/1148 "Add a ''server outgoing'' signal mirroring ''server incoming''"), [#1151](https://github.com/irssi/irssi/issues/1151 "Add a ''server outgoing'' signal mirroring ''server incoming''"), [an#15](https://github.com/ailin-nemui/irssi/issues/15 "Add a ''server outgoing modify'' signal to intercept outgoing messages"), [an#43](https://github.com/ailin-nemui/irssi/issues/43 "remove newline from ''server outgoing modify''")). Original by JustAnotherArchivist
 
-#### Fixes
+### Fixes
 
 - remove some hard-coded 510 byte assumptions ([#1086](https://github.com/irssi/irssi/issues/1086 "increase disconnect buffer and get rid of some magic 510 values"))
 - Several fixes for error checks in SSL ([#944](https://github.com/irssi/irssi/issues/944 "Wrong Error Check position in function SSL_get_peer_certificate()"), [#1037](https://github.com/irssi/irssi/issues/1037 "Move NULL check for cert above pubkey"), [#943](https://github.com/irssi/irssi/issues/943 "Missing Error Check in function BIO_read()"), [#1036](https://github.com/irssi/irssi/issues/1036 "Check return value of BIO_read() in set_pubkey_info()")). Reported by Chi Li
@@ -197,7 +197,7 @@ You can find the full change log below.
 - add reference counted strings ([#1089](https://github.com/irssi/irssi/issues/1089 "implement reference counted strings"))
 - Fix irc_op_public messages not triggering hilights ([#354](https://github.com/irssi/irssi/issues/354 "STATUSMSG interferes with hilights"), [#891](https://github.com/irssi/irssi/issues/891 "Hilights don't work when the message is sent to @#channel"), [#1129](https://github.com/irssi/irssi/issues/1129 "#354 Fix hilight behavior for STATUSMSG")). By Dan Collins
 - Fix /IGNORE not setting the right level in irc_op_public messages ([#1280](https://github.com/irssi/irssi/issues/1280 "fix level uninitialised")). Credit to oss-fuzz
-- Fix GTimeVal deprecation ([#1141](https://github.com/irssi/irssi/issues/1141 "Fix some glib deprecation warnings"), [#1144](https://github.com/irssi/irssi/issues/1144 " warning: ‘GTimeVal’ is deprecated: Use 'GDateTime' instead [-Wdeprecated-declarations]"), [#1145](https://github.com/irssi/irssi/issues/1145 "remove GTimeVal following glib 2.61.2 deprecation"))
+- Fix GTimeVal deprecation ([#1141](https://github.com/irssi/irssi/issues/1141 "Fix some glib deprecation warnings"), [#1144](https://github.com/irssi/irssi/issues/1144 " warning: ‘GTimeVal’ is deprecated: Use 'GDateTime' instead [-Wdeprecated-declarations]"), [#1145](https://github.com/irssi/irssi/issues/1145 "remove GTimeVal following glib 2.61.2 deprecation"), [#1350](https://github.com/irssi/irssi/issues/1350 "max_lag broken in 1.3"), [an#44](https://github.com/ailin-nemui/irssi/issues/44 "fix max_lag disconnect"))
   
   If multi-version compatibility is desired, module authors can find an example of backwards compatible code in cdidier/irssi-xmpp#53
 - Fix /IGNORE ... MODES NO_ACT not working ([#1164](https://github.com/irssi/irssi/issues/1164 "fix /ignore ... MODES NO_ACT not working"))
@@ -222,26 +222,20 @@ You can find the full change log below.
 - Build system fixes ([#1101](https://github.com/irssi/irssi/issues/1101 "fix autotools build"), [#1102](https://github.com/irssi/irssi/issues/1102 "fix wrong version in version-date when building git with merges of old commits on top"), [#1069](https://github.com/irssi/irssi/issues/1069 "Unnecessary -Wall"), [#1140](https://github.com/irssi/irssi/issues/1140 "meson.build: Remove unnecessary -Wall"), [#1181](https://github.com/irssi/irssi/issues/1181 "build fixes when using install-glib and on openbsd"), [#1253](https://github.com/irssi/irssi/issues/1253 "put proper versions in PACKAGE_VERSION"))
 - Sync docs and scripts ([an#39](https://github.com/ailin-nemui/irssi/issues/39 "run syncdocs.sh and syncscripts.sh"))
 - Text and Help updates
-  - add -tls_* options to manual ([#1029](https://github.com/irssi/irssi/issues/1029 "Improve SSL Documentation"), [#1030](https://github.com/irssi/irssi/issues/1030 "Add tls_* options to manual")). By Jacob
-    V. Rasmussen
+  - add -tls_* options to manual ([#1029](https://github.com/irssi/irssi/issues/1029 "Improve SSL Documentation"), [#1030](https://github.com/irssi/irssi/issues/1030 "Add tls_* options to manual")). By Jacob V. Rasmussen
   - missing targets in /MSG ([#1032](https://github.com/irssi/irssi/issues/1032 "Add special targets to help"))
   - wrong parameter in /ECHO ([#1024](https://github.com/irssi/irssi/issues/1024 "Remove unused parameter to /ECHO"))
   - Spelling in OTR ([#1047](https://github.com/irssi/irssi/issues/1047 "Syntax Issue")). By David Gall
   - Clarify statusbar priority ([#1049](https://github.com/irssi/irssi/issues/1049 "Clarify statusbar priorities")). By Marius Gedminas
-  - Document get_irssi_dir in Perl ([#1051](https://github.com/irssi/irssi/issues/1051 "Document Irssi::get_irssi_dir()"), [#1052](https://github.com/irssi/irssi/issues/1052 "Document Irssi::get_irssi_dir()")). By Alex
-    Shafer
+  - Document get_irssi_dir in Perl ([#1051](https://github.com/irssi/irssi/issues/1051 "Document Irssi::get_irssi_dir()"), [#1052](https://github.com/irssi/irssi/issues/1052 "Document Irssi::get_irssi_dir()")). By Alex Shafer
   - typo in /HILIGHT help ([#1081](https://github.com/irssi/irssi/issues/1081 "hilight.in: fix typo the->to")). By DFrostByte
   - improved clarity of your_nick_owned ([#1138](https://github.com/irssi/irssi/issues/1138 "Improve clarity of nick in use message")). By Mike Quin
   - Update some URLs to https ([#1163](https://github.com/irssi/irssi/issues/1163 "update docs and sync scriptassist"))
-  - Add documentation for escaping some characters ([#1329](https://github.com/irssi/irssi/issues/1329 "Documentation/help:  clarification for `sendcmd` arguments is needed"),
-    [#1330](https://github.com/irssi/irssi/issues/1330 "Add documentation for  escaping some characters"), [an#9](https://github.com/ailin-nemui/irssi/issues/9 "Add documentation for  escaping some characters")). By Guntbert Reiter
+  - Add documentation for escaping some characters ([#1329](https://github.com/irssi/irssi/issues/1329 "Documentation/help:  clarification for `sendcmd` arguments is needed"), [#1330](https://github.com/irssi/irssi/issues/1330 "Add documentation for  escaping some characters"), [an#9](https://github.com/ailin-nemui/irssi/issues/9 "Add documentation for  escaping some characters")). By Guntbert Reiter
   - Fix some typos ([#1336](https://github.com/irssi/irssi/issues/1336 "Fix minor typos in help text"), [an#10](https://github.com/ailin-nemui/irssi/issues/10 "Fix minor typos in help text")). By Francis Mteo
   - Document $abiversion and parse_special ([an#38](https://github.com/ailin-nemui/irssi/issues/38 "update docs")). By bw1
 - Infrastructure updates:
-  - Support for Github Actions ([#1039](https://github.com/irssi/irssi/issues/1039 "Add code to support Github Actions"), [#1103](https://github.com/irssi/irssi/issues/1103 "Migrate push workflow to yaml"), [#1160](https://github.com/irssi/irssi/issues/1160 "Use github actions to test PRs"), [#1212](https://github.com/irssi/irssi/issues/1212 "update github actions/checkout to new branch"),
-    [#1231](https://github.com/irssi/irssi/issues/1231 "keep up with github-actions changes"), [#1252](https://github.com/irssi/irssi/issues/1252 "fix autotools build and package the meson.build files"), [#1261](https://github.com/irssi/irssi/issues/1261 "unfix breakage in python setuptools"), [an#40](https://github.com/ailin-nemui/irssi/issues/40 "update github actions ubuntu version to 18.04 and meson to <0.60.0"))
-  - Run clang-format on pull requests ([#1172](https://github.com/irssi/irssi/issues/1172 "run clang-format as a pull request hook"), [#1173](https://github.com/irssi/irssi/issues/1173 "Fix clang-format checker on empty diff"), [#1184](https://github.com/irssi/irssi/issues/1184 "also check xs files in the clang-format github action"),
-    [#1230](https://github.com/irssi/irssi/issues/1230 "fix clang-format-xs option parser by using getopt"), [#1247](https://github.com/irssi/irssi/issues/1247 "fix clang-format-xs formatting whole file"), [#1287](https://github.com/irssi/irssi/issues/1287 "update clang-format to clang-format-11, fixes enum bug"))
+  - Support for Github Actions ([#1039](https://github.com/irssi/irssi/issues/1039 "Add code to support Github Actions"), [#1103](https://github.com/irssi/irssi/issues/1103 "Migrate push workflow to yaml"), [#1160](https://github.com/irssi/irssi/issues/1160 "Use github actions to test PRs"), [#1212](https://github.com/irssi/irssi/issues/1212 "update github actions/checkout to new branch"), [#1231](https://github.com/irssi/irssi/issues/1231 "keep up with github-actions changes"), [#1252](https://github.com/irssi/irssi/issues/1252 "fix autotools build and package the meson.build files"), [#1261](https://github.com/irssi/irssi/issues/1261 "unfix breakage in python setuptools"), [an#40](https://github.com/ailin-nemui/irssi/issues/40 "update github actions ubuntu version to 18.04 and meson to <0.60.0"))
+  - Run clang-format on pull requests ([#1172](https://github.com/irssi/irssi/issues/1172 "run clang-format as a pull request hook"), [#1173](https://github.com/irssi/irssi/issues/1173 "Fix clang-format checker on empty diff"), [#1184](https://github.com/irssi/irssi/issues/1184 "also check xs files in the clang-format github action"), [#1230](https://github.com/irssi/irssi/issues/1230 "fix clang-format-xs option parser by using getopt"), [#1247](https://github.com/irssi/irssi/issues/1247 "fix clang-format-xs formatting whole file"), [#1287](https://github.com/irssi/irssi/issues/1287 "update clang-format to clang-format-11, fixes enum bug"))
   - Run abidiff on pull requests ([#1179](https://github.com/irssi/irssi/issues/1179 "Check for abi compatibility using github actions"), [#1195](https://github.com/irssi/irssi/issues/1195 "also check XS abi in abi-diff github workflow"))
   - Test CI-Fuzz ([#1279](https://github.com/irssi/irssi/issues/1279 "Test CIFuzz offering"), [#1304](https://github.com/irssi/irssi/issues/1304 "fuzz test"), [an#17](https://github.com/ailin-nemui/irssi/issues/17 "Run CIFuzz docker manually"))
-
