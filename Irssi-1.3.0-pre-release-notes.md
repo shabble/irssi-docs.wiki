@@ -34,7 +34,7 @@ You can find the full change log below.
 
 - Accounts are tracked with WHOX on join
 
-- There is a script for using IRCv3 account-tag at http://anti.teamidiot.de/static/nei/*/Code/Irssi/account_expando.pl  -- it should be able to completely replace old' Freenode's identify-msg (using account-tag, WHOX, and extended-join)
+- There is a script for using IRCv3 account-tag at https://anti.teamidiot.de/static/nei/*/Code/Irssi/account_expando.pl  -- it should be able to completely replace old' Freenode's identify-msg (using account-tag, WHOX, and extended-join)
 
 - TLS connections now default to certificate verification
 
@@ -48,7 +48,7 @@ You can find the full change log below.
 
 - irc_op_public messages should now trigger hilights
 
-  However, you can also try the script http://anti.teamidiot.de/static/nei/*/Code/Irssi/no_opmsg.pl to get rid of this message type when you are frequently using +mz channels on Libera.Chat
+  However, you can also try the script https://anti.teamidiot.de/static/nei/*/Code/Irssi/no_opmsg.pl to get rid of this message type when you are frequently using +mz channels on Libera.Chat
 
 - In order to check for a STARTTLS advertisement, Irssi will now wait for a response (even an error) to CAP LS 302. If your bouncer/server does not want to communicate before receiving USER/PASS at all, use -nocap to disable the CAP check.
 
