@@ -1,10 +1,10 @@
 Download: https://anti.teamidiot.de/static/nei/irssi-1.3.0-pre7.tar.xz  
 Signature: https://anti.teamidiot.de/static/nei/irssi-1.3.0-pre7.tar.xz.asc  
-Binary test package for openSUSE/Debian 11/Fedora 34: https://software.opensuse.org/download.html?project=home:ailin_nemui:irssi-an&package=irssi-an
+Binary test package for openSUSE/Debian 10/11/Fedora 34: https://software.opensuse.org/download.html?project=home:ailin_nemui:irssi-an&package=irssi-an
 
-## Proposed features for Irssi 1.3.0
+## Features for Irssi 1.3.0
 
-There have been 565 commits since Irssi 1.2.0.
+There have been 570 commits since Irssi 1.2.0.
 
 All fixes of Irssi 1.2.3 are also included in Irssi 1.3.0.
 
