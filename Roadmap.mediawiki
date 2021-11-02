@@ -2,16 +2,16 @@
 
 1.4
 
+* stop window collapsing
+* layout code?
 * account-tag architecture/core support?
 * Colour bleed?
-* Add more IRCv3 stuff
+* Add more IRCv3 stuff?
 * automatic redraw on /format
 * script autoloader (replaces autorun folder)
 * edit lines
 * variable/dynamic expandos (with arguments, e.g. dim_nicks) 
 * expando context (password supplier)
-* stop window collapsing
-* layout code?
 * websocket?
 
 1.3
