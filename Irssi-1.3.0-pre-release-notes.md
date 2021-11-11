@@ -131,7 +131,6 @@ You can find the full change log below.
   
   If multi-version compatibility is desired, module authors can find an example of backwards compatible code in cdidier/irssi-xmpp#55
 
-(v1-3-0-an-additions)=
 ### Additions
 
 - Add MSGLEVEL_HIDDEN to Perl (<a href="https://github.com/irssi/irssi/issues/1044" title="Make MSGLEVEL_HIDDEN accessible from scripts">#1044</a>)
@@ -182,7 +181,6 @@ You can find the full change log below.
 - Allow -tls_ca{file,path} '' to unset an argument (<a href="https://github.com/irssi/irssi/issues/730" title="-tls_capath and -tls_cafile imply -tls_verify, break -notls_verify and -notls">#730</a>, <a href="https://github.com/irssi/irssi/issues/1060" title="disable tls when using -notls">#1060</a>, <a href="https://github.com/ailin-nemui/irssi/issues/30" title="Allow -tls_ca{file,path} '' to unset an argument">an#30</a>)
 - Add a "server outgoing modify" signal to intercept outgoing messages (<a href="https://github.com/irssi/irssi/issues/1148" title="Add a ''server outgoing'' signal mirroring ''server incoming''">#1148</a>, <a href="https://github.com/irssi/irssi/issues/1151" title="Add a ''server outgoing'' signal mirroring ''server incoming''">#1151</a>, <a href="https://github.com/ailin-nemui/irssi/issues/15" title="Add a ''server outgoing modify'' signal to intercept outgoing messages">an#15</a>, <a href="https://github.com/ailin-nemui/irssi/issues/43" title="remove newline from ''server outgoing modify''">an#43</a>). Original by JustAnotherArchivist
 
-(v1-3-0-an-fixes)=
 ### Fixes
 
 - remove some hard-coded 510 byte assumptions (<a href="https://github.com/irssi/irssi/issues/1086" title="increase disconnect buffer and get rid of some magic 510 values">#1086</a>)
