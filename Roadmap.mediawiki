@@ -1,6 +1,6 @@
 =Unofficial Irssi roadmap= 
 
-1.4
+1.5
 
 * stop window collapsing
 * layout code?
@@ -13,6 +13,10 @@
 * variable/dynamic expandos (with arguments, e.g. dim_nicks) 
 * expando context (password supplier)
 * websocket?
+
+1.4
+
+* ???
 
 1.3
 
