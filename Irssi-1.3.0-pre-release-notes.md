@@ -1,1 +1,1 @@
-https://ailin-nemui.github.io/irssi/news/Irssi-1.3.html
+https://irssi.org/posts/
