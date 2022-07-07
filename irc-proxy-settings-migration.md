@@ -61,3 +61,5 @@ Note: If your IRC Bouncer does not support IRCv3 CAP, you may need to add
     -nocap
 
 to the server configuration
+
+For the soju bouncer, Nei has begun working on a script to do the auto-configuration for multiple networks based on the draft IRCv3 CAPs on https://anti.teamidiot.de/static/nei/*/Code/Irssi/alpha/
