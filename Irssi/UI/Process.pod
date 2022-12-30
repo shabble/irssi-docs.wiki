@@ -25,7 +25,7 @@ X<begin header>
 
 X<end header>
 
-Due to the way Irssi operations in an cooperative, aysnchornous matter, external
+Due to the way Irssi operations in an cooperative, asynchronous matter, external
 program cannot be replied upton to return within a sufficiently small timescale
 to allow for irssi to continue operating properly.
 
@@ -34,7 +34,7 @@ with it over a pair of sockets.  The GLib mainloop handles the polling via a
 [[GLIB IO Channel|http://library.gnome.org/devel/glib/stable/glib-IO-Channels.html]]
 
 Once a response is signalled by the polling system, callbacks are triggered
-immmediately, which allow the script to read data from the pipes, knowing it
+immediately, which allow the script to read data from the pipes, knowing it
 won't block.
 
 
