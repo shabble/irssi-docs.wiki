@@ -13,6 +13,12 @@ X<begin header>
 
 =item *    L<ATTRIBUTES|/ATTRIBUTES>
 
+
+    cur_line - the current (=last) line that exists in the view of this buffer
+    last_eol - 0 if there is still a line under construction
+    lines_count - the number of logical lines
+
+
 =item *    L<METHODS|/METHODS>
 
 
