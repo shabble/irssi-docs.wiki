@@ -38,9 +38,9 @@
 Help needed/wanted
 * Overhaul Networking code, IPv6, TOR, Proxies
 * Separate Client Core from IRC Core
-* Paste
-** Bracketed paste mode (issue #9)
-** Making signal for paste detected
+* <s>Paste</s>
+** <s>Bracketed paste mode (issue #9)</s>
+** <s>Making signal for paste detected</s>
 
 ==Random ideas==
 * Irssi-Proxy (BNC) stuff
